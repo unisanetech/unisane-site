@@ -1,0 +1,53 @@
+{
+  "snapshotId": "S-71d0264cea8b",
+  "taskId": "T-6a89a82d",
+  "sessionId": "site-security-dec30",
+  "actorId": "site-security",
+  "baseRevision": "946556bec75b95ddb7c2068de20978b13ceccb26",
+  "paths": [
+    {
+      "path": "apps/web/next-env.d.ts",
+      "digest": "d7ead6e6b288b91d418502ffbf0024fcf8d992499b5e6b0bf37ac93f7812010f",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "apps/web/package.json",
+      "digest": "55f16abd783536a6ab67954dc9c777e569c3d63fdb4e2f12275ef861d3fc037b",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "docs/00-start-here.md",
+      "digest": "fd5a2ae5178d69e635e40c8a3fdbf8444db44a6fa2e3728ad881f6a9f13862aa",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "docs/findings/F-20261230-site-dependency-updates.md",
+      "digest": "c7c17f27c973624f23f8c3a7fac645bfc4537939a121b68097a7d4165d1a7c9a",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "docs/reference/generated/repository-public-history-safety-checkpoint-receipt.json",
+      "digest": "c838233e1aac104d0ce95c4723ea11bb4a45d361750b008484900d20c0af0dd5",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "docs/reference/generated/site-local-readiness-baseline.json",
+      "digest": "7f2751bee5ff9933bec32d316023416d268f19d48a6a62311367912e34a47275",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "package.json",
+      "digest": "39a772797dec4d4caa71d6eda150b4da97b3314080a9d2360d7c19a8f5704212",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "digest": "bbdc5df693d59f08c753d95d678925b59182599734643fec6649bd8b8b6d02df",
+      "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs"
+    }
+  ],
+  "digest": "71d0264cea8b6753255cdf6fc15a1581830939c86f2d674986e5de7311f588f4",
+  "digestAlgorithm": "skopos-path-v2-code-unit-segment-dfs",
+  "createdAt": "2026-12-29T22:37:56.635Z",
+  "artifactPath": "docs/work/tasks/snapshots/T-6a89a82d-S-71d0264cea8b.json"
+}
