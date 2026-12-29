@@ -7,7 +7,7 @@
     "tree": "4679e70ab9fd7d3c6195ae3c9512b094ee268e89"
   },
   "sourceBinding": {
-    "certificateInputDigest": "f7ef8205137e1e86c55ffe5720a8fd143e40914cbec6c011e1e606d52dcbd5b8",
+    "certificateInputDigest": "09876fb9e002b0af4c9ca355a82034aa1b0b86e301cd46a1322d660ea6f4c58a",
     "inputs": [
       {
         "inputId": "checker",
@@ -23,7 +23,7 @@
       },
       {
         "inputId": "source-history-inventory",
-        "digest": "086d0415663dcad130e13def6bdd99ed0564b2c892243e7e8dde3176604bbf84"
+        "digest": "3be3819ca13dadcfa231aa0482d752a5c7d6c8faf0e028a3fd50591e5d972074"
       },
       {
         "inputId": "extraction-integrity-receipt",
