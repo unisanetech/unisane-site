@@ -1,0 +1,88 @@
+.party,
+.item,
+.party span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.party,
+.item {
+  margin-inline: clamp(12px, 4cqi, 28px);
+  padding-block: 12px;
+}
+.party {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+}
+.party strong,
+.item strong {
+  font-size: clamp(17px, 3.5cqi, 22px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.item small,
+.party small {
+  display: block;
+  color: var(--subtle);
+  font-size: 14px;
+  font-weight: 450;
+}
+.party span {
+  gap: 5px;
+  color: #904012;
+  background: #fff1db;
+  padding: 5px 9px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+span.confirmed {
+  color: #18614e;
+  background: #e4f4ec;
+}
+.item i {
+  height: 66px;
+  width: 66px;
+}
+.item > div:last-child {
+  margin-left: auto;
+  text-align: right;
+}
+.item b {
+  font-size: 18px;
+  font-weight: 560;
+}
+@container (width < 420px) {
+  .party,
+  .item {
+    gap: 7px;
+  }
+  .party span {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+  .item i {
+    width: 50px;
+    height: 50px;
+  }
+  .party small,
+  .item small {
+    font-size: 12px;
+  }
+}
+@container (width < 310px) {
+  .item i {
+    width: 40px;
+    height: 40px;
+  }
+  .party strong,
+  .item strong,
+  .item b {
+    font-size: 15px;
+  }
+  .party span svg {
+    display: none;
+  }
+  .item small {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,9 @@
+.palette {
+  --ink: #202124;
+  --canvas: #f7f7f8;
+  --field: #f1f1f3;
+  --rule: #e9e9eb;
+  --subtle: #67686f;
+  --accent: #4b50b8;
+  --selected: #efeffd;
+}

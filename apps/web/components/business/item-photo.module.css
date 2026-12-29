@@ -1,0 +1,47 @@
+.photo {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  display: inline-block;
+  background-repeat: no-repeat;
+  border-radius: 5px;
+}
+.stationery {
+  background-image: url('/images/stationery.1f5a6a2ea94d.webp');
+  background-size: 200% 200%;
+}
+.garments {
+  background-image: url('/marketing/wholesalers/garment-items.2e88ea5a0815.webp');
+  background-size: 200% 200%;
+}
+.snacks {
+  background-image: url('/marketing/distributors/snack-items.9529810d1fcf.webp');
+  background-size: 200% 200%;
+}
+.gifts {
+  background-image: url('/images/gift-items.50fea4c03c53.webp');
+  background-size: 200% 100%;
+}
+.hardware,
+.groceries,
+.counter,
+.supplier {
+  background-size: 300% 200%;
+}
+.groceries {
+  background-image: url('/marketing/retail/grocery-items.6d83ba0c4782.webp');
+}
+.counter {
+  background-image: url('/marketing/billing/counter-items.2ff8524b32b5.webp');
+}
+.supplier {
+  background-image: url('/marketing/purchases/supplier-items.9bafd259bac9.webp');
+  clip-path: inset(2%);
+}
+.accounts {
+  background-image: url('/marketing/accounting/shop-items.ab37705de07b.webp');
+  background-size: 200% 100%;
+}
+.hardware {
+  background-image: url('/marketing/business/hardware-items.8840aa31e808.webp');
+}

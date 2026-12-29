@@ -1,0 +1,33 @@
+.owner,
+.carton {
+  position: absolute;
+  bottom: 0;
+  background: url('/marketing/wholesalers/wholesale-hero.f63e95998ccf.webp')
+    no-repeat;
+}
+.owner {
+  left: -1.5%;
+  width: 23%;
+  background-size: 217.4% 100%;
+  aspect-ratio: 0.92;
+  bottom: -0.4vw;
+}
+.carton {
+  right: 0.5%;
+  width: 21%;
+  background-size: 185.2% 100%;
+  background-position: 100% 0;
+  aspect-ratio: 1.08;
+}
+.figures div:last-child {
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 1020px) {
+  .owner {
+    width: 18.5%;
+  }
+  .carton {
+    width: 16.5%;
+  }
+}

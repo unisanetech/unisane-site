@@ -1,58 +1,23 @@
-"use client";
+import Link from 'next/link'
 
-import type { SVGProps } from "react";
-import { cn } from "@/lib/utils";
-
-type LogoProps = Omit<SVGProps<SVGSVGElement>, "width" | "height"> & {
-  size?: number | string;
-  title?: string;
-};
-
-export function Logo({
-  className,
-  title = "Unisane logo",
-  "aria-hidden": ariaHidden,
-  size = 32,
-  style,
-  ...rest
-}: LogoProps) {
-  const dimension = typeof size === "number" ? size : undefined;
-  const sizeStyle = typeof size === "string" ? size : undefined;
+export function Logo({ slot }: { slot?: string }) {
   return (
-    <svg
-      viewBox="0 0 32 32"
-      role={ariaHidden ? "presentation" : "img"}
-      className={cn(
-        !dimension && !sizeStyle ? "h-8 w-8" : undefined,
-        className
-      )}
-      aria-hidden={ariaHidden}
-      width={dimension}
-      height={dimension}
-      style={
-        sizeStyle ? { width: sizeStyle, height: sizeStyle, ...style } : style
-      }
-      {...rest}
+    <Link
+      slot={slot}
+      prefetch={false}
+      className="logo"
+      href="/"
+      aria-label="Unisane home"
     >
-      {!ariaHidden && <title>{title}</title>}
-      <rect
-        x="4"
-        y="4"
-        width="28"
-        height="16"
-        rx="3"
-        fill="currentColor"
-        opacity={0.18}
+      {/* eslint-disable-next-line @next/next/no-img-element -- The logo is a fixed-size local SVG. */}
+      <img
+        alt=""
+        width={876}
+        height={200}
+        src="/images/brand/unisane-header.28891c64873d.svg"
+        loading="lazy"
+        decoding="async"
       />
-      <rect
-        x="4"
-        y="22"
-        width="28"
-        height="6"
-        rx="1.5"
-        fill="currentColor"
-        opacity={0.95}
-      />
-    </svg>
-  );
+    </Link>
+  )
 }

@@ -1,0 +1,32 @@
+.owner,
+.order {
+  position: absolute;
+  bottom: 0;
+  aspect-ratio: 1;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.owner {
+  left: -1%;
+  width: 22.5%;
+  background-image: url('/marketing/billing/payment-check.69464aee5c01.webp');
+}
+.order {
+  right: 1%;
+  bottom: 1%;
+  width: 20%;
+  background-image: url('/marketing/billing/gift-order.fa45e9e22687.webp');
+}
+.figures div:last-child {
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 1020px) {
+  .owner {
+    width: 18%;
+  }
+  .order {
+    width: 16%;
+    right: 0.6%;
+  }
+}

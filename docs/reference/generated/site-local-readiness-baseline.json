@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "scripts/check-local-readiness.mjs",
-  "sourceInputDigest": "f7965d7a7cd1a86480cd88bba56c228900c9ff88ae8fe13535d4d5ce4068cdbb",
+  "sourceInputDigest": "c2d5eff244a2c8416e790712aba8880e7df56515127e40e8d69844651e18d235",
   "methodology": {
     "generationCommand": "pnpm refresh:local-readiness-baseline",
     "verificationCommand": "pnpm verify:local-readiness",
@@ -26,49 +26,231 @@
     "architecture": "arm64"
   },
   "scope": {
-    "retainedRoutes": ["/", "/services", "/work"],
+    "retainedRoutes": [
+      "/",
+      "/en-in/business",
+      "/en-in/business/accounting",
+      "/en-in/business/billing",
+      "/en-in/business/distributors",
+      "/en-in/business/inventory",
+      "/en-in/business/pricing",
+      "/en-in/business/purchases",
+      "/en-in/business/retail",
+      "/en-in/business/wholesalers"
+    ],
     "visitorJourneys": [
       { "route": "/", "fromHome": ["/"], "toHome": ["/"] },
       {
-        "route": "/services",
-        "fromHome": ["/", "/services"],
-        "toHome": ["/services", "/"]
+        "route": "/en-in/business",
+        "fromHome": ["/", "/en-in/business"],
+        "toHome": ["/en-in/business", "/"]
       },
-      { "route": "/work", "fromHome": ["/", "/work"], "toHome": ["/work", "/"] }
+      {
+        "route": "/en-in/business/accounting",
+        "fromHome": ["/", "/en-in/business/accounting"],
+        "toHome": ["/en-in/business/accounting", "/"]
+      },
+      {
+        "route": "/en-in/business/billing",
+        "fromHome": ["/", "/en-in/business/billing"],
+        "toHome": ["/en-in/business/billing", "/"]
+      },
+      {
+        "route": "/en-in/business/distributors",
+        "fromHome": ["/", "/en-in/business/distributors"],
+        "toHome": ["/en-in/business/distributors", "/"]
+      },
+      {
+        "route": "/en-in/business/inventory",
+        "fromHome": ["/", "/en-in/business/inventory"],
+        "toHome": ["/en-in/business/inventory", "/"]
+      },
+      {
+        "route": "/en-in/business/pricing",
+        "fromHome": ["/", "/en-in/business/pricing"],
+        "toHome": ["/en-in/business/pricing", "/"]
+      },
+      {
+        "route": "/en-in/business/purchases",
+        "fromHome": ["/", "/en-in/business/purchases"],
+        "toHome": ["/en-in/business/purchases", "/"]
+      },
+      {
+        "route": "/en-in/business/retail",
+        "fromHome": ["/", "/en-in/business/retail"],
+        "toHome": ["/en-in/business/retail", "/"]
+      },
+      {
+        "route": "/en-in/business/wholesalers",
+        "fromHome": ["/", "/en-in/business/wholesalers"],
+        "toHome": ["/en-in/business/wholesalers", "/"]
+      }
     ],
-    "fragmentTargets": [
-      { "sourceRoute": "/", "targetRoute": "/", "fragment": "process-section" },
-      { "sourceRoute": "/", "targetRoute": "/", "fragment": "process-section" },
-      { "sourceRoute": "/", "targetRoute": "/", "fragment": "process-section" },
+    "crossPageSections": [
       {
-        "sourceRoute": "/services",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/",
+        "href": "/en-in/business",
+        "targetId": "how-it-works"
       },
       {
-        "sourceRoute": "/services",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/en-in/business/accounting",
+        "href": "/en-in/business/billing",
+        "targetId": "after-sale-example"
       },
       {
-        "sourceRoute": "/services",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/en-in/business/accounting",
+        "href": "/en-in/business/inventory",
+        "targetId": "physical-count-example"
       },
       {
-        "sourceRoute": "/work",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/en-in/business/accounting",
+        "href": "/en-in/business/purchases",
+        "targetId": "supplier-bills"
       },
       {
-        "sourceRoute": "/work",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/en-in/business/billing",
+        "href": "/en-in/business/accounting",
+        "targetId": "month-end-example"
       },
       {
-        "sourceRoute": "/work",
-        "targetRoute": "/",
-        "fragment": "process-section"
+        "sourceRoute": "/en-in/business/billing",
+        "href": "/en-in/business/inventory",
+        "targetId": "physical-count-example"
+      },
+      {
+        "sourceRoute": "/en-in/business/billing",
+        "href": "/en-in/business/purchases",
+        "targetId": "purchase-returns"
+      },
+      {
+        "sourceRoute": "/en-in/business/distributors",
+        "href": "/en-in/business/accounting",
+        "targetId": "month-end-example"
+      },
+      {
+        "sourceRoute": "/en-in/business/distributors",
+        "href": "/en-in/business/billing",
+        "targetId": "after-sale-example"
+      },
+      {
+        "sourceRoute": "/en-in/business/distributors",
+        "href": "/en-in/business/inventory",
+        "targetId": "stock-by-location"
+      },
+      {
+        "sourceRoute": "/en-in/business/distributors",
+        "href": "/en-in/business/purchases",
+        "targetId": "supplier-bills"
+      },
+      {
+        "sourceRoute": "/en-in/business/inventory",
+        "href": "/en-in/business/distributors",
+        "targetId": "godown-transfers"
+      },
+      {
+        "sourceRoute": "/en-in/business/inventory",
+        "href": "/en-in/business/purchases",
+        "targetId": "goods-receipts"
+      },
+      {
+        "sourceRoute": "/en-in/business/inventory",
+        "href": "/en-in/business/retail",
+        "targetId": "shop-stock"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/accounting",
+        "targetId": "month-end"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/billing",
+        "targetId": "how-it-works"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/billing",
+        "targetId": "how-it-works"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/billing",
+        "targetId": "how-it-works"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/distributors",
+        "targetId": "shop-dues"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/inventory",
+        "targetId": "stock-by-location"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/purchases",
+        "targetId": "how-it-works"
+      },
+      {
+        "sourceRoute": "/en-in/business/pricing",
+        "href": "/en-in/business/wholesalers",
+        "targetId": "item-management"
+      },
+      {
+        "sourceRoute": "/en-in/business/purchases",
+        "href": "/en-in/business/accounting",
+        "targetId": "supplier-payments"
+      },
+      {
+        "sourceRoute": "/en-in/business/purchases",
+        "href": "/en-in/business/billing",
+        "targetId": "sales-returns"
+      },
+      {
+        "sourceRoute": "/en-in/business/purchases",
+        "href": "/en-in/business/inventory",
+        "targetId": "stock-by-location"
+      },
+      {
+        "sourceRoute": "/en-in/business/retail",
+        "href": "/en-in/business/accounting",
+        "targetId": "month-end-example"
+      },
+      {
+        "sourceRoute": "/en-in/business/retail",
+        "href": "/en-in/business/billing",
+        "targetId": "invoice-formats"
+      },
+      {
+        "sourceRoute": "/en-in/business/retail",
+        "href": "/en-in/business/inventory",
+        "targetId": "stock-reorder"
+      },
+      {
+        "sourceRoute": "/en-in/business/retail",
+        "href": "/en-in/business/purchases",
+        "targetId": "supplier-bills"
+      },
+      {
+        "sourceRoute": "/en-in/business/wholesalers",
+        "href": "/en-in/business/accounting",
+        "targetId": "month-end-example"
+      },
+      {
+        "sourceRoute": "/en-in/business/wholesalers",
+        "href": "/en-in/business/billing",
+        "targetId": "how-it-works"
+      },
+      {
+        "sourceRoute": "/en-in/business/wholesalers",
+        "href": "/en-in/business/inventory",
+        "targetId": "stock-by-location"
+      },
+      {
+        "sourceRoute": "/en-in/business/wholesalers",
+        "href": "/en-in/business/purchases",
+        "targetId": "supplier-bills"
       }
     ],
     "frameworkErrorSurfaces": {
@@ -81,7 +263,7 @@
     "canonicalInput": {
       "environmentVariable": "NEXT_PUBLIC_SITE_URL",
       "source": "source-fallback-unapproved",
-      "observedValue": "https://www.unisane.com",
+      "observedValue": "https://example.invalid",
       "ownerApproval": "required"
     },
     "environmentSchema": {
@@ -103,50 +285,204 @@
       },
       { "path": "pnpm-lock.yaml", "changed": true }
     ],
-    "routeCount": 3,
+    "routeCount": 10,
     "routeAnalyses": [
       {
         "route": "/",
-        "title": "Unisane | Full-stack Web & Product Development",
-        "descriptionBytes": 180,
-        "canonical": "https://www.unisane.com",
-        "robots": "index, follow",
-        "headingLevels": [1, 2, 3, 3, 3, 3, 3, 2, 2, 2, 3],
+        "title": "Unisane | Software for restaurants, shops and wholesalers",
+        "descriptionBytes": 155,
+        "canonical": "https://example.invalid",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 2, 2],
         "mainCount": 1,
-        "navLabels": ["Primary navigation", "Mobile navigation"],
-        "imageCount": 42,
-        "buttonCount": 13,
-        "linkCount": 55
+        "navLabels": [
+          "Main",
+          "Explore products",
+          "Restaurant POS by industry",
+          "Unisane Business by industry",
+          "Products",
+          "Business features",
+          "Business types",
+          "Restaurant POS",
+          "Restaurant resources"
+        ],
+        "imageCount": 9,
+        "buttonCount": 10,
+        "linkCount": 38
       },
       {
-        "route": "/services",
-        "title": "Services | Unisane Full-Stack Product Teams",
+        "route": "/en-in/business",
+        "title": "Billing & Inventory Software for Small Businesses | Unisane Business",
+        "descriptionBytes": 146,
+        "canonical": "https://example.invalid/en-in/business",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "How do you sell?",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 7,
+        "buttonCount": 29,
+        "linkCount": 28
+      },
+      {
+        "route": "/en-in/business/accounting",
+        "title": "Accounting Software for Small Businesses | Unisane Business",
+        "descriptionBytes": 155,
+        "canonical": "https://example.invalid/en-in/business/accounting",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Accounting software by business type",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 8,
+        "buttonCount": 35,
+        "linkCount": 27
+      },
+      {
+        "route": "/en-in/business/billing",
+        "title": "GST and Non-GST Billing Software for Small Businesses | Unisane Business",
+        "descriptionBytes": 156,
+        "canonical": "https://example.invalid/en-in/business/billing",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Billing software for retail, wholesale and distribution",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 7,
+        "buttonCount": 29,
+        "linkCount": 28
+      },
+      {
+        "route": "/en-in/business/distributors",
+        "title": "Billing and Inventory Software for Distributors | Unisane Business",
+        "descriptionBytes": 144,
+        "canonical": "https://example.invalid/en-in/business/distributors",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Distribution examples",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 9,
+        "buttonCount": 38,
+        "linkCount": 25
+      },
+      {
+        "route": "/en-in/business/inventory",
+        "title": "Inventory Management Software for Small Businesses | Unisane Business",
+        "descriptionBytes": 152,
+        "canonical": "https://example.invalid/en-in/business/inventory",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Inventory software by business type",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 6,
+        "buttonCount": 25,
+        "linkCount": 28
+      },
+      {
+        "route": "/en-in/business/pricing",
+        "title": "Unisane Business Pricing | Billing, Inventory & Accounting Software",
+        "descriptionBytes": 112,
+        "canonical": "https://example.invalid/en-in/business/pricing",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 2, 2, 3, 3, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 2,
+        "buttonCount": 8,
+        "linkCount": 28
+      },
+      {
+        "route": "/en-in/business/purchases",
+        "title": "Purchase Management Software for Small Businesses | Unisane Business",
+        "descriptionBytes": 169,
+        "canonical": "https://example.invalid/en-in/business/purchases",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
+        "mainCount": 1,
+        "navLabels": [
+          "Main",
+          "Purchase management software by business type",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 5,
+        "buttonCount": 25,
+        "linkCount": 27
+      },
+      {
+        "route": "/en-in/business/retail",
+        "title": "Billing and Inventory Software for Retail Shops | Unisane Business",
         "descriptionBytes": 141,
-        "canonical": "https://www.unisane.com/services",
-        "robots": "index, follow",
-        "headingLevels": [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3],
+        "canonical": "https://example.invalid/en-in/business/retail",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
         "mainCount": 1,
-        "navLabels": ["Primary navigation", "Mobile navigation"],
-        "imageCount": 0,
-        "buttonCount": 2,
-        "linkCount": 11
+        "navLabels": [
+          "Main",
+          "Retail shop examples",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 8,
+        "buttonCount": 36,
+        "linkCount": 25
       },
       {
-        "route": "/work",
-        "title": "Work | Unisane Case Studies",
-        "descriptionBytes": 131,
-        "canonical": "https://www.unisane.com/work",
-        "robots": "index, follow",
-        "headingLevels": [1, 2, 2, 2, 2, 2, 2, 3],
+        "route": "/en-in/business/wholesalers",
+        "title": "Billing and Inventory Software for Wholesalers | Unisane Business",
+        "descriptionBytes": 143,
+        "canonical": "https://example.invalid/en-in/business/wholesalers",
+        "robots": "noindex, follow",
+        "headingLevels": [1, 2, 3, 3, 3, 2, 2, 2],
         "mainCount": 1,
-        "navLabels": ["Primary navigation", "Mobile navigation"],
-        "imageCount": 10,
-        "buttonCount": 2,
-        "linkCount": 16
+        "navLabels": [
+          "Main",
+          "Wholesale examples",
+          "Products",
+          "Business features",
+          "Business types"
+        ],
+        "imageCount": 8,
+        "buttonCount": 35,
+        "linkCount": 25
       }
     ],
     "loopbackMissingRouteStatus": 404,
-    "verifiedStaticTargetCount": 99
+    "verifiedStaticTargetCount": 114
   },
   "baselines": {
     "performance": {
@@ -160,23 +496,72 @@
         {
           "route": "/",
           "sampleCount": 5,
-          "responseBytes": 187239,
-          "medianMilliseconds": 3.44,
-          "p95Milliseconds": 3.634
+          "responseBytes": 35813,
+          "medianMilliseconds": 1.503,
+          "p95Milliseconds": 1.668
         },
         {
-          "route": "/services",
+          "route": "/en-in/business",
           "sampleCount": 5,
-          "responseBytes": 43863,
-          "medianMilliseconds": 1.163,
-          "p95Milliseconds": 1.327
+          "responseBytes": 67452,
+          "medianMilliseconds": 1.517,
+          "p95Milliseconds": 1.731
         },
         {
-          "route": "/work",
+          "route": "/en-in/business/accounting",
           "sampleCount": 5,
-          "responseBytes": 57567,
-          "medianMilliseconds": 1.074,
-          "p95Milliseconds": 1.255
+          "responseBytes": 71488,
+          "medianMilliseconds": 1.721,
+          "p95Milliseconds": 2.059
+        },
+        {
+          "route": "/en-in/business/billing",
+          "sampleCount": 5,
+          "responseBytes": 71847,
+          "medianMilliseconds": 1.45,
+          "p95Milliseconds": 2.066
+        },
+        {
+          "route": "/en-in/business/distributors",
+          "sampleCount": 5,
+          "responseBytes": 78222,
+          "medianMilliseconds": 1.469,
+          "p95Milliseconds": 2.239
+        },
+        {
+          "route": "/en-in/business/inventory",
+          "sampleCount": 5,
+          "responseBytes": 62748,
+          "medianMilliseconds": 1.282,
+          "p95Milliseconds": 1.361
+        },
+        {
+          "route": "/en-in/business/pricing",
+          "sampleCount": 5,
+          "responseBytes": 43227,
+          "medianMilliseconds": 1.094,
+          "p95Milliseconds": 1.218
+        },
+        {
+          "route": "/en-in/business/purchases",
+          "sampleCount": 5,
+          "responseBytes": 64042,
+          "medianMilliseconds": 1.353,
+          "p95Milliseconds": 1.479
+        },
+        {
+          "route": "/en-in/business/retail",
+          "sampleCount": 5,
+          "responseBytes": 73523,
+          "medianMilliseconds": 1.369,
+          "p95Milliseconds": 1.426
+        },
+        {
+          "route": "/en-in/business/wholesalers",
+          "sampleCount": 5,
+          "responseBytes": 72445,
+          "medianMilliseconds": 1.309,
+          "p95Milliseconds": 1.477
         }
       ]
     },
@@ -188,40 +573,149 @@
         "routeHtmlBytes": null
       },
       "totals": {
-        "bytes": 905244,
-        "gzipBytes": 280127,
-        "javascriptBytes": 843874,
-        "cssBytes": 61370
+        "bytes": 690437,
+        "gzipBytes": 209631,
+        "javascriptBytes": 647326,
+        "cssBytes": 43111
       },
       "routeHtml": [
-        { "route": "/", "htmlBytes": 187239, "htmlGzipBytes": 36178 },
-        { "route": "/services", "htmlBytes": 43863, "htmlGzipBytes": 8574 },
-        { "route": "/work", "htmlBytes": 57567, "htmlGzipBytes": 8818 }
+        { "route": "/", "htmlBytes": 35813, "htmlGzipBytes": 6760 },
+        {
+          "route": "/en-in/business",
+          "htmlBytes": 67452,
+          "htmlGzipBytes": 10455
+        },
+        {
+          "route": "/en-in/business/accounting",
+          "htmlBytes": 71488,
+          "htmlGzipBytes": 11453
+        },
+        {
+          "route": "/en-in/business/billing",
+          "htmlBytes": 71847,
+          "htmlGzipBytes": 11677
+        },
+        {
+          "route": "/en-in/business/distributors",
+          "htmlBytes": 78222,
+          "htmlGzipBytes": 12843
+        },
+        {
+          "route": "/en-in/business/inventory",
+          "htmlBytes": 62748,
+          "htmlGzipBytes": 9745
+        },
+        {
+          "route": "/en-in/business/pricing",
+          "htmlBytes": 43227,
+          "htmlGzipBytes": 8524
+        },
+        {
+          "route": "/en-in/business/purchases",
+          "htmlBytes": 64042,
+          "htmlGzipBytes": 10124
+        },
+        {
+          "route": "/en-in/business/retail",
+          "htmlBytes": 73523,
+          "htmlGzipBytes": 12146
+        },
+        {
+          "route": "/en-in/business/wholesalers",
+          "htmlBytes": 72445,
+          "htmlGzipBytes": 11971
+        }
       ],
       "assets": [
         {
-          "path": "static/chunks/19a1455f0db11319.js",
+          "path": "static/chunks/03e0f72e2336ea92.js",
           "type": "js",
-          "bytes": 13918,
-          "gzipBytes": 5264
+          "bytes": 8899,
+          "gzipBytes": 2819
         },
         {
-          "path": "static/chunks/4e1aca99bba43598.js",
+          "path": "static/chunks/06ee1e233eb6b9dd.js",
           "type": "js",
-          "bytes": 10724,
-          "gzipBytes": 3819
+          "bytes": 17454,
+          "gzipBytes": 6471
         },
         {
-          "path": "static/chunks/534623852d177cfe.js",
+          "path": "static/chunks/1b88f96245a25c66.js",
           "type": "js",
-          "bytes": 206471,
-          "gzipBytes": 71556
+          "bytes": 8619,
+          "gzipBytes": 2709
         },
         {
-          "path": "static/chunks/589a669da3c5d99f.js",
+          "path": "static/chunks/24df1248a0f89eaf.js",
+          "type": "js",
+          "bytes": 27853,
+          "gzipBytes": 6895
+        },
+        {
+          "path": "static/chunks/32f9cd0d98943f9c.css",
+          "type": "css",
+          "bytes": 23272,
+          "gzipBytes": 4674
+        },
+        {
+          "path": "static/chunks/3792e4d98d8c8175.css",
+          "type": "css",
+          "bytes": 7261,
+          "gzipBytes": 1811
+        },
+        {
+          "path": "static/chunks/3ab5fcd9d274e745.js",
+          "type": "js",
+          "bytes": 8355,
+          "gzipBytes": 2719
+        },
+        {
+          "path": "static/chunks/3d8401dea2ee2c25.js",
+          "type": "js",
+          "bytes": 8426,
+          "gzipBytes": 2772
+        },
+        {
+          "path": "static/chunks/476f7bbf128e4e07.css",
+          "type": "css",
+          "bytes": 1183,
+          "gzipBytes": 409
+        },
+        {
+          "path": "static/chunks/4cf4bc51d95c9e49.js",
+          "type": "js",
+          "bytes": 8812,
+          "gzipBytes": 2808
+        },
+        {
+          "path": "static/chunks/50b78d5035f66ce7.js",
           "type": "js",
           "bytes": 85423,
-          "gzipBytes": 22776
+          "gzipBytes": 22777
+        },
+        {
+          "path": "static/chunks/5324e5e78b5dbdb0.css",
+          "type": "css",
+          "bytes": 1429,
+          "gzipBytes": 466
+        },
+        {
+          "path": "static/chunks/62b2d9cac4a14c15.js",
+          "type": "js",
+          "bytes": 215037,
+          "gzipBytes": 67353
+        },
+        {
+          "path": "static/chunks/67dbdd60fbd8c3df.js",
+          "type": "js",
+          "bytes": 8883,
+          "gzipBytes": 2784
+        },
+        {
+          "path": "static/chunks/695d37e70d69b3b0.css",
+          "type": "css",
+          "bytes": 4687,
+          "gzipBytes": 1484
         },
         {
           "path": "static/chunks/79dc33e2bea3fec6.js",
@@ -230,10 +724,16 @@
           "gzipBytes": 224
         },
         {
-          "path": "static/chunks/82bdb4072e4ec879.js",
+          "path": "static/chunks/7fa41695de7d8824.js",
           "type": "js",
-          "bytes": 34301,
-          "gzipBytes": 11570
+          "bytes": 3419,
+          "gzipBytes": 1223
+        },
+        {
+          "path": "static/chunks/9512c226fd649a74.css",
+          "type": "css",
+          "bytes": 5279,
+          "gzipBytes": 1950
         },
         {
           "path": "static/chunks/a6dad97d9634a72d.js",
@@ -242,49 +742,31 @@
           "gzipBytes": 39520
         },
         {
-          "path": "static/chunks/aa61e466b92f43e7.css",
-          "type": "css",
-          "bytes": 61370,
-          "gzipBytes": 10752
-        },
-        {
-          "path": "static/chunks/b64676c0b7771fb0.js",
+          "path": "static/chunks/ae2971b6fa257749.js",
           "type": "js",
-          "bytes": 13918,
-          "gzipBytes": 5268
+          "bytes": 9051,
+          "gzipBytes": 2869
         },
         {
-          "path": "static/chunks/d1ad559990ad03eb.js",
+          "path": "static/chunks/b17d8b122405620e.js",
           "type": "js",
-          "bytes": 9120,
-          "gzipBytes": 3572
+          "bytes": 5651,
+          "gzipBytes": 2178
         },
         {
-          "path": "static/chunks/d620679d831a1434.js",
+          "path": "static/chunks/e8794e44469560d1.js",
           "type": "js",
-          "bytes": 27853,
-          "gzipBytes": 6895
+          "bytes": 98671,
+          "gzipBytes": 25467
         },
         {
-          "path": "static/chunks/d7222934e1d8b79b.js",
+          "path": "static/chunks/edc9e19a3ceded46.js",
           "type": "js",
-          "bytes": 98673,
-          "gzipBytes": 25470
+          "bytes": 9988,
+          "gzipBytes": 3366
         },
         {
-          "path": "static/chunks/e362616f1a5b0710.js",
-          "type": "js",
-          "bytes": 214814,
-          "gzipBytes": 67326
-        },
-        {
-          "path": "static/chunks/ea9c7f482f5a9832.js",
-          "type": "js",
-          "bytes": 5874,
-          "gzipBytes": 2232
-        },
-        {
-          "path": "static/chunks/turbopack-f0716bbef31321f3.js",
+          "path": "static/chunks/turbopack-5101c6aeabcd987a.js",
           "type": "js",
           "bytes": 9909,
           "gzipBytes": 3883
@@ -298,155 +780,610 @@
         "largestAssetBytes": null,
         "perAssetBytes": null
       },
-      "count": 21,
-      "totals": { "bytes": 13145971, "largestBytes": 2666949 },
+      "count": 86,
+      "totals": { "bytes": 3725067, "largestBytes": 168694 },
       "assets": [
         {
-          "path": "/images/cta/code-sample.png",
-          "bytes": 611726,
-          "sha256": "48be2dac87cba0eb03bfe489988c14b0baefb1fde9b307d8b38023d799a1f36e",
-          "width": 2112,
-          "height": 1726
+          "path": "/images/accounting.0abbc595b5dc.webp",
+          "bytes": 49476,
+          "sha256": "0abbc595b5dcf594db2cdf2fdc47b7fc5c1c3a721f774708889efe5f20401dde",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/icons/android-chrome-192x192.png",
-          "bytes": 5555,
-          "sha256": "c47d688068fed6779330b13f6cb875fc38ab9972c75635dc15906e977eb6c9c9",
-          "width": 192,
-          "height": 192
+          "path": "/images/billing.5197317bf435.webp",
+          "bytes": 168694,
+          "sha256": "5197317bf435fe206c0d7140f90f89aa752556ea7ad72c75cbeb9b76f4b21d47",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/icons/android-chrome-512x512.png",
-          "bytes": 18868,
-          "sha256": "0cc7d0d746ae4682c146e46936ae618728235f292fa9f1a84290b9525b80d2fe",
-          "width": 512,
-          "height": 512
-        },
-        {
-          "path": "/images/icons/apple-touch-icon.png",
-          "bytes": 5137,
-          "sha256": "90939cfa0f0b08b7cbdc730036b88797da46158fb7bf223c951706494d2d1edc",
+          "path": "/images/brand/apple-touch-icon.4afc52dba36d.png",
+          "bytes": 4773,
+          "sha256": "4afc52dba36d2c5e4e805deb08702195e587081c7c51c9a57eb9c7a20e71be7e",
           "width": 180,
           "height": 180
         },
         {
-          "path": "/images/icons/favicon-16x16.png",
-          "bytes": 386,
-          "sha256": "f437784f83c2dbf3f7c3c72725bba27004d81bebaa39c6df94e8f46c90737887",
-          "width": 16,
-          "height": 16
-        },
-        {
-          "path": "/images/icons/favicon-32x32.png",
-          "bytes": 721,
-          "sha256": "4ad6e33207059a2beec9cd2762113324dc7f5b3c50bdd7cd963643960c8f470b",
+          "path": "/images/brand/favicon-32x32.54e03fada7e7.png",
+          "bytes": 1309,
+          "sha256": "54e03fada7e744a629323a63f896f8247919c7294d5739c1df91b60844225666",
           "width": 32,
           "height": 32
         },
         {
-          "path": "/images/icons/favicon.ico",
-          "bytes": 15406,
-          "sha256": "4d1445eb78130f8066e65a3eaddb783904e2e7447aaab18f627f74b75d1171f7",
-          "width": 16,
-          "height": 16
+          "path": "/images/brand/favicon.686b57afe79e.svg",
+          "bytes": 551,
+          "sha256": "686b57afe79e5aae52ec260d07d1bed18b4c6539338c50f01585c6e4c7f0e1af",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/bill-generator.png",
-          "bytes": 795314,
-          "sha256": "fb2f3020fc2294ee201b643003a6cffe959facb587d7b9f4fcf113ef41112ddf",
-          "width": 2522,
-          "height": 1870
+          "path": "/images/brand/icon-192.af9dbe434bbd.png",
+          "bytes": 5024,
+          "sha256": "af9dbe434bbd547bcf6d4c7fc81933eb982609923cc81e892c0401a51bf34892",
+          "width": 192,
+          "height": 192
         },
         {
-          "path": "/images/portfolio/billquest.png",
-          "bytes": 1646547,
-          "sha256": "078714f258ac92c6a88dde9d08fc862ba28dda48cc344644da615c0f95c0a90a",
-          "width": 2902,
-          "height": 1962
+          "path": "/images/brand/icon-512.ef57a707945a.png",
+          "bytes": 14347,
+          "sha256": "ef57a707945ae1111f7034ebfdbc6cb57ea7f047c6df7b4c6ea93ddfadbe6d81",
+          "width": 512,
+          "height": 512
         },
         {
-          "path": "/images/portfolio/examon.png",
-          "bytes": 545992,
-          "sha256": "c3103f1db7a723af0141bbd49caf409df175d3132778f5f71a422524507ecc76",
-          "width": 2520,
-          "height": 1962
+          "path": "/images/brand/icon-maskable-512.a551a285f6ea.png",
+          "bytes": 11956,
+          "sha256": "a551a285f6ea497f528fe66364ce3a5b3430a0dff0fc6c49f1c7234222e151cd",
+          "width": 512,
+          "height": 512
         },
         {
-          "path": "/images/portfolio/logo/bill-generator.png",
-          "bytes": 11908,
-          "sha256": "4b5628aa5f7ae93dc885770aef34ffb3e9562180b35fdd1b2da5b59fd106755a",
-          "width": 436,
-          "height": 404
+          "path": "/images/brand/safari-pinned-tab.5be498b3a475.svg",
+          "bytes": 378,
+          "sha256": "5be498b3a47589ea80219efceca12a3f55d17d1d7ea09382c827ad7e8bdefcf9",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/logo/billquest.png",
-          "bytes": 4682,
-          "sha256": "82afd46ea6b6a9c50157660c8a630ed8334ba221dbd2b7ec212e0b90a03041ba",
-          "width": 180,
-          "height": 180
+          "path": "/images/brand/unisane-header.28891c64873d.svg",
+          "bytes": 3075,
+          "sha256": "28891c64873dab94157a2b4a94a2f41cca73668ddf214cdb04b4735b5cfbc58b",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/logo/examon.png",
-          "bytes": 12182,
-          "sha256": "050296706f672b6bf96ce44f318003e14913f2d2dbbcaeffc25d2863229ad161",
-          "width": 388,
-          "height": 374
+          "path": "/images/brand/unisane-share.432442d688a4.png",
+          "bytes": 25853,
+          "sha256": "432442d688a48fd3f98d5c100fe4ace1225c434fb5dd386b025f99ceefcca6ec",
+          "width": 1200,
+          "height": 630
         },
         {
-          "path": "/images/portfolio/logo/rhythmo.png",
-          "bytes": 722420,
-          "sha256": "4d4abd0d9be1e7872be51fe34ac04bfb47ea4856526d70d7b2996aa0ac25a946",
-          "width": 966,
-          "height": 960
+          "path": "/images/distribution.7e28c51bdf5e.webp",
+          "bytes": 76036,
+          "sha256": "7e28c51bdf5e153387d4fa4c403247ae400f52899661d130ffa78e319908211e",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/logo/zipper.png",
-          "bytes": 16995,
-          "sha256": "586def191b3474bcc0f1ca2421b1612a50aa5fb0a1ca3ba6d71fb9560cd349b1",
-          "width": 518,
-          "height": 508
+          "path": "/images/gift-items.50fea4c03c53.webp",
+          "bytes": 5148,
+          "sha256": "50fea4c03c5356c44a65663230f9f7029cad5b0ec69d873febef2cb0dae8d2f5",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/rhythmo.png",
-          "bytes": 2666949,
-          "sha256": "a01c1a44474d237df94fb4b1cdda61c8122f514a7ec002846a0aafe491f17594",
-          "width": 2898,
-          "height": 1954
+          "path": "/images/inventory.97f67be23563.webp",
+          "bytes": 57562,
+          "sha256": "97f67be235633b21c0a2312cd9bc431d473f157c9b8c7e412c930b285aef839a",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/portfolio/zipper.png",
-          "bytes": 1989375,
-          "sha256": "b9692138c50044e63ed71220387d6deedd676c87b85c0fd2c43cd8f8ef3c80c6",
-          "width": 2520,
-          "height": 1960
+          "path": "/images/owner.4a7f4e02f040.webp",
+          "bytes": 52014,
+          "sha256": "4a7f4e02f04012fa27c7548f719c68e20491fdb0dffff3ff74dfe8f8736817f5",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/proccess/build-and-validate.png",
-          "bytes": 953928,
-          "sha256": "f6fdaee9391660b9e7f240faea4a7930a1ee4917acee75ff03152a06991e5a2c",
-          "width": 1024,
+          "path": "/images/packing-order.3d08071adb02.webp",
+          "bytes": 62868,
+          "sha256": "3d08071adb0285f5d96dc2353beda75c15ef7e780f211498b642f36108dd2713",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/payment.86d4c53330bf.webp",
+          "bytes": 46176,
+          "sha256": "86d4c53330bfd790641d938efbf60b7666cea08510b92959c1a2a54b2ed2606b",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/retail.c7ab73dd218c.webp",
+          "bytes": 81138,
+          "sha256": "c7ab73dd218cfe0f45524bb8785666b9a430872212fee2c0a136c627827d54af",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/stationery.1f5a6a2ea94d.webp",
+          "bytes": 12338,
+          "sha256": "1f5a6a2ea94d89df04c131b19bc4dddb95275bca7f4c8626f8d937b9b35f2402",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/stock-dispatch.6910a2c52c8f.webp",
+          "bytes": 61330,
+          "sha256": "6910a2c52c8f0b9345d431f138b3ffc234699df71a927ce67955502843e6dca5",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/stock-owner.e354b8cb2f33.webp",
+          "bytes": 70538,
+          "sha256": "e354b8cb2f33cbdc783e6235be373d4e61d8b61a6ee23e6863c056cb46bbd8ff",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/images/wholesale.fe09289d1096.webp",
+          "bytes": 49328,
+          "sha256": "fe09289d109639afa918a6607c03e11cebfe4309cae694fb305bc9c44b66cd6c",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/accounting-hero.787db9d49a99.webp",
+          "bytes": 111708,
+          "sha256": "787db9d49a9921a59578b248d6476cf3962670149c16f69832befde1e8ee7884",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/cash-accounts.3ca2d1d1692d.webp",
+          "bytes": 21760,
+          "sha256": "3ca2d1d1692d59b23a78a33d401e96f8d55ac4772a2549b38e80c3fe85fa7c5f",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/new-entry.7ea93ccc9ff4.webp",
+          "bytes": 22264,
+          "sha256": "7ea93ccc9ff403e467f7740dd006849b04b899499d856215ac715759daad5bfb",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/new-expense.10d15858af71.webp",
+          "bytes": 29520,
+          "sha256": "10d15858af71d060b4be25abeda12a96f24c36293bde116f2caf55360b6cbfa6",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/october-balance-sheet.9c87a4ea0c5e.jpg",
+          "bytes": 63936,
+          "sha256": "9c87a4ea0c5e62d4060e7c06ec3b07563bae909e7e7c65b11782164171ea8f47",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/october-profit-loss.0b90e9a5f97f.jpg",
+          "bytes": 31312,
+          "sha256": "0b90e9a5f97f7c2faaf0b25614d78190f55638576ade4f0cc7737656a8052d9e",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/receipt.affb36112509.webp",
+          "bytes": 33578,
+          "sha256": "affb36112509215d029b19678276c7a3a100db02ab4fa66dd2c1716cf483ad0b",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/accounting/shop-items.ab37705de07b.webp",
+          "bytes": 19708,
+          "sha256": "ab37705de07bc540693bf7f9fd41a786e767d5db2d5e4052d200e709b806c066",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/billing/counter-items.2ff8524b32b5.webp",
+          "bytes": 17770,
+          "sha256": "2ff8524b32b573748909a91ca405e509df09bbbdd9a56c4d8e33baf0320e71c7",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/billing/gift-order.fa45e9e22687.webp",
+          "bytes": 44754,
+          "sha256": "fa45e9e226878b4d137915171c400b4e1dc6ece57ccd99a279bd6b453ff14627",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/billing/gst-sample.6d0c5b62cf33.webp",
+          "bytes": 48290,
+          "sha256": "6d0c5b62cf335501ffaa894cd624aaef121696b27fafec81016c9bf99b796a87",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/billing/new-return.c4d5bc667972.png",
+          "bytes": 53735,
+          "sha256": "c4d5bc667972eee54476a45b6a6ac5ee5ee840fe37b99dca0d6d22eeea6c13b6",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/billing/new-sale.46122090124e.png",
+          "bytes": 106660,
+          "sha256": "46122090124ea2c30628baf29966a4e83947649f8556bf43225736d62631efba",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/billing/payment-check.69464aee5c01.webp",
+          "bytes": 78672,
+          "sha256": "69464aee5c014dd8e245be76e62e081a838559d5b30ce1697a9d416a61178297",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/billing/payments.51cdbf3db0ca.png",
+          "bytes": 87767,
+          "sha256": "51cdbf3db0caeb4551d864e5730a72d63c943b761ce1f8392d3108f43a1e6fed",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/billing/print-share.852ca284f00f.png",
+          "bytes": 25871,
+          "sha256": "852ca284f00fbb8fbb629a292b4b70f190455e3b9f0e52db2ad0a4fa7e8b9520",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/hardware-items.8840aa31e808.webp",
+          "bytes": 23356,
+          "sha256": "8840aa31e8087fe31d274e470ab89984afcc911f0541fd11f4eec3a389cfb9f9",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/business/hardware.5b41184f6c0b.webp",
+          "bytes": 88172,
+          "sha256": "5b41184f6c0ba88e7010b0000b42e819a5f6a115637cedd9dbcf0c706b745ae9",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/business/items-phone.c19a1be51201.png",
+          "bytes": 44588,
+          "sha256": "c19a1be51201c339d5eecca207b46ad7512215e88cd222b309d81696e7d654a3",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/new-return-phone.eb6508a890af.png",
+          "bytes": 18696,
+          "sha256": "eb6508a890af7c04604f499706e6ac9fca9d9b1d7153283499b2297667b0d708",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/new-sale-phone.820ae0ff0345.png",
+          "bytes": 40245,
+          "sha256": "820ae0ff03451e7c3aab0c1898a497e6f0b176429adfd9cae03f48027f224a32",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/payments-phone.b53dedcc6d2e.png",
+          "bytes": 31975,
+          "sha256": "b53dedcc6d2ea83050f76f030460bebc630891b21b4ef6e6e1ed9c38c2ca0c8f",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/stock-movements-phone.df07c4a5c935.png",
+          "bytes": 55154,
+          "sha256": "df07c4a5c9352bcf917bf914d7f7fca509dbf8ce657106a8fa22631377a29703",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "path": "/marketing/business/stock-movements.f260bef1501a.png",
+          "bytes": 98444,
+          "sha256": "f260bef1501a4fa0974eb793a4d08a81d14df15bd00e6583a4f811ebd933340e",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/distributors/account.37c25324f670.jpg",
+          "bytes": 15823,
+          "sha256": "37c25324f6704e6169d4e60fbfa70307a4c6bf8fd136d0d0fe00e5000f72558e",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/collections.063246eed11c.jpg",
+          "bytes": 12872,
+          "sha256": "063246eed11cb653b59497ebb600e4bda00aad3c813feb9d7c0c5663eb42c49a",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/distributor-hero.899502e9b8ff.webp",
+          "bytes": 108400,
+          "sha256": "899502e9b8ffce7fdc5d7f2a186d733841fbb920ae07e99cd577fc1b9ae26fe9",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/goods.5719bf311c0f.jpg",
+          "bytes": 24909,
+          "sha256": "5719bf311c0f26f4e67dd8ee5b0bff33aa4895e0d01a6f6e9596961ac4dd116b",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/invoice.821ebc42637a.jpg",
+          "bytes": 19528,
+          "sha256": "821ebc42637ad0f6f8cd31ecf08a52aa7479cb285b784688c7b89a472a0196fc",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/sales.1076c198393c.jpg",
+          "bytes": 16253,
+          "sha256": "1076c198393c255c3503b396b30b97f02b68b97126456b15a9e339f079e2f2d7",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/snack-items.9529810d1fcf.webp",
+          "bytes": 18824,
+          "sha256": "9529810d1fcfbb70c0f804192b1e4e66946e9e13ed833e0180b6a9b2e35a5f09",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/stock.d5a2ecc16227.jpg",
+          "bytes": 17783,
+          "sha256": "d5a2ecc16227083c6c212b1eff7db358312581ea71c0bdf64a0a4de552a9300c",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/distributors/transfer.f0a7ec70de70.jpg",
+          "bytes": 16679,
+          "sha256": "f0a7ec70de703c11d37b3bb14c15dcbd8032ffa3f8240c251364a6bdd63471b6",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/bakery-small.9be28f8f4bf8.webp",
+          "bytes": 31944,
+          "sha256": "9be28f8f4bf81ce36826a0e34e0dd1b3c06bbb255ff3f146ea881dc63cbb7bef",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/bakery.a39909acf119.webp",
+          "bytes": 88756,
+          "sha256": "a39909acf119983fe0b2518b3a71cb91c4adeea497564cd2965902ca6b8741f9",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/invoice-desktop.769b4be5bacb.webp",
+          "bytes": 47120,
+          "sha256": "769b4be5bacb1396cbf35ce95455a98d9307961b0bdd66f0020f17fc67b139af",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/invoice-phone.9cda338ccf23.webp",
+          "bytes": 21704,
+          "sha256": "9cda338ccf23d44ec32c8f68d6af84d3537f9243df5a7b58825b5576c0dbf864",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/register-desktop.1586341d7c85.webp",
+          "bytes": 101634,
+          "sha256": "1586341d7c8587e4be7c0e299f2de20bb0bb3f7d77eafad0c8121092edebae27",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/home/register-phone.a7fbb044312b.webp",
+          "bytes": 53930,
+          "sha256": "a7fbb044312bab07ca8ad9dcccc0552e503417c2b24f37525413c89a2f82b817",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/inventory/import-items.583da72511bf.png",
+          "bytes": 98003,
+          "sha256": "583da72511bfbcf5be364a22f0092b570e67b49f7e67f6142055508b06a70aa3",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/inventory/item-overview.0e3fb1f97ade.png",
+          "bytes": 121872,
+          "sha256": "0e3fb1f97ade859437e0ca3b5af6bfe576c6a2c453c3dbbe9163b1d91e26a344",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/inventory/items.1465857ee891.png",
+          "bytes": 108004,
+          "sha256": "1465857ee891d3f3c27f99803d60cdefbb654d13f38c42cd26ac77e47d53e156",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "path": "/marketing/purchases/cartons.494cc3e89605.webp",
+          "bytes": 48266,
+          "sha256": "494cc3e896057498c2b38215a4a5ded8e825fdcd28fbc9e91a939b2f97f4abd0",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/purchases/new-bill.17188d5e8c39.jpg",
+          "bytes": 32816,
+          "sha256": "17188d5e8c39594b4802fcb282f6ef5160a9bbe90e86bc23d4f153ca46ed6f61",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/purchases/purchase-order.58c8b3539517.jpg",
+          "bytes": 17215,
+          "sha256": "58c8b35395171a833760b81a8da0193094e8d4eb8e5cc1f45a8a94c50a5165be",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/purchases/receive-stock.d269a45e9ed8.png",
+          "bytes": 62125,
+          "sha256": "d269a45e9ed8806a7bb14a15aa3f48937542fcd38522537240704ec4a790d8cf",
+          "width": 820,
           "height": 1024
         },
         {
-          "path": "/images/proccess/design-and-architect.png",
-          "bytes": 1065945,
-          "sha256": "d17f2f57ca3dc861dfabafd36baf75489c8a562503e28fa4d1034e229df1bc69",
-          "width": 1024,
-          "height": 1024
+          "path": "/marketing/purchases/receiving.ebe6aa15ad7d.webp",
+          "bytes": 66474,
+          "sha256": "ebe6aa15ad7da3cb7dddae7c6bccc53972f6934238fad1ca223a3cba7abc5b55",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/proccess/discover-and-align.png",
-          "bytes": 1074710,
-          "sha256": "1504afae5594426ea603ab94e07896119bfb7b8bc74fe26693751ce4ca211fbf",
-          "width": 1024,
-          "height": 1024
+          "path": "/marketing/purchases/supplier-items.9bafd259bac9.webp",
+          "bytes": 33780,
+          "sha256": "9bafd259bac945c65d46d7d3339da63261a8537b0e1a060e571347ba8bb5fcb6",
+          "width": null,
+          "height": null
         },
         {
-          "path": "/images/proccess/launch-and-grow.png",
-          "bytes": 981225,
-          "sha256": "75684ea6397585dbe7e4be2d3de036db262dfe591746b73364465a748806cab0",
-          "width": 1024,
-          "height": 1024
+          "path": "/marketing/retail/cash-change.a6e53be41af0.jpg",
+          "bytes": 15839,
+          "sha256": "a6e53be41af021b4294186d7e00a63141ad19fcdff3f92221a3b2dab4c476468",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/cash-drawer.90dafd81d13a.jpg",
+          "bytes": 17159,
+          "sha256": "90dafd81d13a4d5d6e771172fa3ec0a77b60b0538bcb1a140954a543d47b0efd",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/counter-sale.5009df1e653a.jpg",
+          "bytes": 23048,
+          "sha256": "5009df1e653a11c88c153e33b6f51c2995a3b7515d5186b262a5ad86884544a2",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/customer-due.54bc8beb54fc.jpg",
+          "bytes": 19086,
+          "sha256": "54bc8beb54fcdd0679cca9afc01a4f1c63c434c7d08ea5187d140f83a987fd34",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/grocery-items.6d83ba0c4782.webp",
+          "bytes": 24404,
+          "sha256": "6d83ba0c478231751d2a0e9bdb303f95185dfc47f4a9a4be28435aea7aefda56",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/retail-hero.efc2a5a684ff.webp",
+          "bytes": 118362,
+          "sha256": "efc2a5a684ff84c3ca33d9acb22d851773e150c15889bf806517544a2c1399fc",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/return-tablet.56166de4ae01.webp",
+          "bytes": 13428,
+          "sha256": "56166de4ae01cc54a18be2a03dc685b81950f9addeeaf4ecff02ceaff89bc0f6",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/retail/shelf-stock.0f3ede0aa25a.jpg",
+          "bytes": 16378,
+          "sha256": "0f3ede0aa25a80d5a434377dee8d537f4a765450588e0d143f16558a9bcf4091",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/buyer-dues.5222cad88a99.jpg",
+          "bytes": 15871,
+          "sha256": "5222cad88a997f0818b5749bd5b75e2c35b424dc9cb488b33ec6194d14790efb",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/delivery.a37f5c37c3c9.jpg",
+          "bytes": 28205,
+          "sha256": "a37f5c37c3c9077803f918b8c16d2ccc62c6c36ae554eb8508edccfecff861c8",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/garment-items.2e88ea5a0815.webp",
+          "bytes": 22636,
+          "sha256": "2e88ea5a0815ff67b204b2ef6427452aead5c8096c0517751a5d1c296ae4e9df",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/godown-stock.0f7a5db84d3e.jpg",
+          "bytes": 13609,
+          "sha256": "0f7a5db84d3ea83fa258df76b658fb901e11cd6e92164e41b1ee92cad93fae68",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/quotation.91b3bae7e834.jpg",
+          "bytes": 14300,
+          "sha256": "91b3bae7e834d89917cdd9aca2e3b741a03a80ceab591947937744a79a2bdec8",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/sales-order.58fa2a1496ec.jpg",
+          "bytes": 16548,
+          "sha256": "58fa2a1496ec7a6fbf94be6f3a97520bd9780db6ffb6038c226bf8699535c091",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/statement.2a29e74e2265.jpg",
+          "bytes": 16225,
+          "sha256": "2a29e74e2265274e8b48be130e8f4dd25a051a9fef1adbba846d02b58c82b2b3",
+          "width": null,
+          "height": null
+        },
+        {
+          "path": "/marketing/wholesalers/wholesale-hero.f63e95998ccf.webp",
+          "bytes": 107408,
+          "sha256": "f63e95998ccf6a6877ef03412b88d30e46eafeadd6e1d5417b33eca4fb199ae4",
+          "width": null,
+          "height": null
         }
       ]
     }

@@ -1,0 +1,7 @@
+.alert strong {
+  color: #904012;
+}
+.total {
+  color: var(--accent);
+  font-weight: 550;
+}

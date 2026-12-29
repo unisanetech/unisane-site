@@ -1,0 +1,65 @@
+.screen {
+  --pad: clamp(12px, 1.3vw, 20px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  border: 5px solid #fdfcf9;
+  border-bottom: 0;
+  border-radius: 21px 21px 0 0;
+  overflow: clip;
+  background: white;
+  box-shadow: 0 5px 24px #17182116;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: white;
+  padding-left: var(--pad);
+  padding-right: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.bar > span {
+  margin-left: auto;
+  font-weight: 450;
+}
+.bar > button {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: white;
+  background: transparent;
+}
+.bar > button:hover {
+  background: #ffffff24;
+}
+.bar > button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -4px;
+}
+
+@container (width < 350px) {
+  .bar {
+    font-size: 11px;
+    gap: 3px;
+  }
+}
+@media (max-width: 700px) {
+  .screen {
+    --pad: 12px;
+    font-size: 13px;
+    border-width: 3px;
+  }
+  .screen:not(:last-child) {
+    border-radius: 17px;
+    border-bottom: 3px solid #fdfcf9;
+  }
+}

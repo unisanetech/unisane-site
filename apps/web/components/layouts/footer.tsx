@@ -1,65 +1,116 @@
-'use client';
+'use client'
 
-import Link from 'next/link';
-import { useHeaderSection } from '@/hooks/use-header-section';
-import { Logo } from '@/components/shared/logo';
-
-const primaryLinks = [
-  { label: 'Services', href: '/services' },
-  { label: 'Process', href: '/#process-section' },
-  { label: 'Our Work', href: '/work' },
-];
+import { createElement } from 'react'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { ArrowUp } from 'lucide-react'
+import { SectionButton, SectionLink } from '@/components/shared/section-button'
+import { Logo } from '@/components/shared/logo'
+import { CopyEmail } from '@/components/shared/copy-email'
+import { BusinessLinks, RestaurantIndustries } from './company-menus'
+import { RestaurantResources } from './restaurant-resources'
+import {
+  pos,
+  restaurant,
+  business,
+  businessPath,
+  features,
+  audiences,
+} from '@/lib/content/products'
 
 export function SiteFooter() {
-  const footerRef = useHeaderSection<HTMLDivElement>({
-    background: 'bg-background',
-    foreground: 'text-foreground',
-    accentColor: 'text-primary',
-  });
-
+  const pathname = usePathname()
+  const home = pathname === '/'
+  const pricing = businessPath('pricing')
   return (
-    <footer ref={footerRef} className="bg-background pt-10 pb-16 sm:pt-14 sm:pb-20">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-          <div className="space-y-6">
-            <Link href="/" className="flex items-center gap-3">
-              <Logo size={36} className="text-primary" aria-hidden />
-              <span className="text-xl font-semibold tracking-tight">Unisane</span>
-            </Link>
-            <p className="text-muted-foreground max-w-sm text-sm leading-relaxed">
-              Full-stack partners for ambitious teams. Strategy, design, engineering, and ongoing
-              growth—all under one roof.
+    <footer>
+      <section
+        id="contact"
+        className={home ? 'wrap company-contact' : 'wide contact'}
+        aria-labelledby="contact-title"
+      >
+        <div>
+          <h2 id="contact-title">Talk to Unisane</h2>
+          {!home && (
+            <p>
+              Tell us what you sell and how you work. We’ll help you choose.
             </p>
-          </div>
-
-          <FooterColumn title="Menu" links={primaryLinks} />
+          )}
         </div>
-      </div>
-    </footer>
-  );
-}
-
-function FooterColumn({
-  title,
-  links,
-}: {
-  title: string;
-  links: { label: string; href: string }[];
-}) {
-  return (
-    <div className="space-y-4">
-      <h3 className="text-muted-foreground text-sm font-semibold tracking-[0.2em] uppercase">
-        {title}
-      </h3>
-      <ul className="text-muted-foreground space-y-3 text-sm">
-        {links.map((link) => (
-          <li key={link.label}>
-            <Link href={link.href} className="hover:text-foreground transition">
-              {link.label}
+        <CopyEmail />
+      </section>
+      {createElement(
+        'unisane-footer',
+        null,
+        <>
+          <Logo slot="logo" />
+          <nav slot="product" aria-label="Products">
+            {home ? (
+              <SectionLink
+                prefetch={false}
+                href={business}
+                targetId="how-it-works"
+              >
+                Business demo
+              </SectionLink>
+            ) : (
+              <Link
+                prefetch={false}
+                href={business}
+                aria-current={pathname === business ? 'page' : undefined}
+              >
+                Unisane Business
+              </Link>
+            )}
+            <Link
+              prefetch={false}
+              href={pricing}
+              aria-current={pathname === pricing ? 'page' : undefined}
+            >
+              Business pricing
             </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
+            {!home && (
+              <>
+                <SectionButton targetId="faqs">Common questions</SectionButton>
+                <a href={restaurant}>Restaurant POS</a>
+              </>
+            )}
+          </nav>
+          <nav aria-label="Business features">
+            <strong>{home ? 'Business features' : 'Features'}</strong>
+            <BusinessLinks pages={features} pathname={pathname} />
+          </nav>
+          <nav aria-label="Business types">
+            <strong>Who it’s for</strong>
+            <BusinessLinks pages={audiences} pathname={pathname} />
+          </nav>
+          {home && (
+            <>
+              <nav aria-label="Restaurant POS">
+                <strong>Restaurant POS</strong>
+                <a href={pos}>POS overview</a>
+                <RestaurantIndustries />
+                <a href={restaurant + '/quick-service'}>Quick service</a>
+                <a href={restaurant + '/pricing'}>Restaurant pricing</a>
+              </nav>
+              <nav aria-label="Restaurant resources">
+                <strong>Restaurant tools</strong>
+                <RestaurantResources />
+                <a
+                  href="/marketing/home/register-photos-credits.txt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Menu photo credits
+                </a>
+              </nav>
+            </>
+          )}
+          <SectionButton slot="top" targetId="main">
+            Back to top <ArrowUp size={15} aria-hidden="true" />
+          </SectionButton>
+        </>,
+      )}
+    </footer>
+  )
 }

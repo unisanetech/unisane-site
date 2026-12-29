@@ -1,0 +1,37 @@
+.owner,
+.cartons {
+  position: absolute;
+  bottom: 0;
+  aspect-ratio: 1;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.owner {
+  left: -1%;
+  width: 22%;
+  background-image: url('/marketing/purchases/receiving.ebe6aa15ad7d.webp');
+}
+.cartons {
+  right: 1%;
+  width: 20%;
+  bottom: 1%;
+  background-image: url('/marketing/purchases/cartons.494cc3e89605.webp');
+}
+.bill {
+  margin-top: 14px;
+}
+.bill div {
+  gap: 8px;
+}
+.bill dd {
+  white-space: nowrap;
+}
+@media (max-width: 1020px) {
+  .owner {
+    width: 18%;
+  }
+  .cartons {
+    width: 16%;
+    right: 0.6%;
+  }
+}

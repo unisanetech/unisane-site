@@ -4,6 +4,7 @@ coverage/
 .next/
 .turbo/
 .skopos/
+/.pos-preview/
 .env
 .env.*
 !.env.example

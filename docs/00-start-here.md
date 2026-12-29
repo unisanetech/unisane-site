@@ -29,6 +29,7 @@ remains a separate explicit governance action.
 
 ## Current product memory
 
+- [Product website checklist](work/plans/product-website.md)
 - [SEO and public URL management gap](findings/F-20260420-web-seo-and-public-url-management-gap.md)
 
 ## Historical migration evidence

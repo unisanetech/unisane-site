@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "scripts/check-site-asset-inventory.mjs",
-  "sourceInputDigest": "17a75b37b2d30aaee33f65175d42a0698d496d181131d0bfc05f04ca35a0535f",
+  "sourceInputDigest": "bd91f1d335bddacee31d19b99a70f7f8870a7f077ee8d955880000d615779ea6",
   "methodology": {
     "generationCommand": "node scripts/check-site-asset-inventory.mjs --write",
     "verificationCommand": "pnpm check:asset-inventory",
@@ -24,19 +24,27 @@
     "conclusions": "none: inventory does not decide rights, license, brand, privacy, provider, thresholds, publication, or optimization"
   },
   "assets": {
-    "count": 22,
-    "imageCount": 22,
-    "fontCount": 0,
-    "otherStaticCount": 0,
-    "customerLikeOpaqueCount": 10,
-    "totalBytes": 13161377,
+    "count": 94,
+    "imageCount": 87,
+    "fontCount": 1,
+    "otherStaticCount": 6,
+    "customerLikeOpaqueCount": 0,
+    "totalBytes": 3942528,
     "byMediaType": {
+      "application/pdf": 1,
+      "font/woff2": 1,
+      "image/jpeg": 22,
       "image/png": 20,
-      "image/x-icon": 2
+      "image/svg+xml": 3,
+      "image/webp": 41,
+      "image/x-icon": 1,
+      "text/css": 2,
+      "text/javascript": 2,
+      "text/plain": 1
     },
     "entries": [
       {
-        "assetId": "asset-4d1445eb78130f80",
+        "assetId": "asset-ee2d63b29828ea46",
         "locator": {
           "kind": "repository-path",
           "value": "apps/web/app/favicon.ico"
@@ -44,8 +52,8 @@
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/x-icon",
-        "bytes": 15406,
-        "sha256": "4d1445eb78130f8066e65a3eaddb783904e2e7447aaab18f627f74b75d1171f7",
+        "bytes": 15086,
+        "sha256": "ee2d63b29828ea46469b4db881514492cdc8bb0cddfa16101fce8ffe91e40c99",
         "dimensions": [
           {
             "width": 16,
@@ -62,34 +70,119 @@
         ]
       },
       {
-        "assetId": "asset-48be2dac87cba0eb",
+        "assetId": "asset-2315f5fb1b6210c4",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/cta/code-sample.png"
+          "value": "apps/web/app/fonts/geist.woff2"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "font",
+        "mediaType": "font/woff2",
+        "bytes": 29420,
+        "sha256": "2315f5fb1b6210c43376a1fecf64bcc87b742c12dc1627ab060002159a5488cb",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-0abbc595b5dcf594",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/accounting.0abbc595b5dc.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/png",
-        "bytes": 611726,
-        "sha256": "48be2dac87cba0eb03bfe489988c14b0baefb1fde9b307d8b38023d799a1f36e",
+        "mediaType": "image/webp",
+        "bytes": 49476,
+        "sha256": "0abbc595b5dcf594db2cdf2fdc47b7fc5c1c3a721f774708889efe5f20401dde",
         "dimensions": [
           {
-            "width": 2112,
-            "height": 1726
+            "width": 720,
+            "height": 480
           }
         ]
       },
       {
-        "assetId": "asset-c47d688068fed677",
+        "assetId": "asset-5197317bf435fe20",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/android-chrome-192x192.png"
+          "value": "apps/web/public/images/billing.5197317bf435.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 168694,
+        "sha256": "5197317bf435fe206c0d7140f90f89aa752556ea7ad72c75cbeb9b76f4b21d47",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-4afc52dba36d2c5e",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/apple-touch-icon.4afc52dba36d.png"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/png",
-        "bytes": 5555,
-        "sha256": "c47d688068fed6779330b13f6cb875fc38ab9972c75635dc15906e977eb6c9c9",
+        "bytes": 4773,
+        "sha256": "4afc52dba36d2c5e4e805deb08702195e587081c7c51c9a57eb9c7a20e71be7e",
+        "dimensions": [
+          {
+            "width": 180,
+            "height": 180
+          }
+        ]
+      },
+      {
+        "assetId": "asset-54e03fada7e744a6",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/favicon-32x32.54e03fada7e7.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 1309,
+        "sha256": "54e03fada7e744a629323a63f896f8247919c7294d5739c1df91b60844225666",
+        "dimensions": [
+          {
+            "width": 32,
+            "height": 32
+          }
+        ]
+      },
+      {
+        "assetId": "asset-686b57afe79e5aae",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/favicon.686b57afe79e.svg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/svg+xml",
+        "bytes": 551,
+        "sha256": "686b57afe79e5aae52ec260d07d1bed18b4c6539338c50f01585c6e4c7f0e1af",
+        "dimensions": [
+          {
+            "width": 50,
+            "height": 50
+          }
+        ]
+      },
+      {
+        "assetId": "asset-af9dbe434bbd547b",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/icon-192.af9dbe434bbd.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 5024,
+        "sha256": "af9dbe434bbd547bcf6d4c7fc81933eb982609923cc81e892c0401a51bf34892",
         "dimensions": [
           {
             "width": 192,
@@ -98,16 +191,16 @@
         ]
       },
       {
-        "assetId": "asset-0cc7d0d746ae4682",
+        "assetId": "asset-ef57a707945ae111",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/android-chrome-512x512.png"
+          "value": "apps/web/public/images/brand/icon-512.ef57a707945a.png"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/png",
-        "bytes": 18868,
-        "sha256": "0cc7d0d746ae4682c146e46936ae618728235f292fa9f1a84290b9525b80d2fe",
+        "bytes": 14347,
+        "sha256": "ef57a707945ae1111f7034ebfdbc6cb57ea7f047c6df7b4c6ea93ddfadbe6d81",
         "dimensions": [
           {
             "width": 512,
@@ -116,847 +209,2311 @@
         ]
       },
       {
-        "assetId": "asset-90939cfa0f0b08b7",
+        "assetId": "asset-a551a285f6ea497f",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/apple-touch-icon.png"
+          "value": "apps/web/public/images/brand/icon-maskable-512.a551a285f6ea.png"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/png",
-        "bytes": 5137,
-        "sha256": "90939cfa0f0b08b7cbdc730036b88797da46158fb7bf223c951706494d2d1edc",
+        "bytes": 11956,
+        "sha256": "a551a285f6ea497f528fe66364ce3a5b3430a0dff0fc6c49f1c7234222e151cd",
         "dimensions": [
           {
-            "width": 180,
-            "height": 180
+            "width": 512,
+            "height": 512
           }
         ]
       },
       {
-        "assetId": "asset-f437784f83c2dbf3",
+        "assetId": "asset-5be498b3a47589ea",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/favicon-16x16.png"
+          "value": "apps/web/public/images/brand/safari-pinned-tab.5be498b3a475.svg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/svg+xml",
+        "bytes": 378,
+        "sha256": "5be498b3a47589ea80219efceca12a3f55d17d1d7ea09382c827ad7e8bdefcf9",
+        "dimensions": [
+          {
+            "width": 50,
+            "height": 50
+          }
+        ]
+      },
+      {
+        "assetId": "asset-28891c64873dab94",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/unisane-header.28891c64873d.svg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/svg+xml",
+        "bytes": 3075,
+        "sha256": "28891c64873dab94157a2b4a94a2f41cca73668ddf214cdb04b4735b5cfbc58b",
+        "dimensions": [
+          {
+            "width": 876,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "assetId": "asset-432442d688a48fd3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/brand/unisane-share.432442d688a4.png"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/png",
-        "bytes": 386,
-        "sha256": "f437784f83c2dbf3f7c3c72725bba27004d81bebaa39c6df94e8f46c90737887",
+        "bytes": 25853,
+        "sha256": "432442d688a48fd3f98d5c100fe4ace1225c434fb5dd386b025f99ceefcca6ec",
         "dimensions": [
           {
-            "width": 16,
-            "height": 16
+            "width": 1200,
+            "height": 630
           }
         ]
       },
       {
-        "assetId": "asset-4ad6e33207059a2b",
+        "assetId": "asset-7e28c51bdf5e1533",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/favicon-32x32.png"
+          "value": "apps/web/public/images/distribution.7e28c51bdf5e.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/png",
-        "bytes": 721,
-        "sha256": "4ad6e33207059a2beec9cd2762113324dc7f5b3c50bdd7cd963643960c8f470b",
+        "mediaType": "image/webp",
+        "bytes": 76036,
+        "sha256": "7e28c51bdf5e153387d4fa4c403247ae400f52899661d130ffa78e319908211e",
         "dimensions": [
           {
-            "width": 32,
-            "height": 32
+            "width": 1200,
+            "height": 630
           }
         ]
       },
       {
-        "assetId": "asset-4d1445eb78130f80-2",
+        "assetId": "asset-50fea4c03c5356c4",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/icons/favicon.ico"
+          "value": "apps/web/public/images/gift-items.50fea4c03c53.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/x-icon",
-        "bytes": 15406,
-        "sha256": "4d1445eb78130f8066e65a3eaddb783904e2e7447aaab18f627f74b75d1171f7",
+        "mediaType": "image/webp",
+        "bytes": 5148,
+        "sha256": "50fea4c03c5356c44a65663230f9f7029cad5b0ec69d873febef2cb0dae8d2f5",
         "dimensions": [
           {
-            "width": 16,
-            "height": 16
-          },
-          {
-            "width": 32,
-            "height": 32
-          },
-          {
-            "width": 48,
-            "height": 48
+            "width": 224,
+            "height": 112
           }
         ]
       },
       {
-        "assetId": "asset-fb2f3020fc2294ee",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-001"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 795314,
-        "sha256": "fb2f3020fc2294ee201b643003a6cffe959facb587d7b9f4fcf113ef41112ddf",
-        "dimensions": [
-          {
-            "width": 2522,
-            "height": 1870
-          }
-        ]
-      },
-      {
-        "assetId": "asset-078714f258ac92c6",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-002"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 1646547,
-        "sha256": "078714f258ac92c6a88dde9d08fc862ba28dda48cc344644da615c0f95c0a90a",
-        "dimensions": [
-          {
-            "width": 2902,
-            "height": 1962
-          }
-        ]
-      },
-      {
-        "assetId": "asset-c3103f1db7a723af",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-003"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 545992,
-        "sha256": "c3103f1db7a723af0141bbd49caf409df175d3132778f5f71a422524507ecc76",
-        "dimensions": [
-          {
-            "width": 2520,
-            "height": 1962
-          }
-        ]
-      },
-      {
-        "assetId": "asset-4b5628aa5f7ae93d",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-004"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 11908,
-        "sha256": "4b5628aa5f7ae93dc885770aef34ffb3e9562180b35fdd1b2da5b59fd106755a",
-        "dimensions": [
-          {
-            "width": 436,
-            "height": 404
-          }
-        ]
-      },
-      {
-        "assetId": "asset-82afd46ea6b6a9c5",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-005"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 4682,
-        "sha256": "82afd46ea6b6a9c50157660c8a630ed8334ba221dbd2b7ec212e0b90a03041ba",
-        "dimensions": [
-          {
-            "width": 180,
-            "height": 180
-          }
-        ]
-      },
-      {
-        "assetId": "asset-050296706f672b6b",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-006"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 12182,
-        "sha256": "050296706f672b6bf96ce44f318003e14913f2d2dbbcaeffc25d2863229ad161",
-        "dimensions": [
-          {
-            "width": 388,
-            "height": 374
-          }
-        ]
-      },
-      {
-        "assetId": "asset-4d4abd0d9be1e787",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-007"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 722420,
-        "sha256": "4d4abd0d9be1e7872be51fe34ac04bfb47ea4856526d70d7b2996aa0ac25a946",
-        "dimensions": [
-          {
-            "width": 966,
-            "height": 960
-          }
-        ]
-      },
-      {
-        "assetId": "asset-586def191b3474bc",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-008"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 16995,
-        "sha256": "586def191b3474bcc0f1ca2421b1612a50aa5fb0a1ca3ba6d71fb9560cd349b1",
-        "dimensions": [
-          {
-            "width": 518,
-            "height": 508
-          }
-        ]
-      },
-      {
-        "assetId": "asset-a01c1a44474d237d",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-009"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 2666949,
-        "sha256": "a01c1a44474d237df94fb4b1cdda61c8122f514a7ec002846a0aafe491f17594",
-        "dimensions": [
-          {
-            "width": 2898,
-            "height": 1954
-          }
-        ]
-      },
-      {
-        "assetId": "asset-b9692138c50044e6",
-        "locator": {
-          "kind": "opaque-id",
-          "value": "customer-like-asset-010"
-        },
-        "pathDisclosure": "withheld-customer-like-filename",
-        "category": "image",
-        "mediaType": "image/png",
-        "bytes": 1989375,
-        "sha256": "b9692138c50044e63ed71220387d6deedd676c87b85c0fd2c43cd8f8ef3c80c6",
-        "dimensions": [
-          {
-            "width": 2520,
-            "height": 1960
-          }
-        ]
-      },
-      {
-        "assetId": "asset-f6fdaee9391660b9",
+        "assetId": "asset-97f67be235633b21",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/proccess/build-and-validate.png"
+          "value": "apps/web/public/images/inventory.97f67be23563.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/png",
-        "bytes": 953928,
-        "sha256": "f6fdaee9391660b9e7f240faea4a7930a1ee4917acee75ff03152a06991e5a2c",
+        "mediaType": "image/webp",
+        "bytes": 57562,
+        "sha256": "97f67be235633b21c0a2312cd9bc431d473f157c9b8c7e412c930b285aef839a",
         "dimensions": [
           {
-            "width": 1024,
+            "width": 720,
+            "height": 480
+          }
+        ]
+      },
+      {
+        "assetId": "asset-4a7f4e02f04012fa",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/owner.4a7f4e02f040.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 52014,
+        "sha256": "4a7f4e02f04012fa27c7548f719c68e20491fdb0dffff3ff74dfe8f8736817f5",
+        "dimensions": [
+          {
+            "width": 800,
+            "height": 457
+          }
+        ]
+      },
+      {
+        "assetId": "asset-3d08071adb0285f5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/packing-order.3d08071adb02.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 62868,
+        "sha256": "3d08071adb0285f5d96dc2353beda75c15ef7e780f211498b642f36108dd2713",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 630
+          }
+        ]
+      },
+      {
+        "assetId": "asset-86d4c53330bfd790",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/payment.86d4c53330bf.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 46176,
+        "sha256": "86d4c53330bfd790641d938efbf60b7666cea08510b92959c1a2a54b2ed2606b",
+        "dimensions": [
+          {
+            "width": 720,
+            "height": 432
+          }
+        ]
+      },
+      {
+        "assetId": "asset-c7ab73dd218cfe0f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/retail.c7ab73dd218c.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 81138,
+        "sha256": "c7ab73dd218cfe0f45524bb8785666b9a430872212fee2c0a136c627827d54af",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 630
+          }
+        ]
+      },
+      {
+        "assetId": "asset-1f5a6a2ea94d89df",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/stationery.1f5a6a2ea94d.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 12338,
+        "sha256": "1f5a6a2ea94d89df04c131b19bc4dddb95275bca7f4c8626f8d937b9b35f2402",
+        "dimensions": [
+          {
+            "width": 224,
+            "height": 224
+          }
+        ]
+      },
+      {
+        "assetId": "asset-6910a2c52c8f0b93",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/stock-dispatch.6910a2c52c8f.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 61330,
+        "sha256": "6910a2c52c8f0b9345d431f138b3ffc234699df71a927ce67955502843e6dca5",
+        "dimensions": [
+          {
+            "width": 700,
+            "height": 700
+          }
+        ]
+      },
+      {
+        "assetId": "asset-e354b8cb2f33cbdc",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/stock-owner.e354b8cb2f33.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 70538,
+        "sha256": "e354b8cb2f33cbdc783e6235be373d4e61d8b61a6ee23e6863c056cb46bbd8ff",
+        "dimensions": [
+          {
+            "width": 700,
+            "height": 700
+          }
+        ]
+      },
+      {
+        "assetId": "asset-fe09289d109639af",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/images/wholesale.fe09289d1096.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 49328,
+        "sha256": "fe09289d109639afa918a6607c03e11cebfe4309cae694fb305bc9c44b66cd6c",
+        "dimensions": [
+          {
+            "width": 720,
+            "height": 432
+          }
+        ]
+      },
+      {
+        "assetId": "asset-787db9d49a9921a5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/accounting-hero.787db9d49a99.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 111708,
+        "sha256": "787db9d49a9921a59578b248d6476cf3962670149c16f69832befde1e8ee7884",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 720
+          }
+        ]
+      },
+      {
+        "assetId": "asset-3ca2d1d1692d59b2",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/cash-accounts.3ca2d1d1692d.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 21760,
+        "sha256": "3ca2d1d1692d59b23a78a33d401e96f8d55ac4772a2549b38e80c3fe85fa7c5f",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-7ea93ccc9ff403e4",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/new-entry.7ea93ccc9ff4.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 22264,
+        "sha256": "7ea93ccc9ff403e467f7740dd006849b04b899499d856215ac715759daad5bfb",
+        "dimensions": [
+          {
+            "width": 820,
             "height": 1024
           }
         ]
       },
       {
-        "assetId": "asset-d17f2f57ca3dc861",
+        "assetId": "asset-10d15858af71d060",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/proccess/design-and-architect.png"
+          "value": "apps/web/public/marketing/accounting/new-expense.10d15858af71.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/png",
-        "bytes": 1065945,
-        "sha256": "d17f2f57ca3dc861dfabafd36baf75489c8a562503e28fa4d1034e229df1bc69",
+        "mediaType": "image/webp",
+        "bytes": 29520,
+        "sha256": "10d15858af71d060b4be25abeda12a96f24c36293bde116f2caf55360b6cbfa6",
         "dimensions": [
           {
-            "width": 1024,
+            "width": 820,
             "height": 1024
           }
         ]
       },
       {
-        "assetId": "asset-1504afae5594426e",
+        "assetId": "asset-9c87a4ea0c5e62d4",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/proccess/discover-and-align.png"
+          "value": "apps/web/public/marketing/accounting/october-balance-sheet.9c87a4ea0c5e.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 63936,
+        "sha256": "9c87a4ea0c5e62d4060e7c06ec3b07563bae909e7e7c65b11782164171ea8f47",
+        "dimensions": [
+          {
+            "width": 960,
+            "height": 925
+          }
+        ]
+      },
+      {
+        "assetId": "asset-0b90e9a5f97f7c2f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/october-profit-loss.0b90e9a5f97f.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 31312,
+        "sha256": "0b90e9a5f97f7c2faaf0b25614d78190f55638576ade4f0cc7737656a8052d9e",
+        "dimensions": [
+          {
+            "width": 960,
+            "height": 447
+          }
+        ]
+      },
+      {
+        "assetId": "asset-affb36112509215d",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/receipt.affb36112509.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 33578,
+        "sha256": "affb36112509215d029b19678276c7a3a100db02ab4fa66dd2c1716cf483ad0b",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-ab37705de07bc540",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/accounting/shop-items.ab37705de07b.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 19708,
+        "sha256": "ab37705de07bc540693bf7f9fd41a786e767d5db2d5e4052d200e709b806c066",
+        "dimensions": [
+          {
+            "width": 336,
+            "height": 168
+          }
+        ]
+      },
+      {
+        "assetId": "asset-2ff8524b32b57374",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/counter-items.2ff8524b32b5.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 17770,
+        "sha256": "2ff8524b32b573748909a91ca405e509df09bbbdd9a56c4d8e33baf0320e71c7",
+        "dimensions": [
+          {
+            "width": 336,
+            "height": 224
+          }
+        ]
+      },
+      {
+        "assetId": "asset-fa45e9e226878b4d",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/gift-order.fa45e9e22687.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 44754,
+        "sha256": "fa45e9e226878b4d137915171c400b4e1dc6ece57ccd99a279bd6b453ff14627",
+        "dimensions": [
+          {
+            "width": 540,
+            "height": 540
+          }
+        ]
+      },
+      {
+        "assetId": "asset-157cffe4fa54cf72",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/gst-invoice.pdf"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "application/pdf",
+        "bytes": 156573,
+        "sha256": "157cffe4fa54cf728562d9d86c626aa6cd439a1977276dbb446c53a2f6b3bc1a",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-6d0c5b62cf335501",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/gst-sample.6d0c5b62cf33.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 48290,
+        "sha256": "6d0c5b62cf335501ffaa894cd624aaef121696b27fafec81016c9bf99b796a87",
+        "dimensions": [
+          {
+            "width": 1075,
+            "height": 1520
+          }
+        ]
+      },
+      {
+        "assetId": "asset-c4d5bc667972eee5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/new-return.c4d5bc667972.png"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
         "mediaType": "image/png",
-        "bytes": 1074710,
-        "sha256": "1504afae5594426ea603ab94e07896119bfb7b8bc74fe26693751ce4ca211fbf",
+        "bytes": 53735,
+        "sha256": "c4d5bc667972eee54476a45b6a6ac5ee5ee840fe37b99dca0d6d22eeea6c13b6",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-46122090124ea2c3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/new-sale.46122090124e.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 106660,
+        "sha256": "46122090124ea2c30628baf29966a4e83947649f8556bf43225736d62631efba",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-69464aee5c014dd8",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/payment-check.69464aee5c01.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 78672,
+        "sha256": "69464aee5c014dd8e245be76e62e081a838559d5b30ce1697a9d416a61178297",
+        "dimensions": [
+          {
+            "width": 640,
+            "height": 640
+          }
+        ]
+      },
+      {
+        "assetId": "asset-51cdbf3db0caeb45",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/payments.51cdbf3db0ca.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 87767,
+        "sha256": "51cdbf3db0caeb4551d864e5730a72d63c943b761ce1f8392d3108f43a1e6fed",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-852ca284f00fbb8f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/billing/print-share.852ca284f00f.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 25871,
+        "sha256": "852ca284f00fbb8fbb629a292b4b70f190455e3b9f0e52db2ad0a4fa7e8b9520",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-8840aa31e8087fe3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/hardware-items.8840aa31e808.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 23356,
+        "sha256": "8840aa31e8087fe31d274e470ab89984afcc911f0541fd11f4eec3a389cfb9f9",
+        "dimensions": [
+          {
+            "width": 336,
+            "height": 222
+          }
+        ]
+      },
+      {
+        "assetId": "asset-5b41184f6c0ba88e",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/hardware.5b41184f6c0b.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 88172,
+        "sha256": "5b41184f6c0ba88e7010b0000b42e819a5f6a115637cedd9dbcf0c706b745ae9",
+        "dimensions": [
+          {
+            "width": 880,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "assetId": "asset-c19a1be51201c339",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/items-phone.c19a1be51201.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 44588,
+        "sha256": "c19a1be51201c339d5eecca207b46ad7512215e88cd222b309d81696e7d654a3",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-eb6508a890af7c04",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/new-return-phone.eb6508a890af.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 18696,
+        "sha256": "eb6508a890af7c04604f499706e6ac9fca9d9b1d7153283499b2297667b0d708",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-820ae0ff03451e7c",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/new-sale-phone.820ae0ff0345.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 40245,
+        "sha256": "820ae0ff03451e7c3aab0c1898a497e6f0b176429adfd9cae03f48027f224a32",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-b53dedcc6d2ea830",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/payments-phone.b53dedcc6d2e.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 31975,
+        "sha256": "b53dedcc6d2ea83050f76f030460bebc630891b21b4ef6e6e1ed9c38c2ca0c8f",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-df07c4a5c9352bcf",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/stock-movements-phone.df07c4a5c935.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 55154,
+        "sha256": "df07c4a5c9352bcf917bf914d7f7fca509dbf8ce657106a8fa22631377a29703",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-f260bef1501a4fa0",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/business/stock-movements.f260bef1501a.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 98444,
+        "sha256": "f260bef1501a4fa0974eb793a4d08a81d14df15bd00e6583a4f811ebd933340e",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-37c25324f6704e61",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/account.37c25324f670.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 15823,
+        "sha256": "37c25324f6704e6169d4e60fbfa70307a4c6bf8fd136d0d0fe00e5000f72558e",
+        "dimensions": [
+          {
+            "width": 830,
+            "height": 332
+          }
+        ]
+      },
+      {
+        "assetId": "asset-063246eed11cb653",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/collections.063246eed11c.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 12872,
+        "sha256": "063246eed11cb653b59497ebb600e4bda00aad3c813feb9d7c0c5663eb42c49a",
+        "dimensions": [
+          {
+            "width": 560,
+            "height": 290
+          }
+        ]
+      },
+      {
+        "assetId": "asset-899502e9b8ffce7f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/distributor-hero.899502e9b8ff.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 108400,
+        "sha256": "899502e9b8ffce7fdc5d7f2a186d733841fbb920ae07e99cd577fc1b9ae26fe9",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "assetId": "asset-5719bf311c0f26f4",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/goods.5719bf311c0f.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 24909,
+        "sha256": "5719bf311c0f26f4e67dd8ee5b0bff33aa4895e0d01a6f6e9596961ac4dd116b",
+        "dimensions": [
+          {
+            "width": 878,
+            "height": 544
+          }
+        ]
+      },
+      {
+        "assetId": "asset-821ebc42637ad0f6",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/invoice.821ebc42637a.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 19528,
+        "sha256": "821ebc42637ad0f6f8cd31ecf08a52aa7479cb285b784688c7b89a472a0196fc",
+        "dimensions": [
+          {
+            "width": 870,
+            "height": 596
+          }
+        ]
+      },
+      {
+        "assetId": "asset-1076c198393c255c",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/sales.1076c198393c.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 16253,
+        "sha256": "1076c198393c255c3503b396b30b97f02b68b97126456b15a9e339f079e2f2d7",
+        "dimensions": [
+          {
+            "width": 1052,
+            "height": 354
+          }
+        ]
+      },
+      {
+        "assetId": "asset-9529810d1fcfbb70",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/snack-items.9529810d1fcf.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 18824,
+        "sha256": "9529810d1fcfbb70c0f804192b1e4e66946e9e13ed833e0180b6a9b2e35a5f09",
+        "dimensions": [
+          {
+            "width": 224,
+            "height": 224
+          }
+        ]
+      },
+      {
+        "assetId": "asset-d5a2ecc16227083c",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/stock.d5a2ecc16227.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 17783,
+        "sha256": "d5a2ecc16227083c6c212b1eff7db358312581ea71c0bdf64a0a4de552a9300c",
+        "dimensions": [
+          {
+            "width": 836,
+            "height": 395
+          }
+        ]
+      },
+      {
+        "assetId": "asset-f0a7ec70de703c11",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/distributors/transfer.f0a7ec70de70.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 16679,
+        "sha256": "f0a7ec70de703c11d37b3bb14c15dcbd8032ffa3f8240c251364a6bdd63471b6",
+        "dimensions": [
+          {
+            "width": 746,
+            "height": 377
+          }
+        ]
+      },
+      {
+        "assetId": "asset-9be28f8f4bf81ce3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/bakery-small.9be28f8f4bf8.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 31944,
+        "sha256": "9be28f8f4bf81ce36826a0e34e0dd1b3c06bbb255ff3f146ea881dc63cbb7bef",
+        "dimensions": [
+          {
+            "width": 576,
+            "height": 664
+          }
+        ]
+      },
+      {
+        "assetId": "asset-a39909acf119983f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/bakery.a39909acf119.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 88756,
+        "sha256": "a39909acf119983fe0b2518b3a71cb91c4adeea497564cd2965902ca6b8741f9",
         "dimensions": [
           {
             "width": 1024,
+            "height": 1536
+          }
+        ]
+      },
+      {
+        "assetId": "asset-769b4be5bacb1396",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/invoice-desktop.769b4be5bacb.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 47120,
+        "sha256": "769b4be5bacb1396cbf35ce95455a98d9307961b0bdd66f0020f17fc67b139af",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-9cda338ccf23d44e",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/invoice-phone.9cda338ccf23.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 21704,
+        "sha256": "9cda338ccf23d44ec32c8f68d6af84d3537f9243df5a7b58825b5576c0dbf864",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-1586341d7c8587e4",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/register-desktop.1586341d7c85.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 101634,
+        "sha256": "1586341d7c8587e4be7c0e299f2de20bb0bb3f7d77eafad0c8121092edebae27",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-a7fbb044312bab07",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/register-phone.a7fbb044312b.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 53930,
+        "sha256": "a7fbb044312bab07ca8ad9dcccc0552e503417c2b24f37525413c89a2f82b817",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-e27a966336388dfe",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/home/register-photos-credits.txt"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "text/plain",
+        "bytes": 2206,
+        "sha256": "e27a966336388dfe8895242f12a0c3128863cb0469a62e637df46c5647455dbb",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-583da72511bfbcf5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/inventory/import-items.583da72511bf.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 98003,
+        "sha256": "583da72511bfbcf5be364a22f0092b570e67b49f7e67f6142055508b06a70aa3",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-0e3fb1f97ade8594",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/inventory/item-overview.0e3fb1f97ade.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 121872,
+        "sha256": "0e3fb1f97ade859437e0ca3b5af6bfe576c6a2c453c3dbbe9163b1d91e26a344",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-1465857ee891d3f3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/inventory/items.1465857ee891.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 108004,
+        "sha256": "1465857ee891d3f3c27f99803d60cdefbb654d13f38c42cd26ac77e47d53e156",
+        "dimensions": [
+          {
+            "width": 1440,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "assetId": "asset-494cc3e896057498",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/purchases/cartons.494cc3e89605.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 48266,
+        "sha256": "494cc3e896057498c2b38215a4a5ded8e825fdcd28fbc9e91a939b2f97f4abd0",
+        "dimensions": [
+          {
+            "width": 620,
+            "height": 620
+          }
+        ]
+      },
+      {
+        "assetId": "asset-17188d5e8c39594b",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/purchases/new-bill.17188d5e8c39.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 32816,
+        "sha256": "17188d5e8c39594b4802fcb282f6ef5160a9bbe90e86bc23d4f153ca46ed6f61",
+        "dimensions": [
+          {
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "assetId": "asset-58c8b35395171a83",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/purchases/purchase-order.58c8b3539517.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 17215,
+        "sha256": "58c8b35395171a833760b81a8da0193094e8d4eb8e5cc1f45a8a94c50a5165be",
+        "dimensions": [
+          {
+            "width": 1056,
+            "height": 386
+          }
+        ]
+      },
+      {
+        "assetId": "asset-d269a45e9ed8806a",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/purchases/receive-stock.d269a45e9ed8.png"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/png",
+        "bytes": 62125,
+        "sha256": "d269a45e9ed8806a7bb14a15aa3f48937542fcd38522537240704ec4a790d8cf",
+        "dimensions": [
+          {
+            "width": 820,
             "height": 1024
           }
         ]
       },
       {
-        "assetId": "asset-75684ea6397585db",
+        "assetId": "asset-ebe6aa15ad7da3cb",
         "locator": {
           "kind": "repository-path",
-          "value": "apps/web/public/images/proccess/launch-and-grow.png"
+          "value": "apps/web/public/marketing/purchases/receiving.ebe6aa15ad7d.webp"
         },
         "pathDisclosure": "repository-path",
         "category": "image",
-        "mediaType": "image/png",
-        "bytes": 981225,
-        "sha256": "75684ea6397585dbe7e4be2d3de036db262dfe591746b73364465a748806cab0",
+        "mediaType": "image/webp",
+        "bytes": 66474,
+        "sha256": "ebe6aa15ad7da3cb7dddae7c6bccc53972f6934238fad1ca223a3cba7abc5b55",
         "dimensions": [
           {
-            "width": 1024,
+            "width": 700,
+            "height": 700
+          }
+        ]
+      },
+      {
+        "assetId": "asset-9bafd259bac945c6",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/purchases/supplier-items.9bafd259bac9.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 33780,
+        "sha256": "9bafd259bac945c65d46d7d3339da63261a8537b0e1a060e571347ba8bb5fcb6",
+        "dimensions": [
+          {
+            "width": 450,
+            "height": 300
+          }
+        ]
+      },
+      {
+        "assetId": "asset-a6e53be41af021b4",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/cash-change.a6e53be41af0.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 15839,
+        "sha256": "a6e53be41af021b4294186d7e00a63141ad19fcdff3f92221a3b2dab4c476468",
+        "dimensions": [
+          {
+            "width": 530,
+            "height": 434
+          }
+        ]
+      },
+      {
+        "assetId": "asset-90dafd81d13a4d5d",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/cash-drawer.90dafd81d13a.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 17159,
+        "sha256": "90dafd81d13a4d5d6e771172fa3ec0a77b60b0538bcb1a140954a543d47b0efd",
+        "dimensions": [
+          {
+            "width": 764,
+            "height": 332
+          }
+        ]
+      },
+      {
+        "assetId": "asset-5009df1e653a11c8",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/counter-sale.5009df1e653a.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 23048,
+        "sha256": "5009df1e653a11c88c153e33b6f51c2995a3b7515d5186b262a5ad86884544a2",
+        "dimensions": [
+          {
+            "width": 892,
+            "height": 671
+          }
+        ]
+      },
+      {
+        "assetId": "asset-54bc8beb54fcdd06",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/customer-due.54bc8beb54fc.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 19086,
+        "sha256": "54bc8beb54fcdd0679cca9afc01a4f1c63c434c7d08ea5187d140f83a987fd34",
+        "dimensions": [
+          {
+            "width": 864,
+            "height": 298
+          }
+        ]
+      },
+      {
+        "assetId": "asset-6d83ba0c47823175",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/grocery-items.6d83ba0c4782.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 24404,
+        "sha256": "6d83ba0c478231751d2a0e9bdb303f95185dfc47f4a9a4be28435aea7aefda56",
+        "dimensions": [
+          {
+            "width": 336,
+            "height": 224
+          }
+        ]
+      },
+      {
+        "assetId": "asset-efc2a5a684ff84c3",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/retail-hero.efc2a5a684ff.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 118362,
+        "sha256": "efc2a5a684ff84c3ca33d9acb22d851773e150c15889bf806517544a2c1399fc",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "assetId": "asset-56166de4ae01cc54",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/return-tablet.56166de4ae01.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 13428,
+        "sha256": "56166de4ae01cc54a18be2a03dc685b81950f9addeeaf4ecff02ceaff89bc0f6",
+        "dimensions": [
+          {
+            "width": 820,
             "height": 1024
           }
         ]
+      },
+      {
+        "assetId": "asset-0f3ede0aa25a80d5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/retail/shelf-stock.0f3ede0aa25a.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 16378,
+        "sha256": "0f3ede0aa25a80d5a434377dee8d537f4a765450588e0d143f16558a9bcf4091",
+        "dimensions": [
+          {
+            "width": 832,
+            "height": 395
+          }
+        ]
+      },
+      {
+        "assetId": "asset-5222cad88a997f08",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/buyer-dues.5222cad88a99.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 15871,
+        "sha256": "5222cad88a997f0818b5749bd5b75e2c35b424dc9cb488b33ec6194d14790efb",
+        "dimensions": [
+          {
+            "width": 838,
+            "height": 332
+          }
+        ]
+      },
+      {
+        "assetId": "asset-a37f5c37c3c90778",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/delivery.a37f5c37c3c9.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 28205,
+        "sha256": "a37f5c37c3c9077803f918b8c16d2ccc62c6c36ae554eb8508edccfecff861c8",
+        "dimensions": [
+          {
+            "width": 884,
+            "height": 641
+          }
+        ]
+      },
+      {
+        "assetId": "asset-2e88ea5a0815ff67",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/garment-items.2e88ea5a0815.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 22636,
+        "sha256": "2e88ea5a0815ff67b204b2ef6427452aead5c8096c0517751a5d1c296ae4e9df",
+        "dimensions": [
+          {
+            "width": 304,
+            "height": 304
+          }
+        ]
+      },
+      {
+        "assetId": "asset-0f7a5db84d3ea83f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/godown-stock.0f7a5db84d3e.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 13609,
+        "sha256": "0f7a5db84d3ea83fa258df76b658fb901e11cd6e92164e41b1ee92cad93fae68",
+        "dimensions": [
+          {
+            "width": 834,
+            "height": 332
+          }
+        ]
+      },
+      {
+        "assetId": "asset-91b3bae7e834d899",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/quotation.91b3bae7e834.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 14300,
+        "sha256": "91b3bae7e834d89917cdd9aca2e3b741a03a80ceab591947937744a79a2bdec8",
+        "dimensions": [
+          {
+            "width": 920,
+            "height": 354
+          }
+        ]
+      },
+      {
+        "assetId": "asset-58fa2a1496ec7a6f",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/sales-order.58fa2a1496ec.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 16548,
+        "sha256": "58fa2a1496ec7a6fbf94be6f3a97520bd9780db6ffb6038c226bf8699535c091",
+        "dimensions": [
+          {
+            "width": 1052,
+            "height": 354
+          }
+        ]
+      },
+      {
+        "assetId": "asset-2a29e74e2265274e",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/statement.2a29e74e2265.jpg"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/jpeg",
+        "bytes": 16225,
+        "sha256": "2a29e74e2265274e8b48be130e8f4dd25a051a9fef1adbba846d02b58c82b2b3",
+        "dimensions": [
+          {
+            "width": 752,
+            "height": 343
+          }
+        ]
+      },
+      {
+        "assetId": "asset-f63e95998ccf6a68",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/marketing/wholesalers/wholesale-hero.f63e95998ccf.webp"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "image",
+        "mediaType": "image/webp",
+        "bytes": 107408,
+        "sha256": "f63e95998ccf6a6877ef03412b88d30e46eafeadd6e1d5417b33eca4fb199ae4",
+        "dimensions": [
+          {
+            "width": 1200,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "assetId": "asset-eca3fa0f0f0850e5",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/navigation/footer.css"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "text/css",
+        "bytes": 2816,
+        "sha256": "eca3fa0f0f0850e5f8814295ee7d65a9d9f237206ee08302c86de3d8b80770d2",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-a95e1058b3355e4b",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/navigation/footer.js"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "text/javascript",
+        "bytes": 757,
+        "sha256": "a95e1058b3355e4bfdd1a85b7045f3b6beed39b7c8370e5ba4611ae87bf7c099",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-42fa5d6c2dde92ab",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/navigation/header.css"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "text/css",
+        "bytes": 6455,
+        "sha256": "42fa5d6c2dde92abad4e2d738783476ede178a216b6abbb84bfe7aa10995e348",
+        "dimensions": null
+      },
+      {
+        "assetId": "asset-bd439b44c415788c",
+        "locator": {
+          "kind": "repository-path",
+          "value": "apps/web/public/navigation/header.js"
+        },
+        "pathDisclosure": "repository-path",
+        "category": "static",
+        "mediaType": "text/javascript",
+        "bytes": 4148,
+        "sha256": "bd439b44c415788c7993ea8a2bdaf5cf93eb95891535dea42ed31afc397f19f4",
+        "dimensions": null
       }
     ],
     "references": [
       {
-        "assetId": "asset-050296706f672b6b",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 68,
-        "column": 11,
+        "assetId": "asset-063246eed11cb653",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 260,
+        "column": 17,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-078714f258ac92c6",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 93,
-        "column": 12,
+        "assetId": "asset-0abbc595b5dcf594",
+        "sourcePath": "apps/web/app/en-in/business/accounting/page.tsx",
+        "line": 11,
+        "column": 10,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-1504afae5594426e",
-        "sourcePath": "apps/web/components/home/process-section.tsx",
-        "line": 67,
+        "assetId": "asset-0b90e9a5f97f7c2f",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 47,
+        "column": 15,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-0e3fb1f97ade8594",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 54,
+        "column": 8,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-0f3ede0aa25a80d5",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 107,
         "column": 19,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-48be2dac87cba0eb",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 62,
-        "column": 14,
+        "assetId": "asset-0f7a5db84d3ea83f",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 115,
+        "column": 19,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-48be2dac87cba0eb",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 71,
-        "column": 14,
+        "assetId": "asset-1076c198393c255c",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 47,
+        "column": 15,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-4b5628aa5f7ae93d",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
+        "assetId": "asset-10d15858af71d060",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 155,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-1465857ee891d3f3",
+        "sourcePath": "apps/web/app/en-in/business/inventory/stock.ts",
+        "line": 98,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-1586341d7c8587e4",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 116,
+        "column": 20,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-17188d5e8c39594b",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.tsx",
+        "line": 111,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-1f5a6a2ea94d89df",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 10,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-1f5a6a2ea94d89df",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 10,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-28891c64873dab94",
+        "sourcePath": "apps/web/components/shared/logo.tsx",
+        "line": 17,
+        "column": 13,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-2a29e74e2265274e",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 196,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-2e88ea5a0815ff67",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 14,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-2e88ea5a0815ff67",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 14,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-2ff8524b32b57374",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 35,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-2ff8524b32b57374",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 35,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-37c25324f6704e61",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 164,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-3ca2d1d1692d59b2",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 200,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-3d08071adb0285f5",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/page.tsx",
+        "line": 11,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-432442d688a48fd3",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 50,
+        "column": 12,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-46122090124ea2c3",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 7,
+        "column": 8,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-494cc3e896057498",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.module.css",
+        "line": 18,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-494cc3e896057498",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.module.css",
+        "line": 18,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-4a7f4e02f04012fa",
+        "sourcePath": "apps/web/app/en-in/business/pricing/page.tsx",
+        "line": 14,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-4afc52dba36d2c5e",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 31,
+        "column": 12,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5009df1e653a11c8",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 50,
+        "column": 16,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-50fea4c03c5356c4",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 22,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-50fea4c03c5356c4",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 22,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5197317bf435fe20",
+        "sourcePath": "apps/web/app/en-in/business/billing/page.tsx",
+        "line": 12,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-51cdbf3db0caeb45",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 17,
+        "column": 8,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5222cad88a997f08",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 135,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-54bc8beb54fcdd06",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 140,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-54e03fada7e744a6",
+        "sourcePath": "apps/web/lib/seo/config.ts",
         "line": 20,
-        "column": 11,
+        "column": 14,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-4d1445eb78130f80",
+        "assetId": "asset-56166de4ae01cc54",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 184,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5719bf311c0f26f4",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 207,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-583da72511bfbcf5",
+        "sourcePath": "apps/web/app/en-in/business/inventory/stock.ts",
+        "line": 107,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-58c8b35395171a83",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.tsx",
+        "line": 38,
+        "column": 15,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-58fa2a1496ec7a6f",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 44,
+        "column": 15,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5b41184f6c0ba88e",
+        "sourcePath": "apps/web/app/en-in/business/home-screen.module.css",
+        "line": 5,
+        "column": 15,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-5b41184f6c0ba88e",
+        "sourcePath": "apps/web/app/en-in/business/home-screen.module.css",
+        "line": 5,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-5be498b3a47589ea",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 36,
+        "column": 12,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-686b57afe79e5aae",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 25,
+        "column": 14,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-6910a2c52c8f0b93",
+        "sourcePath": "apps/web/app/en-in/business/inventory/items.module.css",
+        "line": 22,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-6910a2c52c8f0b93",
+        "sourcePath": "apps/web/app/en-in/business/inventory/items.module.css",
+        "line": 22,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-69464aee5c014dd8",
+        "sourcePath": "apps/web/app/en-in/business/billing/billing.module.css",
+        "line": 12,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-69464aee5c014dd8",
+        "sourcePath": "apps/web/app/en-in/business/billing/billing.module.css",
+        "line": 12,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-6d0c5b62cf335501",
+        "sourcePath": "apps/web/app/en-in/business/billing/billing.tsx",
+        "line": 75,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-6d83ba0c47823175",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 32,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-6d83ba0c47823175",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 32,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-769b4be5bacb1396",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 143,
+        "column": 20,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-787db9d49a9921a5",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.module.css",
+        "line": 7,
+        "column": 15,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-787db9d49a9921a5",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.module.css",
+        "line": 7,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-7e28c51bdf5e1533",
+        "sourcePath": "apps/web/app/en-in/business/distributors/page.tsx",
+        "line": 11,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-7ea93ccc9ff403e4",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 123,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-820ae0ff03451e7c",
+        "sourcePath": "apps/web/app/en-in/business/home-screen.tsx",
+        "line": 22,
+        "column": 16,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-821ebc42637ad0f6",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 98,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-852ca284f00fbb8f",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 64,
+        "column": 8,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-86d4c53330bfd790",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 59,
+        "column": 12,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-8840aa31e8087fe3",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 46,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-8840aa31e8087fe3",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 46,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-899502e9b8ffce7f",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.module.css",
+        "line": 5,
+        "column": 15,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-899502e9b8ffce7f",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.module.css",
+        "line": 5,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-90dafd81d13a4d5d",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 211,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-91b3bae7e834d899",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 95,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-9529810d1fcfbb70",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 18,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-9529810d1fcfbb70",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 18,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-97f67be235633b21",
+        "sourcePath": "apps/web/app/en-in/business/inventory/page.tsx",
+        "line": 27,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-9bafd259bac945c6",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 38,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-9bafd259bac945c6",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 38,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-9be28f8f4bf81ce3",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 17,
+        "column": 20,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-9c87a4ea0c5e62d4",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 230,
+        "column": 17,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-9cda338ccf23d44e",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 147,
+        "column": 20,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-a37f5c37c3c90778",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+        "line": 178,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-a39909acf119983f",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 88,
+        "column": 17,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-a551a285f6ea497f",
+        "sourcePath": "apps/web/app/manifest.ts",
+        "line": 21,
+        "column": 14,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-a6e53be41af021b4",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.tsx",
+        "line": 79,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-a7fbb044312bab07",
+        "sourcePath": "apps/web/app/page.tsx",
+        "line": 120,
+        "column": 20,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-ab37705de07bc540",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 42,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-ab37705de07bc540",
+        "sourcePath": "apps/web/components/business/item-photo.module.css",
+        "line": 42,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-af9dbe434bbd547b",
+        "sourcePath": "apps/web/app/manifest.ts",
+        "line": 11,
+        "column": 14,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-affb36112509215d",
+        "sourcePath": "apps/web/app/en-in/business/accounting/accounting.tsx",
+        "line": 95,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-b53dedcc6d2ea830",
+        "sourcePath": "apps/web/app/en-in/business/business.tsx",
+        "line": 36,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-c19a1be51201c339",
+        "sourcePath": "apps/web/app/en-in/business/business.tsx",
+        "line": 107,
+        "column": 17,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-c4d5bc667972eee5",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 27,
+        "column": 8,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-c7ab73dd218cfe0f",
+        "sourcePath": "apps/web/app/en-in/business/retail/page.tsx",
+        "line": 11,
+        "column": 10,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-d269a45e9ed8806a",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.tsx",
+        "line": 91,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-d5a2ecc16227083c",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 131,
+        "column": 19,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-df07c4a5c9352bcf",
+        "sourcePath": "apps/web/app/en-in/business/business.tsx",
+        "line": 54,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-e354b8cb2f33cbdc",
+        "sourcePath": "apps/web/app/en-in/business/inventory/items.module.css",
+        "line": 17,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-e354b8cb2f33cbdc",
+        "sourcePath": "apps/web/app/en-in/business/inventory/items.module.css",
+        "line": 17,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-eb6508a890af7c04",
+        "sourcePath": "apps/web/app/en-in/business/business.tsx",
+        "line": 72,
+        "column": 21,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-ebe6aa15ad7da3cb",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.module.css",
+        "line": 12,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-ebe6aa15ad7da3cb",
+        "sourcePath": "apps/web/app/en-in/business/purchases/purchases.module.css",
+        "line": 12,
+        "column": 25,
+        "syntax": "source-literal"
+      },
+      {
+        "assetId": "asset-ee2d63b29828ea46",
         "sourcePath": "apps/web/app/favicon.ico",
         "line": null,
         "column": null,
         "syntax": "next-app-metadata-convention"
       },
       {
-        "assetId": "asset-4d4abd0d9be1e787",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 116,
-        "column": 11,
+        "assetId": "asset-ef57a707945ae111",
+        "sourcePath": "apps/web/app/manifest.ts",
+        "line": 16,
+        "column": 14,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-586def191b3474bc",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 44,
-        "column": 11,
-        "syntax": "source-literal"
+        "assetId": "asset-efc2a5a684ff84c3",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.module.css",
+        "line": 6,
+        "column": 15,
+        "syntax": "css-url"
       },
       {
-        "assetId": "asset-75684ea6397585db",
-        "sourcePath": "apps/web/components/home/process-section.tsx",
-        "line": 91,
+        "assetId": "asset-efc2a5a684ff84c3",
+        "sourcePath": "apps/web/app/en-in/business/retail/retail.module.css",
+        "line": 6,
         "column": 19,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-82afd46ea6b6a9c5",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 92,
-        "column": 11,
+        "assetId": "asset-f0a7ec70de703c11",
+        "sourcePath": "apps/web/app/en-in/business/distributors/distributors.tsx",
+        "line": 235,
+        "column": 21,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-a01c1a44474d237d",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 117,
-        "column": 12,
+        "assetId": "asset-f260bef1501a4fa0",
+        "sourcePath": "apps/web/components/business/screens.ts",
+        "line": 37,
+        "column": 8,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-b9692138c50044e6",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 45,
-        "column": 12,
-        "syntax": "source-literal"
+        "assetId": "asset-f63e95998ccf6a68",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.module.css",
+        "line": 5,
+        "column": 15,
+        "syntax": "css-url"
       },
       {
-        "assetId": "asset-c3103f1db7a723af",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 69,
-        "column": 12,
-        "syntax": "source-literal"
-      },
-      {
-        "assetId": "asset-c3103f1db7a723af",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 144,
-        "column": 16,
-        "syntax": "source-literal"
-      },
-      {
-        "assetId": "asset-c3103f1db7a723af",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 155,
-        "column": 16,
-        "syntax": "source-literal"
-      },
-      {
-        "assetId": "asset-d17f2f57ca3dc861",
-        "sourcePath": "apps/web/components/home/process-section.tsx",
-        "line": 75,
+        "assetId": "asset-f63e95998ccf6a68",
+        "sourcePath": "apps/web/app/en-in/business/wholesalers/wholesale.module.css",
+        "line": 5,
         "column": 19,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-f6fdaee9391660b9",
-        "sourcePath": "apps/web/components/home/process-section.tsx",
-        "line": 83,
-        "column": 19,
+        "assetId": "asset-fa45e9e226878b4d",
+        "sourcePath": "apps/web/app/en-in/business/billing/billing.module.css",
+        "line": 18,
+        "column": 21,
+        "syntax": "css-url"
+      },
+      {
+        "assetId": "asset-fa45e9e226878b4d",
+        "sourcePath": "apps/web/app/en-in/business/billing/billing.module.css",
+        "line": 18,
+        "column": 25,
         "syntax": "source-literal"
       },
       {
-        "assetId": "asset-fb2f3020fc2294ee",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 21,
-        "column": 12,
-        "syntax": "source-literal"
-      },
-      {
-        "assetId": "asset-fb2f3020fc2294ee",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 112,
-        "column": 16,
-        "syntax": "source-literal"
-      },
-      {
-        "assetId": "asset-fb2f3020fc2294ee",
-        "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 123,
-        "column": 16,
+        "assetId": "asset-fe09289d109639af",
+        "sourcePath": "apps/web/app/en-in/business/purchases/page.tsx",
+        "line": 13,
+        "column": 10,
         "syntax": "source-literal"
       }
     ]
   },
   "fonts": {
-    "assetIds": [],
+    "assetIds": [
+      "asset-2315f5fb1b6210c4"
+    ],
     "cssFontFaceDeclarations": [],
     "cssFontFamilyDeclarations": [],
-    "sourceLoaderReferences": [],
-    "genericFamilyUtilities": [
+    "sourceLoaderReferences": [
       {
         "sourcePath": "apps/web/app/layout.tsx",
-        "line": 18,
-        "column": 24,
-        "utility": "font-sans"
+        "line": 2,
+        "column": 18,
+        "module": "next/font/local"
       }
     ],
+    "genericFamilyUtilities": [],
     "interpretation": "mechanical-source-inventory-only; rights and selection remain unresolved"
   },
   "network": {
-    "referenceCount": 31,
-    "uniqueTargetCount": 31,
+    "referenceCount": 3,
+    "uniqueTargetCount": 3,
     "references": [
       {
         "targetId": "network-target-001",
         "targetDisclosure": "digest-only",
-        "targetSha256": "ddc6a11b6e0607cf0fced41dbc927d3f8e8cc05491223bb082beae0cd2b4bdef",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 50,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "3dc86e6666d7a5f236ea594bf10bb95726c2fa7538d7e755dc766aa1561e2feb"
-      },
-      {
-        "targetId": "network-target-002",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "eb7997fa534a94dc3d8fee21cb75aa0b430b825be109834e4450033de1bbb555",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 57,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "3a0784cc7e6fc2eda776f1ab15f3a9552abe1225d336fc6109a12abfc4e61e77"
-      },
-      {
-        "targetId": "network-target-003",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "595d2f97f0989f9d3500b443419a873f29a55ea6388b7e276ac9ac1058dcd5ec",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 64,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "e92666e1ab2a9654bc6c6028d2246fb499d4955ab6fdd3aac4a1d0bb6e362806"
-      },
-      {
-        "targetId": "network-target-004",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "1f786a729d1f902a36d81a25df9baebd8d7fd065f59743c6bc679ef1b086dd1b",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 71,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "d05c9ca803b9119b61f294f3133831ec686f0f6c1a8c9a1c27b2ed443987de0e"
-      },
-      {
-        "targetId": "network-target-005",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "722f1c5535fdcd19675be752438115d292be21edb3c6b21b33aa27f54590ef46",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 78,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "37eac25ecd4611088a987647e0aaede604421d91738fd9e7b8cc3eaa1fb1d3dd"
-      },
-      {
-        "targetId": "network-target-006",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "843a793e92e9847ea8924cfa4215c455471458a017a1210d95cbb52f3a99fe5a",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 85,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "9baad27eab20fb984b38823e527a602452bb64f2d9cc14c3dd02089f173ac926"
-      },
-      {
-        "targetId": "network-target-007",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "7c2e05eaeb44aeecdc2277c04adc2fe6ca4b66a218f1275e29c642642bb7acf2",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 92,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "4741979b08a6152fd0147014ce1721ed7c936c0fb2be2d6908a72b731952b078"
-      },
-      {
-        "targetId": "network-target-008",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "71266c81157df78676ca4e6c1c34d011cdffed026f6805526d547dca46d5d415",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 99,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "a065b3ee60447fbf0e55dc4e608bbf303910d1f507b26226f3a8b9a0c9a2c6ae"
-      },
-      {
-        "targetId": "network-target-009",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "536399044410546dcf6bab1d3036c15c20db9cc3a8280506bd56c80943a20c9e",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 106,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "e95e4cbfbfc5b6a47cb22dea8c45827fd097431a55810f136b99347af12f94e8"
-      },
-      {
-        "targetId": "network-target-010",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "1d1b4e8372e57e891797958e91c93b73489e6aada2b1daf45a5bbab39d328da8",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 113,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "a9685e79ce47474cff464e798fa8db19efcf33661248470e5754f504b5c770aa"
-      },
-      {
-        "targetId": "network-target-011",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "21eb8d2b8a560f67e14af1a9c4078967a03840fc96a86c2830ce946376c912ee",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 120,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "dffe49c73381c1a2befc81f6040217dcf1de07de70cc781dff135fc516dbf8ab"
-      },
-      {
-        "targetId": "network-target-012",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "7f720c97a51526e4591f11395f543bab66c9dc624a50ee73a386258f967e52a5",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 127,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "1a06fc270b85b4d716f8f50be44900a6ed043e063342c115513c3876c83064da"
-      },
-      {
-        "targetId": "network-target-013",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "04d39e8bd5d50dd5367f9de946d1aeb9d7d1fd1a237e1daa99c7e2d1e4d17dd7",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 134,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "bb438e1309fd5686c78f3282ad4de532d71227599a63f1cbd5494338e83e5f45"
-      },
-      {
-        "targetId": "network-target-014",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "11217e97399022d963ebaf46f7eff4832e7abeb22aad7e0b24c37fe7470e69ed",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 141,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "c767835dcd3c15ea6918761e141998e6dd096be65ebba3cd2c0d42dd3b3db471"
-      },
-      {
-        "targetId": "network-target-015",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "c54944ac30ee3982ff793b0d26c1aa4a246da27def49487e4a9c90888a9d9001",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 148,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "75939feefe0889cfa183ca395bd7bfbb9eb519aa4820e1f8701fb9fe07981692"
-      },
-      {
-        "targetId": "network-target-016",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "e559114825bc6226b0e526b384ad4db91e43298a7f6dab1792338a920b256a89",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 155,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "1ffda32ad70e3cac6d6a04e2fbb00c062cc12d3a02796149e639c6d9a3e2774b"
-      },
-      {
-        "targetId": "network-target-017",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "34b615cddf048269a457e8e2bd594da64c1b5decf2e48009b5c6152ea4905975",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 162,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "6b218b009a97f7ab5b8fb8f1094417f76ccbfb0b043242ee6a54b0db4be012e5"
-      },
-      {
-        "targetId": "network-target-018",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "5e3893c90e60321d4ba2e62144c48a9212b229b6d8982af0d2bb777bfd3ad9f6",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 169,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "893c86a37689b089d92003699510f3da031d018c4080b1d2db7fa2a66b83f595"
-      },
-      {
-        "targetId": "network-target-019",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "a6ad87b96b6f44b6b903d3db0d28b0f75e62c6ec246afd9e218723c6168baad3",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 176,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "74130461ec0faa56970890eeab7b3bee120d904dc3360c858b30556bfaa4bc68"
-      },
-      {
-        "targetId": "network-target-020",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "09a8b930c8b79e7c313e5e741e1d59c39ae91bc1f10cdefa68b47bf77519be57",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 183,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "3aeb002460381c6f258e8395d3026f571f0d9a76488dcd837639b13aed316560"
-      },
-      {
-        "targetId": "network-target-021",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "d9768b5192923d8e3e5bb1cdcc41421aca3c6b9c3fb1bf123a569b92ce085a86",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 190,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "02ed77d0dfecd6152145f242bd73cf8bc2263c1e857746b03fad6acac65488b6"
-      },
-      {
-        "targetId": "network-target-022",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "5fef696626434b5472790b0b33e26821769cc0c9b5e022d68d1c1ffa19d9c584",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 197,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "b2cec97c4ab2309797bf15de3b70179fdb4f4e1d51e1b3551a431cafa587fb4f"
-      },
-      {
-        "targetId": "network-target-023",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "0fb5b5874dd8b3f5bf88b59dbea8b520768a4fb86414461295cd7cfa72f549e7",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 204,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "ed3465371481b11740d496050d4d0f3e9608c6a90573b6b6520ac6dcd35bf52d"
-      },
-      {
-        "targetId": "network-target-024",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f",
-        "sourcePath": "apps/web/components/home/tech-stack-section.tsx",
-        "line": 211,
-        "column": 12,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "b59016c984ad10e69dc2cfa4c5b171e9d9684df248de6522e303d50a00e089f7"
-      },
-      {
-        "targetId": "network-target-025",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "31c26f2e5260372acbd1639515c04c60b32f24a4ba09e1b7269140461b5f9a92",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 19,
-        "column": 11,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "d6089cf616f46653521e6884f9d5bd11089d4a74e8bfca86e4a6c6ef4258c31e"
-      },
-      {
-        "targetId": "network-target-026",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "7c3aaeff0c605959bf0bfaddf97d856fdab6c35baf0c577351f8385682e0fffc",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 43,
-        "column": 11,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "750f92ff019ccbe80dc49e42b0dad15b86167902cc674a1c3e2be63aa8fd28b9"
-      },
-      {
-        "targetId": "network-target-027",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "e0c3105d95af9b618b84102cb06a9afcd2bd26898282b182068df0b39ae0d27d",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 67,
-        "column": 11,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "10a26170b2062ff1c912ecd08fc49e027161f628f2808e26395199ec9f4cbf60"
-      },
-      {
-        "targetId": "network-target-028",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "ce3351da790b2d6bc6cfd7e78f88b863acaae96bbec51f80745e07fa71a14e79",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 91,
-        "column": 11,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "b724586d8c512a148d1d6c18c0ce94ec024acc979a92a3b0c719b0e93941337e"
-      },
-      {
-        "targetId": "network-target-029",
-        "targetDisclosure": "digest-only",
-        "targetSha256": "4d174467873d3babde8561f887eb1e3f201014f9277b5b266edae68ac497ce02",
-        "sourcePath": "apps/web/lib/content/portfolio.ts",
-        "line": 115,
-        "column": 11,
-        "syntax": "source-literal",
-        "scheme": "https",
-        "hostSha256": "d5ca8f6156e642b0ef3074a87379b6409023e229f8cfddf09cd9f7e7d64a4890"
-      },
-      {
-        "targetId": "network-target-030",
-        "targetDisclosure": "digest-only",
         "targetSha256": "df99e4961f2593866fbd7ba1833c2425f7d99d96da1341738a05c0cbb1e78357",
         "sourcePath": "apps/web/lib/seo/config.ts",
-        "line": 42,
-        "column": 61,
+        "line": 4,
+        "column": 25,
         "syntax": "source-literal",
         "scheme": "https",
         "hostSha256": "b129e5ec05ea4e83b2286acaf7aed7a3a48b2249ed7681536eccab660bef58e2"
       },
       {
-        "targetId": "network-target-031",
+        "targetId": "network-target-002",
         "targetDisclosure": "digest-only",
-        "targetSha256": "7023f3abc31286ac563a5337a93401371e5202f17a152bbeab6b99fa8571de2b",
-        "sourcePath": "apps/web/next-env.d.ts",
-        "line": 6,
-        "column": 8,
+        "targetSha256": "95bd8950c21c1294c6c0408521381453bde62be1df02df429f79791abb319f37",
+        "sourcePath": "apps/web/lib/seo/config.ts",
+        "line": 5,
+        "column": 18,
         "syntax": "source-literal",
         "scheme": "https",
-        "hostSha256": "3a0784cc7e6fc2eda776f1ab15f3a9552abe1225d336fc6109a12abfc4e61e77"
+        "hostSha256": "26789e2036611e84aec65045a8506248a895e47fa7dfea50e4ad10c855cbf2b9"
+      },
+      {
+        "targetId": "network-target-003",
+        "targetDisclosure": "digest-only",
+        "targetSha256": "b32940abece4ca2cdc20149ce75d518aea13ab1d6008aa827da554c7a535dd89",
+        "sourcePath": "apps/web/preview.mjs",
+        "line": 61,
+        "column": 44,
+        "syntax": "source-literal",
+        "scheme": "http",
+        "hostSha256": "09fc96082d34c2dfc1295d92073b5ea1dc8ef8da95f14dfded011ffb96d3e54b"
       }
     ],
     "interpretation": "source/CSS literals only; no runtime traffic, provider approval, domain ownership, or publication conclusion"

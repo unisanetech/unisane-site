@@ -1,0 +1,28 @@
+.owner,
+.carton {
+  position: absolute;
+  bottom: 0;
+  background: url('/marketing/business/hardware.5b41184f6c0b.webp') no-repeat;
+}
+.owner {
+  width: 23%;
+  left: -1.5%;
+  aspect-ratio: 0.91;
+  background-size: 161.33% 100%;
+}
+.carton {
+  right: 1%;
+  width: 20%;
+  aspect-ratio: 1.09;
+  background-size: 269.87% 199%;
+  background-position: right bottom;
+}
+@media (max-width: 1020px) {
+  .owner,
+  .carton {
+    width: 19%;
+  }
+  .carton {
+    right: 0;
+  }
+}

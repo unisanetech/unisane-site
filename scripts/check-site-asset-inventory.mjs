@@ -82,8 +82,11 @@ const assetPaths = trackedPaths.filter(
     path.startsWith('apps/web/public/') ||
     imageOrFontExtensions.has(extname(path).toLowerCase()),
 )
-const sourcePaths = trackedPaths.filter((path) =>
-  sourceExtensions.has(extname(path).toLowerCase()),
+// Next rewrites its generated route declaration when switching between dev and build.
+const sourcePaths = trackedPaths.filter(
+  (path) =>
+    path !== 'apps/web/next-env.d.ts' &&
+    sourceExtensions.has(extname(path).toLowerCase()),
 )
 
 const uniqueDimensions = (dimensions) =>
@@ -757,51 +760,44 @@ rawHostnameReference.providerName = rawNetworkHostname
 if (rawHostnameFixture.network.references.length === 0) {
   rawHostnameFixture.network.references.push(rawHostnameReference)
 }
-const fixtureRawValues = {
-  withheldAssetPaths: rawPrivacyValues.withheldAssetPaths.includes(
-    customerFixturePath,
-  )
-    ? rawPrivacyValues.withheldAssetPaths
-    : [...rawPrivacyValues.withheldAssetPaths, customerFixturePath],
-  withheldAssetBasenames: rawPrivacyValues.withheldAssetPaths.includes(
-    customerFixturePath,
-  )
-    ? rawPrivacyValues.withheldAssetBasenames
-    : [...rawPrivacyValues.withheldAssetBasenames, customerFixtureBasename],
-  withheldNetworkTargets: rawPrivacyValues.withheldNetworkTargets.includes(
-    rawNetworkTarget,
-  )
-    ? rawPrivacyValues.withheldNetworkTargets
-    : [...rawPrivacyValues.withheldNetworkTargets, rawNetworkTarget],
-  withheldNetworkHostnames: rawPrivacyValues.withheldNetworkTargets.includes(
-    rawNetworkTarget,
-  )
-    ? rawPrivacyValues.withheldNetworkHostnames
-    : [...rawPrivacyValues.withheldNetworkHostnames, rawNetworkHostname],
-}
+// Each negative fixture adds only its own missing record.
+const assetFixtureValues = withheldAssetPaths.length
+  ? rawPrivacyValues
+  : {
+      ...rawPrivacyValues,
+      withheldAssetPaths: [customerFixturePath],
+      withheldAssetBasenames: [customerFixtureBasename],
+    }
+const networkFixtureValues = withheldNetworkTargets.length
+  ? rawPrivacyValues
+  : {
+      ...rawPrivacyValues,
+      withheldNetworkTargets: [rawNetworkTarget],
+      withheldNetworkHostnames: [rawNetworkHostname],
+    }
 const privacyNegativeFixtures = [
   expectPrivacyRejection(
     'raw-customer-path-value',
     customerPathFixture,
-    fixtureRawValues,
+    assetFixtureValues,
     'receipt contains an exact withheld customer-like asset path',
   ),
   expectPrivacyRejection(
     'raw-customer-basename-value',
     customerBasenameFixture,
-    fixtureRawValues,
+    assetFixtureValues,
     'receipt contains an exact withheld customer-like asset basename',
   ),
   expectPrivacyRejection(
     'raw-network-url-value',
     rawUrlFixture,
-    fixtureRawValues,
+    networkFixtureValues,
     'receipt contains an exact withheld network target',
   ),
   expectPrivacyRejection(
     'raw-network-hostname-value',
     rawHostnameFixture,
-    fixtureRawValues,
+    networkFixtureValues,
     'receipt contains an exact withheld network hostname',
   ),
 ]

@@ -1,0 +1,80 @@
+.owner,
+.books {
+  position: absolute;
+  bottom: 0;
+  width: 23%;
+  aspect-ratio: 1;
+  background: url('/marketing/accounting/accounting-hero.787db9d49a99.webp')
+    no-repeat;
+  background-size: 200% 100%;
+}
+.owner {
+  left: 1.25%;
+}
+.books {
+  right: 1.25%;
+  bottom: 3%;
+  background-position: right bottom;
+}
+.heading,
+.statement div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 4cqi;
+}
+.heading strong {
+  font-size: clamp(18px, 3.5cqi, 22px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.heading small {
+  display: block;
+  color: var(--subtle);
+  font-size: clamp(12px, 2.3cqi, 14px);
+  font-weight: 450;
+}
+.heading span {
+  font-size: 13px;
+  color: var(--subtle);
+  background: var(--field);
+  border-radius: 6px;
+  padding: 4px 9px;
+}
+.statement {
+  font-size: clamp(14px, 2.7cqi, 17px);
+}
+.statement div {
+  border-top: 1px solid var(--rule);
+}
+.statement span {
+  color: var(--subtle);
+  font-size: 0.88em;
+  font-weight: 450;
+}
+.statement dd,
+.assets {
+  font-weight: 550;
+}
+.result {
+  background: var(--canvas);
+  font-weight: 600;
+}
+.result dd {
+  font-size: clamp(21px, 4cqi, 26px);
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+.assets,
+.result dd {
+  color: var(--accent);
+}
+strong.loss {
+  color: #984410;
+}
+@media (max-width: 1020px) {
+  .owner,
+  .books {
+    width: 17.5%;
+  }
+}

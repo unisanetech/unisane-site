@@ -1,0 +1,33 @@
+.owner,
+.truck {
+  position: absolute;
+  bottom: 0;
+  background: url('/marketing/distributors/distributor-hero.899502e9b8ff.webp')
+    no-repeat;
+}
+.owner {
+  left: -1.2%;
+  width: 23.2%;
+  background-size: 215.05% 100%;
+  aspect-ratio: 0.93;
+}
+.truck {
+  right: 0.6%;
+  width: 21%;
+  background-size: 186.9% 100%;
+  background-position: 100% 0;
+  aspect-ratio: 1.07;
+}
+@container (width < 310px) {
+  .cartons div dd {
+    font-size: 5.8cqi;
+  }
+}
+@media (max-width: 1020px) {
+  .owner {
+    width: 18.5%;
+  }
+  .truck {
+    width: 16.5%;
+  }
+}

@@ -1,0 +1,118 @@
+@media (min-width: 761px) {
+  .scene::before,
+  .scene::after {
+    content: '';
+  }
+}
+.scene::before,
+.scene::after {
+  position: absolute;
+  bottom: 0;
+  width: 24%;
+  aspect-ratio: 1;
+  background-size: contain;
+}
+.scene::before {
+  left: -2%;
+  background-image: url('/images/stock-owner.e354b8cb2f33.webp');
+}
+.scene::after {
+  right: -2%;
+  transform: scaleX(-1);
+  background-image: url('/images/stock-dispatch.6910a2c52c8f.webp');
+}
+.items {
+  border-collapse: collapse;
+  font-size: clamp(15px, 2.9cqi, 19px);
+  text-align: right;
+}
+.items :is(th, td) {
+  padding: 9px 2cqi;
+  font-weight: 550;
+}
+.items :is(th, td):last-child {
+  padding-right: 4cqi;
+}
+.items th:first-child {
+  text-align: left;
+  padding-left: 4cqi;
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.items thead {
+  background: var(--canvas);
+  color: var(--subtle);
+  font-size: clamp(12px, 2.3cqi, 15px);
+}
+.items thead th:first-child {
+  font-size: clamp(17px, 3.4cqi, 22px);
+}
+.items tbody tr {
+  border-top: 1px solid var(--rule);
+}
+.items td:last-child {
+  color: var(--accent);
+  font-weight: 650;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 2cqi;
+}
+.item i {
+  width: clamp(36px, 8cqi, 54px);
+  height: clamp(36px, 8cqi, 54px);
+}
+.item small {
+  display: block;
+  color: var(--subtle);
+  font-weight: 450;
+  letter-spacing: normal;
+  font-size: clamp(12px, 2.2cqi, 14px);
+}
+.items td span {
+  display: block;
+  margin: 2px 0 0 auto;
+  width: fit-content;
+  white-space: nowrap;
+  padding: 3px 6px;
+  border-radius: 6px;
+  background: #fff1db;
+  color: #904012;
+  font-size: 12px;
+}
+@media (max-width: 1020px) {
+  .scene::before,
+  .scene::after {
+    width: 19%;
+  }
+}
+@container (width < 450px) {
+  .items :is(th, td):last-child {
+    display: none;
+  }
+  .items :is(th, td):nth-child(3) {
+    padding-right: 4cqi;
+    padding-left: 12px;
+  }
+  .items td span {
+    font-size: 11px;
+    padding: 2px 4px;
+  }
+}
+@container (width < 345px) {
+  .item {
+    font-size: clamp(13px, 4.5cqi, 14px);
+  }
+  .item i {
+    width: min(12cqi, 36px);
+    height: min(12cqi, 36px);
+  }
+  .item small {
+    display: none;
+  }
+  .items :is(th, td) {
+    padding-inline: 1.5cqi;
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" role="img">
+<title>Unisane</title>
+<style>@media(prefers-color-scheme:dark){.tail{stroke:#fff}}</style>
+<g stroke="#111111" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path class="tail" d="M15 33C10 38 17 45 3 46" fill="none"/><path d="M15 33L5 12L44 4L36 43Z" fill="#83BDFF"/><path d="M15 33L44 4L36 43Z" fill="#63D5B3"/><path d="M15 33L5 12L28.5 19.5Z" fill="#FFDA42"/><path d="M15 33L28.5 19.5L36 43Z" fill="#FF9587"/></g>
+</svg>

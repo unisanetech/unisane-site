@@ -8,11 +8,11 @@
     "package": "@unisane-site/web",
     "owner": "site-apps/web",
     "packageDir": "apps/web",
-    "sourceFileCount": 24,
-    "symbolCount": 36,
-    "functionCount": 36,
-    "publicFunctionCount": 22,
-    "internalFunctionCount": 14,
+    "sourceFileCount": 56,
+    "symbolCount": 94,
+    "functionCount": 94,
+    "publicFunctionCount": 70,
+    "internalFunctionCount": 24,
     "serviceLayerFunctionCount": 0
   },
   "owner": "unisane-site",
@@ -26,6 +26,716 @@
   ],
   "records": [
     {
+      "name": "AccountingExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/accounting.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "AccountingExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Entries",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/accounting.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Entries()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "MonthEnd",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/accounting.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "MonthEnd()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "ProfitAndLoss",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/accounting.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "ProfitAndLoss()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Accounting",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Accounting()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "ShopExpense",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/accounting/shop-expense.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "ShopExpense()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "BillingExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/billing/billing.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "BillingExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Examples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/billing/billing.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Examples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "InvoiceFormats",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/billing/billing.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "InvoiceFormats()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Sale",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/billing/billing.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Sale()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Billing",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/billing/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Billing()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "BusinessExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/business.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "BusinessExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "ShopStock",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/business.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "ShopStock()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Transactions",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/business.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Transactions()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Collections",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/distributors/distributors.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Collections()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Dispatch",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/distributors/distributors.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Dispatch()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "DistributorExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/distributors/distributors.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "DistributorExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Examples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/distributors/distributors.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Examples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Distributors",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/distributors/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Distributors()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "HomeScreen",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/home-screen.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "HomeScreen()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "StockAlerts",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/inventory.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "StockAlerts()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "StockByLocation",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/inventory.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "StockByLocation()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "StockTransfer",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/inventory.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "StockTransfer()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Items",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/items.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Items()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Inventory",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Inventory()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "StockExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/page.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "StockExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "StockTools",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/page.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "StockTools()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "balance",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/stock.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "balance(item, place)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "pieces",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/inventory/stock.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "pieces(count)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Business",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Business()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "comparePlans",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/offers.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "comparePlans(period, person, location)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "fullPeriodTotal",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/offers.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "fullPeriodTotal(base)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Pricing",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Pricing()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Comparison",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/plans.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Comparison({ period, children, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "PlanCard",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/plans.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "PlanCard({ plan, period })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Plans",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/plans.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Plans({ children })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "price",
+      "kind": "const-function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/plans.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "price(paise)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Storefront",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/pricing/storefront.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Storefront({ plus })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "GoodsReceipt",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/purchases/goods-receipt.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "GoodsReceipt()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Purchases",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/purchases/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Purchases()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "PurchaseExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/purchases/purchases.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "PurchaseExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "PurchaseOrder",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/purchases/purchases.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "PurchaseOrder()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "SupplierPayments",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/purchases/purchases.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "SupplierPayments()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "CashChange",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/examples.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "CashChange({ total })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Retail",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Retail()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "CounterSale",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/retail.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "CounterSale()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "DailySales",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/retail.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "DailySales()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "RetailExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/retail.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "RetailExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "ShopExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/retail/retail.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "ShopExamples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "CustomerReturn",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/trading-day.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "CustomerReturn()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "PurchaseBill",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/trading-day.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "PurchaseBill()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "BuyerPrices",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/examples.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "BuyerPrices()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "GodownStock",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/examples.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "GodownStock()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Wholesalers",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/page.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Wholesalers()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Deliveries",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Deliveries()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Examples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "Examples()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "SalesOrder",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+      "exported": false,
+      "tags": [],
+      "signatureShort": "SalesOrder()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "WholesaleExamples",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/en-in/business/wholesalers/wholesale.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "WholesaleExamples()",
+      "layer": "package-layer"
+    },
+    {
       "name": "RootLayout",
       "kind": "function",
       "package": "@unisane-site/web",
@@ -36,6 +746,20 @@
         "public"
       ],
       "signatureShort": "RootLayout({ children, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "manifest",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/app/manifest.ts",
+      "exported": true,
+      "tags": [
+        "manifest",
+        "public"
+      ],
+      "signatureShort": "manifest(): MetadataRoute.Manifest",
       "layer": "package-layer"
     },
     {
@@ -52,197 +776,248 @@
       "layer": "package-layer"
     },
     {
-      "name": "ServicesPage",
+      "name": "ProductScreens",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/app/services/page.tsx",
-      "exported": true,
-      "tags": [
-        "public"
-      ],
-      "signatureShort": "ServicesPage()",
-      "layer": "package-layer"
-    },
-    {
-      "name": "WorkPage",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/app/work/page.tsx",
-      "exported": true,
-      "tags": [
-        "public"
-      ],
-      "signatureShort": "WorkPage()",
-      "layer": "package-layer"
-    },
-    {
-      "name": "HeroSection",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/hero-section.tsx",
-      "exported": true,
-      "tags": [
-        "public"
-      ],
-      "signatureShort": "HeroSection()",
-      "layer": "package-layer"
-    },
-    {
-      "name": "getDisplayUrl",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/portfolio-section.tsx",
+      "file": "apps/web/app/page.tsx",
       "exported": false,
       "tags": [],
-      "signatureShort": "getDisplayUrl(url)",
+      "signatureShort": "ProductScreens({ desktop, phone, })",
       "layer": "package-layer"
     },
     {
-      "name": "PortfolioSection",
+      "name": "sitemap",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/portfolio-section.tsx",
+      "file": "apps/web/app/sitemap.ts",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "PortfolioSection()",
+      "signatureShort": "sitemap(): MetadataRoute.Sitemap",
       "layer": "package-layer"
     },
     {
-      "name": "cx",
+      "name": "BillPreview",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/process-section.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "cx(parts)",
-      "layer": "package-layer"
-    },
-    {
-      "name": "PlaceholderMedia",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/process-section.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "PlaceholderMedia({ label })",
-      "layer": "package-layer"
-    },
-    {
-      "name": "ProcessImage",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/process-section.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "ProcessImage({ src, alt })",
-      "layer": "package-layer"
-    },
-    {
-      "name": "ProcessSection",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/process-section.tsx",
+      "file": "apps/web/components/business/bill-preview.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "ProcessSection({ className, id = \"process-section\", eyebrow = \"How we build\", title = \"Plan, build, launch—then scale\", description = \"Clear architecture, a reusable design syst...",
+      "signatureShort": "BillPreview({ id, business, total, received, receivedLabel = 'Received', screen = newSaleScreen, children, })",
       "layer": "package-layer"
     },
     {
-      "name": "usePrefersReducedMotion",
+      "name": "SaleItems",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/process-section.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "usePrefersReducedMotion()",
-      "layer": "package-layer"
-    },
-    {
-      "name": "getVariant",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/rotating-text.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "getVariant(index): Variant",
-      "layer": "package-layer"
-    },
-    {
-      "name": "RotatingText",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/components/home/rotating-text.tsx",
+      "file": "apps/web/components/business/bill-preview.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "RotatingText()",
+      "signatureShort": "SaleItems({ buyer, lines, })",
       "layer": "package-layer"
     },
     {
-      "name": "useCurrentVariant",
+      "name": "ConfirmedOrder",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/rotating-text.tsx",
+      "file": "apps/web/components/business/confirmed-order.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "useCurrentVariant()",
+      "signatureShort": "ConfirmedOrder({ party, reference, photo, item, detail, label, value, })",
       "layer": "package-layer"
     },
     {
-      "name": "ServicesSection",
+      "name": "Preview",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/services-section.tsx",
+      "file": "apps/web/components/business/examples.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "ServicesSection()",
+      "signatureShort": "Preview({ title, caption, src, width, height, alt, trigger, triggerLabel, })",
       "layer": "package-layer"
     },
     {
-      "name": "TechStackSection",
+      "name": "Quantity",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/home/tech-stack-section.tsx",
+      "file": "apps/web/components/business/examples.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "TechStackSection()",
+      "signatureShort": "Quantity({ value, min = 0, max, label, onChange, })",
       "layer": "package-layer"
     },
     {
-      "name": "FooterColumn",
+      "name": "ItemPhoto",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/layouts/footer.tsx",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "FooterColumn({ title, links, })",
+      "file": "apps/web/components/business/item-photo.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "ItemPhoto({ item })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "money",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/money.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "money(value)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "QuantityTotal",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/quantity-total.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "QuantityTotal({ label, initial, max, rate, result, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "RemainingStock",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/quantity-total.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "RemainingStock({ label, initial, opening, result, unit, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Invoice",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/sample-invoice.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Invoice()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "SamplePayment",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/sample-invoice.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "SamplePayment({ total, receipt, initial = receipt, label = 'Amount received', })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "FeatureLink",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/sections.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "FeatureLink({ page, targetId, children, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "Questions",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/sections.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "Questions({ questions, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "BusinessTypes",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/showcase.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "BusinessTypes({ id, label })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "ProductHero",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/business/showcase.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "ProductHero({ id, demoId = 'trade-demo', title, intro, children, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "BusinessLinks",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/layouts/company-menus.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "BusinessLinks({ pages, pathname, })",
+      "layer": "package-layer"
+    },
+    {
+      "name": "RestaurantIndustries",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/layouts/company-menus.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "RestaurantIndustries()",
       "layer": "package-layer"
     },
     {
@@ -272,29 +1047,42 @@
       "layer": "package-layer"
     },
     {
-      "name": "PageLayout",
+      "name": "RestaurantResources",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/layouts/page-layout.tsx",
+      "file": "apps/web/components/layouts/restaurant-resources.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "PageLayout({ children, mainClassName })",
+      "signatureShort": "RestaurantResources()",
       "layer": "package-layer"
     },
     {
-      "name": "Providers",
+      "name": "CopyEmail",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/providers.tsx",
+      "file": "apps/web/components/shared/copy-email.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "Providers({ children })",
+      "signatureShort": "CopyEmail()",
+      "layer": "package-layer"
+    },
+    {
+      "name": "IndustryIcon",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/components/shared/industry-icon.tsx",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "IndustryIcon({ name, size, })",
       "layer": "package-layer"
     },
     {
@@ -307,164 +1095,111 @@
       "tags": [
         "public"
       ],
-      "signatureShort": "Logo({ className, title = \"Unisane logo\", \"aria-hidden\": ariaHidden, size = 32, style, ...rest })",
+      "signatureShort": "Logo({ slot })",
       "layer": "package-layer"
     },
     {
-      "name": "ThemeToggle",
+      "name": "ProductPreview",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/shared/theme-toggle.tsx",
+      "file": "apps/web/components/shared/product-preview.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "ThemeToggle()",
+      "signatureShort": "ProductPreview({ product, business, children, ...screen })",
       "layer": "package-layer"
     },
     {
-      "name": "Button",
+      "name": "SampleChoices",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/components/ui/button.tsx",
+      "file": "apps/web/components/shared/sample-choices.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "Button({ className, variant, size, asChild = false, ...props })",
+      "signatureShort": "SampleChoices({ label, options, value, onChange, format, })",
       "layer": "package-layer"
     },
     {
-      "name": "ensureObserver",
+      "name": "goToSection",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/hooks/use-header-section.ts",
+      "file": "apps/web/components/shared/section-button.tsx",
       "exported": false,
       "tags": [],
-      "signatureShort": "ensureObserver()",
+      "signatureShort": "goToSection(id)",
       "layer": "package-layer"
     },
     {
-      "name": "updateActiveTheme",
+      "name": "SectionButton",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/hooks/use-header-section.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "updateActiveTheme()",
-      "layer": "package-layer"
-    },
-    {
-      "name": "useHeaderSection",
-      "kind": "function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/hooks/use-header-section.ts",
+      "file": "apps/web/components/shared/section-button.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "useHeaderSection(theme)",
+      "signatureShort": "SectionButton({ targetId, onClick, ...props })",
       "layer": "package-layer"
     },
     {
-      "name": "createBaseMetadata",
+      "name": "SectionLink",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
+      "file": "apps/web/components/shared/section-button.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "createBaseMetadata(): Metadata",
+      "signatureShort": "SectionLink({ href, targetId, prefetch, ...props })",
       "layer": "package-layer"
     },
     {
-      "name": "createPageMetadata",
+      "name": "useSectionNavigation",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
+      "file": "apps/web/components/shared/section-button.tsx",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "createPageMetadata(route, overrides): Metadata",
+      "signatureShort": "useSectionNavigation(pathname)",
       "layer": "package-layer"
     },
     {
-      "name": "mergeEntry",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "mergeEntry(entry): SeoEntry",
-      "layer": "package-layer"
-    },
-    {
-      "name": "normaliseOgImages",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "normaliseOgImages(images, fallback)",
-      "layer": "package-layer"
-    },
-    {
-      "name": "normaliseTwitterImages",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "normaliseTwitterImages(images, fallback)",
-      "layer": "package-layer"
-    },
-    {
-      "name": "toAbsolute",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "toAbsolute(path)",
-      "layer": "package-layer"
-    },
-    {
-      "name": "toArray",
-      "kind": "const-function",
-      "package": "@unisane-site/web",
-      "owner": "site-apps/web",
-      "file": "apps/web/lib/seo/create-metadata.ts",
-      "exported": false,
-      "tags": [],
-      "signatureShort": "toArray(value): T[] | undefined",
-      "layer": "package-layer"
-    },
-    {
-      "name": "cn",
+      "name": "businessPath",
       "kind": "function",
       "package": "@unisane-site/web",
       "owner": "site-apps/web",
-      "file": "apps/web/lib/utils.ts",
+      "file": "apps/web/lib/content/products.ts",
       "exported": true,
       "tags": [
         "public"
       ],
-      "signatureShort": "cn(inputs)",
+      "signatureShort": "businessPath(page)",
+      "layer": "package-layer"
+    },
+    {
+      "name": "pageMetadata",
+      "kind": "function",
+      "package": "@unisane-site/web",
+      "owner": "site-apps/web",
+      "file": "apps/web/lib/seo/config.ts",
+      "exported": true,
+      "tags": [
+        "public"
+      ],
+      "signatureShort": "pageMetadata(page): Metadata",
       "layer": "package-layer"
     }
   ],
-  "generatedAt": "content-hash:30d6827d711b"
+  "generatedAt": "content-hash:178daa89f704"
 }

@@ -1,0 +1,307 @@
+/* The page supplies links and actions. The shared element owns the row and the chooser. */
+header.unisane-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  color: #1a1a1a;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  --nav-blue: #2852cc;
+}
+unisane-header {
+  display: block;
+}
+unisane-header:not(:defined),
+:host .row {
+  margin-inline: auto;
+  width: min(1200px, 100% - 2 * clamp(18px, 4vw, 64px));
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  position: relative;
+}
+unisane-header:not(:defined) {
+  flex-wrap: wrap;
+}
+:host #links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex: 1;
+}
+:host *,
+:host *::before,
+:host *::after,
+unisane-header * {
+  box-sizing: border-box;
+}
+unisane-header :is(a, button, summary),
+:host :is(a, button, summary) {
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  gap: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  list-style: none;
+  touch-action: manipulation;
+}
+:host button,
+:host .context {
+  display: none;
+}
+unisane-header summary::-webkit-details-marker,
+:host summary::-webkit-details-marker {
+  display: none;
+}
+unisane-header > [slot='logo'] {
+  flex: none;
+}
+unisane-header > [slot='logo'] img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+unisane-header details,
+:host details {
+  position: relative;
+}
+unisane-header summary::after,
+:host summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: translateY(-2px) rotate(45deg);
+  margin-right: 2px;
+}
+unisane-header details[open] summary::after,
+:host details[open] summary::after {
+  transform: translateY(1px) rotate(225deg);
+}
+unisane-header :is(a, button, summary):hover,
+unisane-header
+  :is(
+    [aria-current],
+    details[open] summary,
+    details:has([aria-current]) summary
+  ),
+:host :is(a:hover, summary:hover, details[open] summary, [aria-current]) {
+  color: var(--nav-blue);
+}
+unisane-header :focus-visible,
+:host :focus-visible {
+  outline: 2px solid var(--nav-blue);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+unisane-header details > div,
+:host .choices {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: -12px;
+  width: max-content;
+  min-width: 252px;
+  max-height: calc(100dvh - 100px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #fff;
+  border: 1px solid #e2e4e8;
+  box-shadow: 0 10px 35px #1523461c;
+  border-radius: 14px;
+  padding: 8px;
+}
+unisane-header details:last-of-type > div {
+  left: 50%;
+  transform: translateX(-50%);
+}
+unisane-header details a,
+:host .choices a {
+  padding: 10px 12px;
+  justify-content: flex-start;
+  border-radius: 8px;
+  white-space: normal;
+}
+unisane-header details a:is(:hover, :focus-visible, [aria-current]),
+:host .choices a:is(:hover, :focus-visible, [aria-current]) {
+  background: #f1f5ff;
+}
+unisane-header details a[aria-current]::after,
+:host .choices a[aria-current]::after {
+  content: '';
+  width: 6px;
+  height: 11px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin: 0 5px 3px auto;
+  flex: none;
+}
+:host .choices {
+  width: 352px;
+}
+:host .choices a {
+  gap: 12px;
+  padding-block: 13px;
+}
+:host .choices svg {
+  flex: none;
+}
+:host small {
+  display: block;
+  color: #48494b;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 2px;
+}
+unisane-header > .nav-action {
+  margin-left: auto;
+}
+unisane-header > .nav-cta {
+  border-radius: 10px;
+  border: 1px solid #d8dadd;
+  padding-inline: 16px;
+}
+@media (min-width: 901px) and (max-width: 1090px) {
+  :host .row,
+  :host #links {
+    gap: 12px;
+  }
+  header.unisane-bar {
+    font-size: 15px;
+  }
+  unisane-header > [slot='logo'] img {
+    width: 132px;
+  }
+  unisane-header details:last-of-type > div {
+    left: auto;
+    right: -14px;
+    transform: none;
+  }
+}
+@media (max-width: 900px) {
+  header.unisane-bar {
+    font-size: 15px;
+  }
+  :host .row,
+  unisane-header:not(:defined) {
+    min-height: 66px;
+    gap: 14px;
+  }
+  unisane-header > [slot='logo'] img {
+    width: 128px;
+  }
+  :host .context {
+    display: block;
+    white-space: nowrap;
+  }
+  :host button {
+    display: flex;
+    margin-left: auto;
+    width: 44px;
+    flex: none;
+  }
+  :host button span,
+  :host button span::before,
+  :host button span::after {
+    display: block;
+    width: 18px;
+    height: 2px;
+    border-radius: 1px;
+    background: currentColor;
+  }
+  :host button span::before,
+  :host button span::after {
+    content: '';
+    transform: translateY(-6px);
+  }
+  :host button span::after {
+    transform: translateY(4px);
+  }
+  :host button[aria-expanded='true'] span {
+    background: transparent;
+  }
+  :host button[aria-expanded='true'] span::before {
+    transform: rotate(45deg);
+  }
+  :host button[aria-expanded='true'] span::after {
+    transform: translateY(-2px) rotate(-45deg);
+  }
+  :host #links {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% - 2px);
+    width: min(100%, 355px);
+    padding: 8px;
+    overflow: auto;
+    max-height: calc(100dvh - 82px);
+    overscroll-behavior: contain;
+    border: 1px solid #e2e4e8;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 10px 35px #1523461c;
+  }
+  :host button[aria-expanded='true'] + #links {
+    display: block;
+  }
+  unisane-header details > div,
+  :host .choices {
+    position: static;
+    width: auto;
+    min-width: 0;
+    max-height: none;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  unisane-header details:last-of-type > div {
+    transform: none;
+  }
+  unisane-header details > div {
+    padding-left: 12px;
+    font-weight: 400;
+  }
+  unisane-header summary,
+  :host summary,
+  unisane-header > a:not([slot]) {
+    padding-inline: 12px;
+    justify-content: space-between;
+  }
+  unisane-header > .nav-cta {
+    width: 100%;
+    margin-top: 8px;
+    justify-content: center;
+  }
+}
+@media (scripting: enabled) and (max-width: 900px) {
+  unisane-header:not(:defined):not(:focus-within) {
+    flex-wrap: nowrap;
+    overflow: auto;
+  }
+}
+@media (max-width: 375px) {
+  unisane-header > [slot='logo'] img {
+    width: 116px;
+  }
+  :host .row {
+    gap: clamp(4px, 10vw - 28px, 8px);
+  }
+  :host .context {
+    font-size: 14px;
+  }
+}

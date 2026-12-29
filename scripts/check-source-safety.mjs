@@ -86,18 +86,21 @@ for (const path of sourceFiles) {
 
   for (const match of source.matchAll(/\bhref\s*(?:=|:)\s*["']([^"']+)["']/g)) {
     const target = match[1];
-    if (target === '#') {
-      fail(path, 'placeholder href is forbidden');
+    if (target.includes('#')) {
+      fail(path, 'use a clean page URL or a section control instead of a hash link');
       continue;
     }
-    if (!target.startsWith('/') && !target.startsWith('#')) continue;
+    if (!target.startsWith('/')) continue;
 
-    const [pathname, fragment] = target.split('#', 2);
-    const route = pathname || '/';
-    if (!routes.has(route)) fail(path, `static internal route does not exist: ${target}`);
-    if (fragment && !ids.has(fragment)) {
-      fail(path, `static internal fragment does not exist: ${target}`);
+    if (target === '/navigation/header.css' || target === '/navigation/footer.css' || target === '/marketing/billing/gst-invoice.pdf' || target === '/marketing/home/register-photos-credits.txt') {
+      if (!existsSync(join(publicRoot, target))) fail(path, `linked public file is missing: ${target}`);
+      continue;
     }
+    if (!routes.has(target)) fail(path, `static internal route does not exist: ${target}`);
+  }
+
+  for (const match of source.matchAll(/\btargetId\s*=\s*["']([^"']+)["']/g)) {
+    if (!ids.has(match[1])) fail(path, `static section does not exist: ${match[1]}`);
   }
 
   for (const match of source.matchAll(/["'](\/images\/[^"']+)["']/g)) {
@@ -149,7 +152,10 @@ for (const path of moduleFiles) {
 
 const entryModules = moduleFiles.filter(
   (path) =>
-    path === join(appRoot, 'layout.tsx') || (path.startsWith(appRoot) && path.endsWith('page.tsx')),
+    path === join(appRoot, 'layout.tsx') ||
+    path === join(appRoot, 'manifest.ts') ||
+    path === join(appRoot, 'sitemap.ts') ||
+    (path.startsWith(appRoot) && path.endsWith('page.tsx')),
 );
 const reachableModules = new Set();
 const pendingModules = [...entryModules];

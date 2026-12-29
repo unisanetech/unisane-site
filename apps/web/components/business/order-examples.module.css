@@ -1,0 +1,52 @@
+.product,
+.tool a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.product {
+  margin: 16px 0 6px;
+  font-weight: 600;
+}
+.product i {
+  width: 48px;
+  height: 48px;
+  flex: none;
+}
+.tool a {
+  min-height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--blue);
+}
+.tool a:hover {
+  text-decoration: underline;
+}
+.tool > button[aria-haspopup] {
+  float: right;
+  margin-left: 6px;
+  background: #f1f3fb;
+  color: var(--blue);
+}
+.tool > button[aria-haspopup]:hover {
+  color: white;
+  background: var(--blue);
+}
+.tool dl {
+  clear: both;
+  margin-top: 12px;
+}
+.tool dl div {
+  gap: 10px;
+}
+.tool dd {
+  white-space: nowrap;
+}
+@media (max-width: 550px) {
+  .tool {
+    font-size: 14px;
+  }
+  .tool strong {
+    font-size: 18px;
+  }
+}

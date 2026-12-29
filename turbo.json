@@ -2,12 +2,15 @@
   "$schema": "https://turbo.build/schema.json",
   "tasks": {
     "build": {
+      "env": ["NEXT_PUBLIC_SITE_URL"],
       "dependsOn": [
         "^build"
       ],
       "outputs": [
         "dist/**",
-        ".next/**"
+        ".next/**",
+        "!.next/dev/**",
+        "!.next/cache/**"
       ]
     },
     "lint": {

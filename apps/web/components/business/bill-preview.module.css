@@ -1,0 +1,55 @@
+.heading,
+.heading span,
+.line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.heading,
+.line {
+  margin-inline: 4cqi;
+  padding-block: 10px;
+}
+.heading {
+  justify-content: space-between;
+}
+.heading strong {
+  font-size: clamp(16px, 3.4cqi, 22px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.heading span {
+  gap: 6px;
+  font-size: clamp(12px, 2.4cqi, 16px);
+}
+.line {
+  border-top: 1px solid var(--rule);
+}
+.line i {
+  width: clamp(38px, 8cqi, 54px);
+  height: clamp(38px, 8cqi, 54px);
+}
+.line strong,
+.line b {
+  font-size: clamp(15px, 3cqi, 20px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.line b {
+  margin-left: auto;
+}
+.line small {
+  display: block;
+  color: var(--subtle);
+  margin-top: 2px;
+  font-weight: 450;
+  font-size: clamp(12px, 2.2cqi, 14px);
+}
+@container (width < 310px) {
+  .heading span svg {
+    display: none;
+  }
+  .line {
+    gap: 6px;
+  }
+}

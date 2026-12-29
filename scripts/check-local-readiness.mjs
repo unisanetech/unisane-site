@@ -199,6 +199,9 @@ const routes = pageFiles
   .map(normaliseRoute)
   .sort()
 const routeSet = new Set(routes)
+const officialOrigin = 'https://www.unisane.com'
+const invoicePdf = '/marketing/billing/gst-invoice.pdf'
+const menuCredits = '/marketing/home/register-photos-credits.txt'
 
 const inputFiles = [
   ...walk(webRoot),
@@ -330,28 +333,23 @@ if (testSourceInputDigest) {
   process.exit(failures.length === 0 ? 0 : 1)
 }
 
-const seoConfigSource = readFileSync(
-  join(webRoot, 'lib', 'seo', 'config.ts'),
-  'utf8',
-)
-const defaultCanonicalMatch = seoConfigSource.match(/\?\?\s*['"]([^'"]+)['"]/s)
-const defaultCanonicalInput = defaultCanonicalMatch?.[1]
-if (!defaultCanonicalInput) {
-  fail(
-    'SEO canonical fallback cannot be resolved from apps/web/lib/seo/config.ts',
-  )
-}
-const canonicalInputValue = (
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  defaultCanonicalInput ??
-  'http://invalid.local'
-).replace(/\/+$/, '')
-let canonicalOrigin
-try {
-  canonicalOrigin = new URL(canonicalInputValue).origin
-} catch {
-  fail(`SEO canonical input is not an absolute URL: ${canonicalInputValue}`)
-  canonicalOrigin = 'http://invalid.local'
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim()
+const placeholderOrigin =
+  siteUrlVariable?.safePlaceholder || 'https://example.invalid'
+let canonicalOrigin = placeholderOrigin
+if (configuredSiteUrl) {
+  const url = URL.parse(configuredSiteUrl)
+  if (
+    url &&
+    [officialOrigin, placeholderOrigin].includes(url.origin) &&
+    url.href === `${url.origin}/`
+  ) {
+    canonicalOrigin = url.origin
+  } else {
+    fail(
+      `Leave NEXT_PUBLIC_SITE_URL unset for previews or use ${officialOrigin} for production`,
+    )
+  }
 }
 
 const routeHtml = new Map()
@@ -390,6 +388,7 @@ if (!frameworkErrorSurfaces.builtFrameworkGlobalError) {
 const routeAnalyses = []
 const routeIds = new Map()
 const routeLinks = new Map()
+const crossPageSections = []
 
 for (const route of routes) {
   const html = routeHtml.get(route)
@@ -400,6 +399,17 @@ for (const route of routes) {
   const imageTags = findTags(html, 'img')
   const buttonTags = findContainerTags(html, 'button')
   const anchorTags = findContainerTags(html, 'a')
+  const footers = [
+    ...html.matchAll(/<unisane-footer\b[^>]*>([\s\S]*?)<\/unisane-footer>/gi),
+  ]
+  if (footers.length !== 1) fail(`${route}: expected one shared footer`)
+  const footerLinks = findTags(footers[0]?.[1] ?? '', 'a').map((a) => a.href)
+  if (new Set(footerLinks).size !== footerLinks.length)
+    fail(`${route}: repeated footer destination`)
+  for (const target of [...routes, '/en-in/pos/restaurant']) {
+    if (!footerLinks.includes(target))
+      fail(`${route}: missing footer destination ${target}`)
+  }
   const headingMatches = [
     ...html.matchAll(/<h([1-6])\b([^>]*)>([\s\S]*?)<\/h\1>/gi),
   ]
@@ -410,8 +420,11 @@ for (const route of routes) {
   const idSet = new Set(ids)
   routeIds.set(route, idSet)
 
-  if (htmlTags.length !== 1 || attributeValue(htmlTags[0], 'lang') !== 'en') {
-    fail(`${route}: expected one html element with lang="en"`)
+  if (
+    htmlTags.length !== 1 ||
+    !['en', 'en-IN'].includes(attributeValue(htmlTags[0], 'lang'))
+  ) {
+    fail(`${route}: expected one html element with lang="en" or lang="en-IN"`)
   }
   if (mainTags.length !== 1)
     fail(`${route}: expected exactly one main landmark`)
@@ -444,6 +457,9 @@ for (const route of routes) {
   for (const anchor of anchorTags) {
     const href = attributeValue(anchor.attributes, 'href')
     const name = attributeValue(anchor.attributes, 'aria-label') || anchor.text
+    if (href?.includes('#')) fail(`${route}: hash link is not allowed: ${href}`)
+    const targetId = attributeValue(anchor.attributes, 'data-section')
+    if (targetId) crossPageSections.push({ sourceRoute: route, href, targetId })
     if (href && !name) fail(`${route}: link ${href} has no accessible name`)
     if (attributeValue(anchor.attributes, 'target') === '_blank') {
       const rel = attributeValue(anchor.attributes, 'rel') ?? ''
@@ -517,8 +533,15 @@ for (const route of routes) {
     route === '/' ? canonicalOrigin : new URL(route, canonicalOrigin).toString()
   if (!title) fail(`${route}: title metadata is missing`)
   if (!description) fail(`${route}: description metadata is missing`)
-  if (!robots || !robots.includes('index') || !robots.includes('follow')) {
-    fail(`${route}: robots metadata does not declare index and follow`)
+  const directives = new Set(robots?.toLowerCase().split(/[\s,]+/))
+  if (
+    !directives.has('noindex') ||
+    directives.has('index') ||
+    !directives.has('follow') ||
+    directives.has('nofollow') ||
+    directives.has('none')
+  ) {
+    fail(`${route}: expected robots noindex, follow`)
   }
   if (!openGraphTitle || !openGraphDescription || !openGraphUrl) {
     fail(`${route}: required Open Graph metadata is incomplete`)
@@ -539,25 +562,76 @@ for (const route of routes) {
     ['property', 'og:image'],
     ['name', 'twitter:image'],
   ]) {
-    for (const metadata of metaTags.filter(
+    const images = metaTags.filter(
       (attributes) =>
         attributeValue(attributes, attributeName) === attributeValueName,
-    )) {
-      const rawTarget = attributeValue(metadata, 'content')
-      if (!rawTarget) continue
-      const target = new URL(rawTarget, canonicalOrigin)
-      if (target.pathname.startsWith('/images/')) {
-        const publicTarget = join(publicRoot, target.pathname.slice(1))
-        if (!existsSync(publicTarget)) {
-          fail(`${route}: SEO image target does not exist: ${target.pathname}`)
-        }
-      }
+    )
+    if (images.length !== 1 || !attributeValue(images[0], 'content')) {
+      fail(`${route}: expected one ${attributeValueName} URL`)
+      continue
+    }
+    const target = new URL(
+      attributeValue(images[0], 'content'),
+      canonicalOrigin,
+    )
+    if (
+      target.origin !== canonicalOrigin ||
+      !target.pathname.startsWith('/images/') ||
+      !existsSync(join(publicRoot, target.pathname.slice(1)))
+    ) {
+      fail(
+        `${route}: invalid local ${attributeValueName} target: ${target.pathname}`,
+      )
     }
   }
 
   const links = anchorTags
     .map((anchor) => attributeValue(anchor.attributes, 'href'))
     .filter(Boolean)
+  if (route === '/') {
+    if (!findContainerTags(html, 'h1')[0]?.text) {
+      fail('Homepage headline is empty')
+    }
+    if (!navTags.length) fail('Homepage navigation is missing')
+    const pos = '/en-in/pos'
+    const resources = '/en-in/resources/'
+    const destinations = new Set(links)
+    if (
+      !buttonTags.some(
+        ({ attributes }) =>
+          attributeValue(attributes, 'aria-controls') === 'contact',
+      )
+    )
+      fail('Homepage is missing a control for contact')
+    if (
+      !crossPageSections.some(
+        ({ sourceRoute, href, targetId }) =>
+          sourceRoute === route &&
+          href === '/en-in/business' &&
+          targetId === 'how-it-works',
+      )
+    )
+      fail('Homepage is missing the Business demo link')
+    for (const href of [
+      pos,
+      `${pos}/restaurant`,
+      `${pos}/restaurant/cafe`,
+      `${pos}/restaurant/bakery`,
+      `${pos}/restaurant/quick-service`,
+      `${pos}/restaurant/pricing`,
+      resources + 'food-cost-calculator',
+      resources + 'restaurant-menu-excel',
+      resources + 'restaurant-daily-sales-report',
+      resources + 'choose-restaurant-pos',
+      ...routes.filter((path) => path.startsWith('/en-in/business')),
+      menuCredits,
+    ]) {
+      if (!destinations.has(href)) fail(`Homepage is missing a link to ${href}`)
+    }
+  }
+  if (route === '/en-in/business/billing' && !links.includes(invoicePdf)) {
+    fail('Billing must link to its sample GST invoice')
+  }
   routeLinks.set(route, links)
   routeAnalyses.push({
     route,
@@ -579,7 +653,11 @@ for (const route of routes) {
 }
 
 const adjacency = new Map(routes.map((route) => [route, new Set()]))
-const fragmentTargets = []
+for (const { sourceRoute, href, targetId } of crossPageSections) {
+  if (!routeIds.get(href)?.has(targetId)) {
+    fail(`${sourceRoute}: ${href} is missing section ${targetId}`)
+  }
+}
 for (const [sourceRoute, links] of routeLinks) {
   for (const rawLink of links) {
     let target
@@ -589,22 +667,25 @@ for (const [sourceRoute, links] of routeLinks) {
       fail(`${sourceRoute}: invalid link target ${rawLink}`)
       continue
     }
+    if (target.origin === officialOrigin) {
+      fail(`${sourceRoute}: use a root-relative navigation link for ${rawLink}`)
+      continue
+    }
+    if (/^\/en-in\/(?:pos|resources)(?:\/|$)/.test(target.pathname)) {
+      if (rawLink !== target.pathname)
+        fail(
+          `${sourceRoute}: expected a root-relative POS path, found ${rawLink}`,
+        )
+      continue
+    }
     if (target.origin !== 'http://site.local') continue
+    if ([invoicePdf, menuCredits].includes(target.pathname)) continue
     const targetRoute = normaliseRoute(target.pathname)
     if (!routeSet.has(targetRoute)) {
       fail(`${sourceRoute}: internal route target does not exist: ${rawLink}`)
       continue
     }
     adjacency.get(sourceRoute)?.add(targetRoute)
-    if (target.hash) {
-      const fragment = decodeURIComponent(target.hash.slice(1))
-      if (!routeIds.get(targetRoute)?.has(fragment)) {
-        fail(
-          `${sourceRoute}: internal fragment target does not exist: ${rawLink}`,
-        )
-      }
-      fragmentTargets.push({ sourceRoute, targetRoute, fragment })
-    }
   }
 }
 
@@ -656,18 +737,22 @@ const imageDimensions = (buffer, extension) => {
 }
 
 const imageFiles = walk(publicRoot)
-  .filter((path) =>
-    new Set(['.ico', '.jpeg', '.jpg', '.png', '.webp']).has(extname(path)),
-  )
+  .filter((path) => /\.(?:avif|ico|jpe?g|png|svg|webp)$/.test(path))
   .sort((left, right) =>
     relative(publicRoot, left).localeCompare(relative(publicRoot, right)),
   )
 const imageAssets = imageFiles.map((path) => {
   const buffer = readFileSync(path)
+  const digest = sha256(buffer)
+  if (!path.endsWith(`.${digest.slice(0, 12)}${extname(path)}`)) {
+    fail(
+      `${relative(publicRoot, path)}: stale image filename. Run pnpm images:version`,
+    )
+  }
   return {
     path: `/${relative(publicRoot, path).replaceAll('\\', '/')}`,
     bytes: buffer.length,
-    sha256: sha256(buffer),
+    sha256: digest,
     ...imageDimensions(buffer, extname(path)),
   }
 })
@@ -767,6 +852,13 @@ const runLoopbackChecks = async () => {
     }
     if (!ready) throw new Error(`Next server did not become ready.\n${logs}`)
 
+    const sitemap = await (await fetch(origin + '/sitemap.xml')).text()
+    for (const route of routes) {
+      if (!sitemap.includes('<loc>' + canonicalOrigin + route + '</loc>')) {
+        fail(`${route}: missing canonical URL in sitemap`)
+      }
+    }
+
     const runtimePages = new Map()
     const performanceRows = []
     for (const route of routes) {
@@ -789,6 +881,9 @@ const runLoopbackChecks = async () => {
         }
         if (!response.headers.get('content-type')?.includes('text/html')) {
           fail(`${route}: loopback response is not HTML`)
+        }
+        if (response.headers.get('cache-control')?.includes('immutable')) {
+          fail(`${route}: HTML must not be cached as immutable`)
         }
       }
       runtimePages.set(route, html)
@@ -815,7 +910,14 @@ const runLoopbackChecks = async () => {
       fail('missing-route loopback response is not HTML')
     }
 
-    const staticTargets = new Set()
+    const images = new Map(
+      imageAssets.map(({ path, sha256 }) => [origin + path, sha256]),
+    )
+    const staticTargets = new Set([
+      origin + invoicePdf,
+      origin + menuCredits,
+      ...images.keys(),
+    ])
     for (const html of runtimePages.values()) {
       for (const tagName of ['img', 'link', 'script']) {
         for (const attributes of findTags(html, tagName)) {
@@ -827,6 +929,7 @@ const runLoopbackChecks = async () => {
               target.origin === origin &&
               (target.pathname.startsWith('/_next/') ||
                 target.pathname.startsWith('/images/') ||
+                target.pathname.startsWith('/marketing/') ||
                 target.pathname.endsWith('favicon.ico'))
             ) {
               staticTargets.add(target.toString())
@@ -846,7 +949,24 @@ const runLoopbackChecks = async () => {
     }
     for (const target of [...staticTargets].sort()) {
       const response = await fetch(target)
-      await response.arrayBuffer()
+      const body = Buffer.from(await response.arrayBuffer())
+      const cache = response.headers.get('cache-control')
+      if (images.has(target)) {
+        if (cache !== 'public, max-age=31536000, immutable') {
+          fail(`${target}: unexpected image cache policy: ${cache}`)
+        }
+        if (
+          !response.headers.get('content-type')?.startsWith('image/') ||
+          sha256(body) !== images.get(target)
+        ) {
+          fail(`${target}: response does not match the versioned image`)
+        }
+      } else if (
+        (target === origin + invoicePdf || target === origin + menuCredits) &&
+        cache?.includes('immutable')
+      ) {
+        fail(`${target}: unversioned downloads must not be cached as immutable`)
+      }
       if (response.status !== 200) {
         fail(
           `static runtime target returned ${response.status}: ${new URL(target).pathname}`,
@@ -946,16 +1066,16 @@ const receipt = {
   scope: {
     retainedRoutes: routes,
     visitorJourneys,
-    fragmentTargets: fragmentTargets.sort((left, right) =>
+    crossPageSections: crossPageSections.sort((left, right) =>
       JSON.stringify(left).localeCompare(JSON.stringify(right)),
     ),
     frameworkErrorSurfaces,
     canonicalInput: {
       environmentVariable: 'NEXT_PUBLIC_SITE_URL',
-      source: process.env.NEXT_PUBLIC_SITE_URL
+      source: configuredSiteUrl
         ? 'environment-override-unapproved'
         : 'source-fallback-unapproved',
-      observedValue: canonicalInputValue,
+      observedValue: canonicalOrigin,
       ownerApproval: 'required',
     },
     environmentSchema: {
@@ -1043,7 +1163,7 @@ const summary = {
     ({ path, changed }) => ({ path, changed }),
   ),
   routeCount: routes.length,
-  fragmentTargetCount: fragmentTargets.length,
+  crossPageSectionCount: crossPageSections.length,
   visitorJourneyCount: visitorJourneys.length,
   frameworkErrorSurfaces,
   verifiedStaticTargetCount: loopback.verifiedStaticTargetCount,

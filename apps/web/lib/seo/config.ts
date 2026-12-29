@@ -1,158 +1,85 @@
-import type { Metadata } from 'next';
+import type { Metadata } from 'next'
+import { business } from '@/lib/content/products'
 
-export type SeoRoute = 'home' | 'services' | 'work';
-
-export interface SeoEntry {
-  /**
-   * Page title. Can leverage Next.js template strings if required.
-   */
-  title: Metadata['title'];
-  /**
-   * Primary meta description.
-   */
-  description: string;
-  /**
-   * Relative pathname (e.g. "/about"). Used for canonicals and OG url fallbacks.
-   */
-  path: string;
-  /**
-   * Optional keyword list.
-   */
-  keywords?: string[];
-  /**
-   * Per-page robots overrides.
-   */
-  robots?: Metadata['robots'];
-  /**
-   * Open Graph overrides applied on top of site defaults.
-   */
-  openGraph?: Partial<NonNullable<Metadata['openGraph']>>;
-  /**
-   * Twitter card overrides applied on top of site defaults.
-   */
-  twitter?: Partial<NonNullable<Metadata['twitter']>>;
-  /**
-   * Alternate links (languages, canonical overrides, etc.).
-   */
-  alternates?: Partial<NonNullable<Metadata['alternates']>>;
+const officialOrigin = 'https://www.unisane.com'
+const preview = 'https://example.invalid'
+export const origin = new URL(
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || preview,
+)
+if (origin.href !== officialOrigin + '/' && origin.href !== preview + '/') {
+  throw new Error(
+    `Leave NEXT_PUBLIC_SITE_URL unset for previews or use ${officialOrigin} for production`,
+  )
 }
 
-export const SITE_NAME = 'Unisane';
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '') ?? 'https://www.unisane.com';
-
-export const DEFAULT_SEO_ENTRY: SeoEntry = {
-  title: SITE_NAME,
-  description:
-    'Unisane is the product team for ambitious SaaS, marketplaces, and e-commerce brands—shipping modern web apps and cloud-ready backends end-to-end.',
-  path: '/',
-  keywords: [
-    'Unisane',
-    'Unisane Technologies',
-    'Next.js agency',
-    'full-stack development',
-    'SaaS development',
-    'e-commerce development',
-    'marketplace development',
-  ],
-  openGraph: {
-    type: 'website',
-    images: [
+export const siteMetadata: Metadata = {
+  applicationName: 'Unisane',
+  icons: {
+    icon: [
       {
-        url: '/images/cta/code-sample.png',
-        width: 1200,
-        height: 630,
-        alt: 'Unisane product preview',
+        url: '/images/brand/favicon-32x32.54e03fada7e7.png',
+        type: 'image/png',
+        sizes: '32x32',
+      },
+      {
+        url: '/images/brand/favicon.686b57afe79e.svg',
+        type: 'image/svg+xml',
+        sizes: 'any',
       },
     ],
+    apple: {
+      url: '/images/brand/apple-touch-icon.4afc52dba36d.png',
+      sizes: '180x180',
+    },
+    other: {
+      rel: 'mask-icon',
+      url: '/images/brand/safari-pinned-tab.5be498b3a475.svg',
+      color: '#121318',
+    },
   },
-  twitter: {
-    card: 'summary_large_image',
-    images: ['/images/cta/code-sample.png'],
-  },
-};
+  metadataBase: origin,
+  robots: { index: false, follow: true },
+}
 
-export const SEO_ENTRIES: Record<SeoRoute, SeoEntry> = {
+const pages = {
   home: {
-    ...DEFAULT_SEO_ENTRY,
-    title: 'Unisane | Full-stack Web & Product Development',
+    title: 'Unisane | Software for restaurants, shops and wholesalers',
     description:
-      'Partner with Unisane to plan, design, build, and grow modern digital products. Next.js frontends, Node backends, bespoke design systems, and growth analytics included from day one.',
+      'Explore Unisane POS for café and restaurant orders, billing and daily sales. Find billing, inventory, purchases and accounting software for your business.',
     path: '/',
-    openGraph: {
-      title: 'Unisane | Full-stack Web & Product Development',
-      description:
-        'Modern architecture, reusable design systems, and cloud-ready backends—delivered by one team from idea to scaling.',
-    },
-    twitter: {
-      title: 'Unisane | Full-stack Web & Product Development',
-      description:
-        'Modern architecture, reusable design systems, and cloud-ready backends—delivered by one team from idea to scaling.',
-    },
+    image: '/images/brand/unisane-share.432442d688a4.png',
+    alt: 'Unisane logo with a four-colour kite',
   },
-  services: {
-    title: 'Services | Unisane Full-Stack Product Teams',
+  business: {
+    title:
+      'Billing & Inventory Software for Small Businesses | Unisane Business',
     description:
-      'Explore Unisane services—from landing page launches and design systems to bespoke web apps, backend APIs, and D2C/B2C e-commerce platforms.',
-    path: '/services',
-    keywords: [
-      'web development services',
-      'landing page design',
-      'custom web applications',
-      'e-commerce development',
-      'backend API architecture',
-      'design systems',
-    ],
-    openGraph: {
-      title: 'Unisane Services | Build, Launch, and Scale',
-      description:
-        'Product strategy, design systems, frontends, APIs, and e-commerce builds—delivered by a dedicated Unisane crew.',
-      images: [
-        {
-          url: '/images/portfolio/bill-generator.png',
-          width: 1200,
-          height: 630,
-          alt: 'Unisane services overview',
-        },
-      ],
-    },
-    twitter: {
-      title: 'Unisane Services | Build, Launch, and Scale',
-      description:
-        'See how Unisane tackles landing pages, product UX, backend APIs, and full e-commerce implementations.',
-      images: ['/images/portfolio/bill-generator.png'],
-    },
+      'Make GST or non-GST bills, check available stock, and keep track of customer dues and supplier bills. For retailers, wholesalers and distributors.',
+    path: business,
+    image: '/images/payment.86d4c53330bf.webp',
+    alt: 'A shopkeeper checks a customer payment on her laptop',
   },
-  work: {
-    title: 'Work | Unisane Case Studies',
-    description:
-      'See how Unisane delivers growth for SaaS, marketplaces, and e-commerce teams with full-stack product crews and measurable outcomes.',
-    path: '/work',
-    keywords: [
-      'Unisane work',
-      'case studies',
-      'SaaS case study',
-      'marketplace launch',
-      'AI product delivery',
-    ],
+}
+
+export function pageMetadata(
+  page: keyof typeof pages | typeof pages.home,
+): Metadata {
+  const { title, description, path, image, alt } =
+    typeof page === 'string' ? pages[page] : page
+  const images = [{ url: new URL(image, origin), alt }]
+  return {
+    title,
+    description,
+    alternates: { canonical: path, languages: { 'en-IN': path } },
     openGraph: {
-      title: 'Unisane Work | Case Studies & Results',
-      description:
-        'Bill Generator, Zipper, Examon AI and more—shipping production-ready experiences with strategy, design systems, engineering, and analytics.',
-      images: [
-        {
-          url: '/images/portfolio/examon.png',
-          width: 1200,
-          height: 630,
-          alt: 'Unisane work case studies montage',
-        },
-      ],
+      type: 'website',
+      locale: 'en_IN',
+      siteName: 'Unisane',
+      title,
+      description,
+      url: path,
+      images,
     },
-    twitter: {
-      title: 'Unisane Work | Case Studies & Results',
-      description:
-        'Explore the launches Unisane continues to support across SaaS, marketplaces, commerce, and AI-driven products.',
-      images: ['/images/portfolio/examon.png'],
-    },
-  },
-};
+    twitter: { card: 'summary_large_image', title, description, images },
+  }
+}

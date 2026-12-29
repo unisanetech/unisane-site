@@ -1,0 +1,29 @@
+.owner,
+.basket {
+  position: absolute;
+  bottom: 0;
+  aspect-ratio: 1;
+  background: url('/marketing/retail/retail-hero.efc2a5a684ff.webp') no-repeat;
+  background-size: 200% 100%;
+}
+.owner {
+  left: -1.5%;
+  width: 24%;
+}
+.basket {
+  right: 0.6%;
+  width: 20.5%;
+  background-position: 100% 0;
+}
+.takings div:last-child {
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 1020px) {
+  .owner {
+    width: 19%;
+  }
+  .basket {
+    width: 16%;
+  }
+}
