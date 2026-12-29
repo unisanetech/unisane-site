@@ -265,7 +265,11 @@ const stableProjection = (value) => ({
   generatedBy: value.generatedBy,
   sourceInputDigest: value.sourceInputDigest,
   methodology: value.methodology,
-  environment: value.environment,
+  environment: {
+    node: value.environment.node,
+    packageManager: value.environment.packageManager,
+    next: value.environment.next,
+  },
   scope: value.scope,
   assertions: value.assertions,
   baselines: {
@@ -294,6 +298,22 @@ if (testSourceInputDigest) {
   } else {
     const expected = JSON.parse(readFileSync(baselinePath, 'utf8'))
     const currentCandidate = { ...expected, sourceInputDigest }
+    for (const field of [
+      'platform',
+      'architecture',
+      'node',
+      'packageManager',
+      'next',
+    ]) {
+      const observedOnly = field === 'platform' || field === 'architecture'
+      const changed = {
+        ...currentCandidate,
+        environment: { ...expected.environment, [field]: 'different' },
+      }
+      if (stableReceiptsEqual(currentCandidate, changed) !== observedOnly) {
+        fail(`incorrect readiness comparison for environment.${field}`)
+      }
+    }
     if (!stableReceiptsEqual(expected, currentCandidate)) {
       fail(
         'committed local readiness baseline is stale before the input-digest regression',
@@ -1044,7 +1064,7 @@ const receipt = {
     sourceInputMutationRegressionCommand:
       'node scripts/check-local-readiness.mjs --test-source-input-digest',
     environmentInterpretation:
-      'Node, package-manager, platform, and architecture values are host observations, not owner-approved thresholds or cross-platform proof.',
+      'Compare Node, package manager and Next.js versions across builds. Record the host platform and architecture for diagnostics only.',
     portabilityInterpretation:
       'This local receipt does not establish cold-clone or cross-platform CI readiness.',
     timingInterpretation:

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "scripts/check-local-readiness.mjs",
-  "sourceInputDigest": "c2d5eff244a2c8416e790712aba8880e7df56515127e40e8d69844651e18d235",
+  "sourceInputDigest": "2fce6a483c223372b772756370d6b10ea0981961ad7960312a06ff0666e1eb88",
   "methodology": {
     "generationCommand": "pnpm refresh:local-readiness-baseline",
     "verificationCommand": "pnpm verify:local-readiness",
@@ -11,7 +11,7 @@
     "runtimeMeasuredRequestsPerRoute": 5,
     "sourceInputIdentity": "SHA-256 over sorted repository-relative path, NUL, file bytes, and NUL for the app tree plus the environment-variable contract, checker, root package, lockfile, Node selector, workspace, and Turbo configuration.",
     "sourceInputMutationRegressionCommand": "node scripts/check-local-readiness.mjs --test-source-input-digest",
-    "environmentInterpretation": "Node, package-manager, platform, and architecture values are host observations, not owner-approved thresholds or cross-platform proof.",
+    "environmentInterpretation": "Compare Node, package manager and Next.js versions across builds. Record the host platform and architecture for diagnostics only.",
     "portabilityInterpretation": "This local receipt does not establish cold-clone or cross-platform CI readiness.",
     "timingInterpretation": "Observed local response timing is environment-specific and is not pass/fail without an owner threshold.",
     "bundleInterpretation": "Built JavaScript and CSS byte/gzip counts plus raw route HTML byte counts are deterministic comparison baselines, not approved budgets.",
@@ -497,71 +497,71 @@
           "route": "/",
           "sampleCount": 5,
           "responseBytes": 35813,
-          "medianMilliseconds": 1.503,
-          "p95Milliseconds": 1.668
+          "medianMilliseconds": 1.427,
+          "p95Milliseconds": 1.651
         },
         {
           "route": "/en-in/business",
           "sampleCount": 5,
           "responseBytes": 67452,
-          "medianMilliseconds": 1.517,
-          "p95Milliseconds": 1.731
+          "medianMilliseconds": 1.415,
+          "p95Milliseconds": 1.742
         },
         {
           "route": "/en-in/business/accounting",
           "sampleCount": 5,
           "responseBytes": 71488,
-          "medianMilliseconds": 1.721,
-          "p95Milliseconds": 2.059
+          "medianMilliseconds": 1.355,
+          "p95Milliseconds": 1.504
         },
         {
           "route": "/en-in/business/billing",
           "sampleCount": 5,
           "responseBytes": 71847,
-          "medianMilliseconds": 1.45,
-          "p95Milliseconds": 2.066
+          "medianMilliseconds": 1.229,
+          "p95Milliseconds": 1.507
         },
         {
           "route": "/en-in/business/distributors",
           "sampleCount": 5,
           "responseBytes": 78222,
-          "medianMilliseconds": 1.469,
-          "p95Milliseconds": 2.239
+          "medianMilliseconds": 1.518,
+          "p95Milliseconds": 1.851
         },
         {
           "route": "/en-in/business/inventory",
           "sampleCount": 5,
           "responseBytes": 62748,
-          "medianMilliseconds": 1.282,
-          "p95Milliseconds": 1.361
+          "medianMilliseconds": 1.156,
+          "p95Milliseconds": 1.377
         },
         {
           "route": "/en-in/business/pricing",
           "sampleCount": 5,
           "responseBytes": 43227,
-          "medianMilliseconds": 1.094,
-          "p95Milliseconds": 1.218
+          "medianMilliseconds": 0.94,
+          "p95Milliseconds": 1.066
         },
         {
           "route": "/en-in/business/purchases",
           "sampleCount": 5,
           "responseBytes": 64042,
-          "medianMilliseconds": 1.353,
-          "p95Milliseconds": 1.479
+          "medianMilliseconds": 1.166,
+          "p95Milliseconds": 1.291
         },
         {
           "route": "/en-in/business/retail",
           "sampleCount": 5,
           "responseBytes": 73523,
-          "medianMilliseconds": 1.369,
-          "p95Milliseconds": 1.426
+          "medianMilliseconds": 1.234,
+          "p95Milliseconds": 1.295
         },
         {
           "route": "/en-in/business/wholesalers",
           "sampleCount": 5,
           "responseBytes": 72445,
-          "medianMilliseconds": 1.309,
-          "p95Milliseconds": 1.477
+          "medianMilliseconds": 1.243,
+          "p95Milliseconds": 1.33
         }
       ]
     },
