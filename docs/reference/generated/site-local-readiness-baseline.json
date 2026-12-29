@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "scripts/check-local-readiness.mjs",
-  "sourceInputDigest": "2fce6a483c223372b772756370d6b10ea0981961ad7960312a06ff0666e1eb88",
+  "sourceInputDigest": "89a4d7ed9c67b396bf3939253c8b24c7f539fe997f92fe9a498bf63d8de7624a",
   "methodology": {
     "generationCommand": "pnpm refresh:local-readiness-baseline",
     "verificationCommand": "pnpm verify:local-readiness",
@@ -21,7 +21,7 @@
   "environment": {
     "node": "v24.13.0",
     "packageManager": "pnpm@10.26.0",
-    "next": "16.0.10",
+    "next": "16.5.3",
     "platform": "darwin",
     "architecture": "arm64"
   },
@@ -482,7 +482,7 @@
       }
     ],
     "loopbackMissingRouteStatus": 404,
-    "verifiedStaticTargetCount": 114
+    "verifiedStaticTargetCount": 112
   },
   "baselines": {
     "performance": {
@@ -496,72 +496,72 @@
         {
           "route": "/",
           "sampleCount": 5,
-          "responseBytes": 35813,
-          "medianMilliseconds": 1.427,
-          "p95Milliseconds": 1.651
+          "responseBytes": 35107,
+          "medianMilliseconds": 1.831,
+          "p95Milliseconds": 2.535
         },
         {
           "route": "/en-in/business",
           "sampleCount": 5,
-          "responseBytes": 67452,
-          "medianMilliseconds": 1.415,
-          "p95Milliseconds": 1.742
+          "responseBytes": 64824,
+          "medianMilliseconds": 1.524,
+          "p95Milliseconds": 1.594
         },
         {
           "route": "/en-in/business/accounting",
           "sampleCount": 5,
-          "responseBytes": 71488,
-          "medianMilliseconds": 1.355,
-          "p95Milliseconds": 1.504
+          "responseBytes": 69322,
+          "medianMilliseconds": 1.822,
+          "p95Milliseconds": 2.974
         },
         {
           "route": "/en-in/business/billing",
           "sampleCount": 5,
-          "responseBytes": 71847,
-          "medianMilliseconds": 1.229,
-          "p95Milliseconds": 1.507
+          "responseBytes": 69466,
+          "medianMilliseconds": 1.479,
+          "p95Milliseconds": 1.702
         },
         {
           "route": "/en-in/business/distributors",
           "sampleCount": 5,
-          "responseBytes": 78222,
-          "medianMilliseconds": 1.518,
-          "p95Milliseconds": 1.851
+          "responseBytes": 75770,
+          "medianMilliseconds": 1.639,
+          "p95Milliseconds": 1.815
         },
         {
           "route": "/en-in/business/inventory",
           "sampleCount": 5,
-          "responseBytes": 62748,
-          "medianMilliseconds": 1.156,
-          "p95Milliseconds": 1.377
+          "responseBytes": 60484,
+          "medianMilliseconds": 1.466,
+          "p95Milliseconds": 1.744
         },
         {
           "route": "/en-in/business/pricing",
           "sampleCount": 5,
-          "responseBytes": 43227,
-          "medianMilliseconds": 0.94,
-          "p95Milliseconds": 1.066
+          "responseBytes": 42623,
+          "medianMilliseconds": 1.592,
+          "p95Milliseconds": 2.955
         },
         {
           "route": "/en-in/business/purchases",
           "sampleCount": 5,
-          "responseBytes": 64042,
-          "medianMilliseconds": 1.166,
-          "p95Milliseconds": 1.291
+          "responseBytes": 61802,
+          "medianMilliseconds": 1.34,
+          "p95Milliseconds": 1.373
         },
         {
           "route": "/en-in/business/retail",
           "sampleCount": 5,
-          "responseBytes": 73523,
-          "medianMilliseconds": 1.234,
-          "p95Milliseconds": 1.295
+          "responseBytes": 71023,
+          "medianMilliseconds": 1.558,
+          "p95Milliseconds": 1.617
         },
         {
           "route": "/en-in/business/wholesalers",
           "sampleCount": 5,
-          "responseBytes": 72445,
-          "medianMilliseconds": 1.243,
-          "p95Milliseconds": 1.33
+          "responseBytes": 70202,
+          "medianMilliseconds": 1.61,
+          "p95Milliseconds": 2.007
         }
       ]
     },
@@ -573,203 +573,197 @@
         "routeHtmlBytes": null
       },
       "totals": {
-        "bytes": 690437,
-        "gzipBytes": 209631,
-        "javascriptBytes": 647326,
-        "cssBytes": 43111
+        "bytes": 702619,
+        "gzipBytes": 219274,
+        "javascriptBytes": 668150,
+        "cssBytes": 34469
       },
       "routeHtml": [
-        { "route": "/", "htmlBytes": 35813, "htmlGzipBytes": 6760 },
+        { "route": "/", "htmlBytes": 35107, "htmlGzipBytes": 6782 },
         {
           "route": "/en-in/business",
-          "htmlBytes": 67452,
-          "htmlGzipBytes": 10455
+          "htmlBytes": 64824,
+          "htmlGzipBytes": 10343
         },
         {
           "route": "/en-in/business/accounting",
-          "htmlBytes": 71488,
-          "htmlGzipBytes": 11453
+          "htmlBytes": 69322,
+          "htmlGzipBytes": 11558
         },
         {
           "route": "/en-in/business/billing",
-          "htmlBytes": 71847,
-          "htmlGzipBytes": 11677
+          "htmlBytes": 69466,
+          "htmlGzipBytes": 11518
         },
         {
           "route": "/en-in/business/distributors",
-          "htmlBytes": 78222,
-          "htmlGzipBytes": 12843
+          "htmlBytes": 75770,
+          "htmlGzipBytes": 12676
         },
         {
           "route": "/en-in/business/inventory",
-          "htmlBytes": 62748,
-          "htmlGzipBytes": 9745
+          "htmlBytes": 60484,
+          "htmlGzipBytes": 9728
         },
         {
           "route": "/en-in/business/pricing",
-          "htmlBytes": 43227,
-          "htmlGzipBytes": 8524
+          "htmlBytes": 42623,
+          "htmlGzipBytes": 8617
         },
         {
           "route": "/en-in/business/purchases",
-          "htmlBytes": 64042,
-          "htmlGzipBytes": 10124
+          "htmlBytes": 61802,
+          "htmlGzipBytes": 9976
         },
         {
           "route": "/en-in/business/retail",
-          "htmlBytes": 73523,
-          "htmlGzipBytes": 12146
+          "htmlBytes": 71023,
+          "htmlGzipBytes": 12104
         },
         {
           "route": "/en-in/business/wholesalers",
-          "htmlBytes": 72445,
-          "htmlGzipBytes": 11971
+          "htmlBytes": 70202,
+          "htmlGzipBytes": 11634
         }
       ],
       "assets": [
         {
-          "path": "static/chunks/03e0f72e2336ea92.js",
+          "path": "static/chunks/00a3llbconb6-.js",
           "type": "js",
-          "bytes": 8899,
-          "gzipBytes": 2819
+          "bytes": 170933,
+          "gzipBytes": 47417
         },
         {
-          "path": "static/chunks/06ee1e233eb6b9dd.js",
+          "path": "static/chunks/0blqimu7n666-.js",
           "type": "js",
-          "bytes": 17454,
-          "gzipBytes": 6471
+          "bytes": 28843,
+          "gzipBytes": 7751
         },
         {
-          "path": "static/chunks/1b88f96245a25c66.js",
+          "path": "static/chunks/0bo_xj2j6cm-i.js",
           "type": "js",
-          "bytes": 8619,
-          "gzipBytes": 2709
+          "bytes": 3013,
+          "gzipBytes": 1195
         },
         {
-          "path": "static/chunks/24df1248a0f89eaf.js",
-          "type": "js",
-          "bytes": 27853,
-          "gzipBytes": 6895
-        },
-        {
-          "path": "static/chunks/32f9cd0d98943f9c.css",
-          "type": "css",
-          "bytes": 23272,
-          "gzipBytes": 4674
-        },
-        {
-          "path": "static/chunks/3792e4d98d8c8175.css",
-          "type": "css",
-          "bytes": 7261,
-          "gzipBytes": 1811
-        },
-        {
-          "path": "static/chunks/3ab5fcd9d274e745.js",
-          "type": "js",
-          "bytes": 8355,
-          "gzipBytes": 2719
-        },
-        {
-          "path": "static/chunks/3d8401dea2ee2c25.js",
-          "type": "js",
-          "bytes": 8426,
-          "gzipBytes": 2772
-        },
-        {
-          "path": "static/chunks/476f7bbf128e4e07.css",
-          "type": "css",
-          "bytes": 1183,
-          "gzipBytes": 409
-        },
-        {
-          "path": "static/chunks/4cf4bc51d95c9e49.js",
-          "type": "js",
-          "bytes": 8812,
-          "gzipBytes": 2808
-        },
-        {
-          "path": "static/chunks/50b78d5035f66ce7.js",
-          "type": "js",
-          "bytes": 85423,
-          "gzipBytes": 22777
-        },
-        {
-          "path": "static/chunks/5324e5e78b5dbdb0.css",
-          "type": "css",
-          "bytes": 1429,
-          "gzipBytes": 466
-        },
-        {
-          "path": "static/chunks/62b2d9cac4a14c15.js",
-          "type": "js",
-          "bytes": 215037,
-          "gzipBytes": 67353
-        },
-        {
-          "path": "static/chunks/67dbdd60fbd8c3df.js",
-          "type": "js",
-          "bytes": 8883,
-          "gzipBytes": 2784
-        },
-        {
-          "path": "static/chunks/695d37e70d69b3b0.css",
-          "type": "css",
-          "bytes": 4687,
-          "gzipBytes": 1484
-        },
-        {
-          "path": "static/chunks/79dc33e2bea3fec6.js",
-          "type": "js",
-          "bytes": 282,
-          "gzipBytes": 224
-        },
-        {
-          "path": "static/chunks/7fa41695de7d8824.js",
-          "type": "js",
-          "bytes": 3419,
-          "gzipBytes": 1223
-        },
-        {
-          "path": "static/chunks/9512c226fd649a74.css",
-          "type": "css",
-          "bytes": 5279,
-          "gzipBytes": 1950
-        },
-        {
-          "path": "static/chunks/a6dad97d9634a72d.js",
+          "path": "static/chunks/0cz1d0mv5g_q7.js",
           "type": "js",
           "bytes": 112594,
           "gzipBytes": 39520
         },
         {
-          "path": "static/chunks/ae2971b6fa257749.js",
-          "type": "js",
-          "bytes": 9051,
-          "gzipBytes": 2869
+          "path": "static/chunks/0izacnww4-fj1.css",
+          "type": "css",
+          "bytes": 17662,
+          "gzipBytes": 4447
         },
         {
-          "path": "static/chunks/b17d8b122405620e.js",
+          "path": "static/chunks/0r0jaxwt9f4yb.js",
           "type": "js",
-          "bytes": 5651,
-          "gzipBytes": 2178
+          "bytes": 8177,
+          "gzipBytes": 2752
         },
         {
-          "path": "static/chunks/e8794e44469560d1.js",
+          "path": "static/chunks/0t4nqpasxmbkq.js",
           "type": "js",
-          "bytes": 98671,
-          "gzipBytes": 25467
+          "bytes": 8019,
+          "gzipBytes": 2703
         },
         {
-          "path": "static/chunks/edc9e19a3ceded46.js",
-          "type": "js",
-          "bytes": 9988,
-          "gzipBytes": 3366
+          "path": "static/chunks/1hooh6xnha8nm.css",
+          "type": "css",
+          "bytes": 5666,
+          "gzipBytes": 1771
         },
         {
-          "path": "static/chunks/turbopack-5101c6aeabcd987a.js",
+          "path": "static/chunks/1ij80m24f5cwl.js",
           "type": "js",
-          "bytes": 9909,
-          "gzipBytes": 3883
+          "bytes": 7427,
+          "gzipBytes": 2668
+        },
+        {
+          "path": "static/chunks/1sfhp8uf631kc.js",
+          "type": "js",
+          "bytes": 7507,
+          "gzipBytes": 2611
+        },
+        {
+          "path": "static/chunks/1vwq8s10bmmza.js",
+          "type": "js",
+          "bytes": 7926,
+          "gzipBytes": 2705
+        },
+        {
+          "path": "static/chunks/25spps_nwal9v.css",
+          "type": "css",
+          "bytes": 1149,
+          "gzipBytes": 446
+        },
+        {
+          "path": "static/chunks/27g2p7t9q2sfh.js",
+          "type": "js",
+          "bytes": 29279,
+          "gzipBytes": 9142
+        },
+        {
+          "path": "static/chunks/29seth8xd4im8.js",
+          "type": "js",
+          "bytes": 7960,
+          "gzipBytes": 2669
+        },
+        {
+          "path": "static/chunks/2glwjqg4b6bw8.css",
+          "type": "css",
+          "bytes": 5267,
+          "gzipBytes": 1942
+        },
+        {
+          "path": "static/chunks/2ym4dre6ypwu9.js",
+          "type": "js",
+          "bytes": 7861,
+          "gzipBytes": 2642
+        },
+        {
+          "path": "static/chunks/30yhihqu_--5h.js",
+          "type": "js",
+          "bytes": 9405,
+          "gzipBytes": 3332
+        },
+        {
+          "path": "static/chunks/328zy_uov8ywp.css",
+          "type": "css",
+          "bytes": 3894,
+          "gzipBytes": 1449
+        },
+        {
+          "path": "static/chunks/39x883gp1q2um.css",
+          "type": "css",
+          "bytes": 831,
+          "gzipBytes": 387
+        },
+        {
+          "path": "static/chunks/3bnv36sbevthv.js",
+          "type": "js",
+          "bytes": 5361,
+          "gzipBytes": 1977
+        },
+        {
+          "path": "static/chunks/3eu8elcs_5mlv.js",
+          "type": "js",
+          "bytes": 13759,
+          "gzipBytes": 3505
+        },
+        {
+          "path": "static/chunks/41jqbfh804y0g.js",
+          "type": "js",
+          "bytes": 229538,
+          "gzipBytes": 72078
+        },
+        {
+          "path": "static/chunks/turbopack-2lihmh2pdnr2x.js",
+          "type": "js",
+          "bytes": 10548,
+          "gzipBytes": 4165
         }
       ]
     },

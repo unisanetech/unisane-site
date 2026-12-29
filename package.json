@@ -2,11 +2,11 @@
   "description": "company-site repository workspace",
   "devDependencies": {
     "eslint": "9.39.2",
-    "js-yaml": "4.3.1",
+    "js-yaml": "4.3.3",
     "prettier": "3.6.2",
-    "turbo": "2.6.3",
+    "turbo": "2.11.18",
     "typescript": "5.9.2",
-    "vitest": "4.0.16"
+    "vitest": "4.1.12"
   },
   "engines": {
     "node": ">=24.13.0"

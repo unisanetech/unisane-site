@@ -30,6 +30,7 @@ remains a separate explicit governance action.
 ## Current product memory
 
 - [Product website checklist](work/plans/product-website.md)
+- [December 2026 dependency review](findings/F-20261230-site-dependency-updates.md)
 - [SEO and public URL management gap](findings/F-20260420-web-seo-and-public-url-management-gap.md)
 
 ## Historical migration evidence
